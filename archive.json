@@ -41,7 +41,7 @@
     "hasDetailPage": true,
     "detailUrl": "./titles/gas-ningen.html",
     "seriesOverview": "東宝映画『ガス人間第一号』（1960年）のNetflixリブートシリーズ。全身ガスに変身できる存在が引き起こす予告殺人事件を軸に、刑事・岡本賢治（小栗旬）と記者・甲野京子（蒼井優）が真相に迫る。",
-    "pickedAt": "2026-7-5",
+    "pickedAt": "2026-07-05",
     "pickedLabel": "2026年7月5日ピックアップ"
   },
   {
@@ -86,7 +86,7 @@
     "hasDetailPage": true,
     "detailUrl": "./titles/the-bear-s5.html",
     "seriesOverview": "シカゴのファインダイニングを舞台に、若き料理人カーミー・ベルツァットと仲間たちの厨房での葛藤と成長を描くFXドラマ。エミー賞を席巻した傑作シリーズ。",
-    "pickedAt": "2026-7-5",
+    "pickedAt": "2026-07-05",
     "pickedLabel": "2026年7月5日ピックアップ"
   },
   {
@@ -131,7 +131,7 @@
     "hasDetailPage": true,
     "detailUrl": "./titles/el-eternauta.html",
     "seriesOverview": null,
-    "pickedAt": "2026-7-5",
+    "pickedAt": "2026-07-05",
     "pickedLabel": "2026年7月5日ピックアップ"
   },
   {
@@ -176,7 +176,7 @@
     "hasDetailPage": true,
     "detailUrl": "./titles/secrets-we-keep.html",
     "seriesOverview": null,
-    "pickedAt": "2026-7-5",
+    "pickedAt": "2026-07-05",
     "pickedLabel": "2026年7月5日ピックアップ"
   },
   {
@@ -221,7 +221,7 @@
     "hasDetailPage": true,
     "detailUrl": "./titles/the-boroughs-s1.html",
     "seriesOverview": null,
-    "pickedAt": "2026-7-5",
+    "pickedAt": "2026-07-05",
     "pickedLabel": "2026年7月5日ピックアップ"
   },
   {
@@ -266,7 +266,7 @@
     "hasDetailPage": true,
     "detailUrl": "./titles/widows-bay-s1.html",
     "seriesOverview": null,
-    "pickedAt": "2026-7-5",
+    "pickedAt": "2026-07-05",
     "pickedLabel": "2026年7月5日ピックアップ"
   },
   {
@@ -311,7 +311,7 @@
     "hasDetailPage": true,
     "detailUrl": "./titles/margos-got-money-troubles-s1.html",
     "seriesOverview": null,
-    "pickedAt": "2026-7-5",
+    "pickedAt": "2026-07-05",
     "pickedLabel": "2026年7月5日ピックアップ"
   },
   {
@@ -356,7 +356,7 @@
     "hasDetailPage": true,
     "detailUrl": "./titles/the-diplomat-s3.html",
     "seriesOverview": "国際政治の表舞台と舞台裏を描く政治スリラー。米国大使として赴任した外交官ケイト・ワイラーを中心に、国家間の駆け引き、夫婦の綱引き、権力闘争が交錯する。S2はクリフハンガーで幕を閉じており、S3はその直後から始まる。",
-    "pickedAt": "2026-7-5",
+    "pickedAt": "2026-07-05",
     "pickedLabel": "2026年7月5日ピックアップ"
   },
   {
@@ -401,7 +401,7 @@
     "hasDetailPage": true,
     "detailUrl": "./titles/star-city-s1.html",
     "seriesOverview": "「フォー・オール・マンカインド」の歴史改変世界を舞台にしたスピンオフ。原シリーズはNASAがアポロ11号の月面着陸に失敗したというifから始まる歴史改変SF。本作はその世界でのソ連側の視点を描く、単独で楽しめる独立作品。",
-    "pickedAt": "2026-7-5",
+    "pickedAt": "2026-07-05",
     "pickedLabel": "2026年7月5日ピックアップ"
   },
   {
@@ -446,7 +446,7 @@
     "hasDetailPage": true,
     "detailUrl": "./titles/a-good-girls-guide-to-murder-s2.html",
     "seriesOverview": "ホリー・ジャクソンのYA小説を原作とした英国ミステリー。高校生のピップが過去のコールドケースを独自に調査するという骨格で進む。S1では解決されたかに見えた事件の真相が露わになり、大きな反響を呼んだ。",
-    "pickedAt": "2026-7-5",
+    "pickedAt": "2026-07-05",
     "pickedLabel": "2026年7月5日ピックアップ"
   },
   {
@@ -491,7 +491,7 @@
     "hasDetailPage": true,
     "detailUrl": "./titles/maximum-pleasure-guaranteed-s1.html",
     "seriesOverview": null,
-    "pickedAt": "2026-7-5",
+    "pickedAt": "2026-07-05",
     "pickedLabel": "2026年7月5日ピックアップ"
   },
   {
@@ -1408,5 +1408,187 @@
     "seriesOverview": "オーストラリア発の犯罪コメディシリーズ。几帳面なダルシーと豪快なエディという凸凹女性刑事コンビが連続殺人事件を捜査するS1が大ヒット。笑いと本格ミステリーを高いレベルで融合させた、独自路線の傑作。",
     "pickedAt": "2026-06-20",
     "pickedLabel": "2026年6月20日ピックアップ"
+  },
+  {
+    "slug": "steal-s1",
+    "title": "Steal S1",
+    "titleJa": "スティール",
+    "genre": "suspense",
+    "primaryCategory": "サスペンス",
+    "rtScore": 69,
+    "youtubeId": null,
+    "imageUrl": "./titles/STEAL.jpg",
+    "tags": [
+      "英国ドラマ",
+      "ヒスト・強盗"
+    ],
+    "yearTag": "2026",
+    "seasonTag": null,
+    "description": "ソフィー・ターナー＆アーチー・マデクウェのダブル主演で贈る英国金融強盗スリラー。金融機関を標的とした大規模な犯罪計画とその実行を軸に、計画者と実行者のあいだに生まれる緊張した人間関係を描く。派手なアクションよりも心理描写と計画の精緻さを重視した作風が特徴。全6話、Amazon Prime Video独占配信。RT批評家スコア約69%。",
+    "highlight": "GoT後のソフィー・ターナーが選んだのは、英国式の知的強盗劇——緻密な計画と人間の欲望が交差するスタイリッシュなスリラー。",
+    "reviewNote": "ソフィー・ターナー（ゲーム・オブ・スローンズ）とアーチー・マデクウェが共演する英国犯罪ドラマ。Amazon UK・US製作の全6話作品で、金融機関を舞台にした犯罪劇という希少なジャンル。RT 69%。",
+    "whyPick": "GoTのソフィー・ターナーがハリウッド大作路線ではなく英国クライムドラマを選んだ眼力と、ジャンルとしての完成度が選定理由。全6話の短さもイッキ見向きの訴求点。",
+    "watchPoint": "前作不要、本作単独で楽しめる。英国ドラマ特有の抑えたトーンとテンポに慣れると、そのぶん緊張感が積み上がっていく。全6話なので週末のまとめ視聴にも最適。",
+    "mood": [
+      "スタイリッシュ",
+      "静かな緊張感",
+      "頭脳戦",
+      "ダーク"
+    ],
+    "appealTags": [
+      "ソフィー・ターナー",
+      "アーチー・マデクウェ",
+      "英国ドラマ",
+      "Amazon",
+      "ヒスト"
+    ],
+    "recommendationText": "GoT後のソフィー・ターナーが選んだ英国式知的強盗劇——緻密な計画と人間の欲望が交差する6話。",
+    "streaming": {
+      "service": "Amazon Prime Video",
+      "class": "prime",
+      "url": "https://www.amazon.co.jp/gp/video/detail/",
+      "since": "2026年7月"
+    },
+    "hasDetailPage": true,
+    "detailUrl": "./titles/steal-s1.html",
+    "seriesOverview": "ソフィー・ターナー＆アーチー・マデクウェ主演の英国金融強盗スリラー。Amazon Prime Video独占、全6話。",
+    "pickedAt": "2026-07-18",
+    "pickedLabel": "2026年7月18日ピックアップ"
+  },
+  {
+    "slug": "tongun-s1",
+    "title": "Tongun S1",
+    "titleJa": "トングン -呪いの宮-",
+    "genre": "drama",
+    "primaryCategory": "時代劇",
+    "rtScore": null,
+    "youtubeId": "hua5UjPDssA",
+    "tags": [
+      "韓国時代劇",
+      "退魔アクション"
+    ],
+    "yearTag": "2026",
+    "seasonTag": null,
+    "description": "ナム・ジュヒョクの兵役除隊後初の復帰作。呪われた宮殿「東宮（トングン）」の深い秘密に挑む退魔師クチョン（ナム・ジュヒョク）と、霊の声が聞こえる宮女センガン（ノ・ユンソ）が宮廷の陰謀と死闘を繰り広げる。王役にチョ・スンウ。CGを駆使した退魔アクション×ダーク宮廷劇。Netflixで7月17日より配信開始。",
+    "highlight": "除隊を「呪われた宮殿」という最大の舞台で飾る——ナム・ジュヒョクの復帰は、キングダム系ダークファンタジーの新章を告げるか。",
+    "reviewNote": "ナム・ジュヒョクが兵役から戻り最初に選んだのは大型退魔ダークファンタジー。チョ・スンウは韓国演劇・映像界の至宝とも呼ばれる重鎮で、3者の化学反応は並の時代劇とは格が違う。「キングダム」「ミスターサンシャイン」系の時代劇ファンに今季の最大注目作。",
+    "whyPick": "ナム・ジュヒョクの除隊後初作品という韓ドラファンへの訴求力と、時代劇×ホラー×退魔アクションという鉄板ジャンルの組み合わせが選定理由。7月17日配信開始でまさに「今週」の旬。",
+    "watchPoint": "前作不要。「キングダム」が好きな人ならシームレスに入れるが、ホラー演出が含まれる点は注意。チョ・スンウの重厚な演技は彼を知らない人でも十分に楽しめる。",
+    "mood": [
+      "ダーク",
+      "スリリング",
+      "ドラマティック",
+      "ミステリアス"
+    ],
+    "appealTags": [
+      "ナム・ジュヒョク",
+      "チョ・スンウ",
+      "韓国時代劇",
+      "Netflix",
+      "退魔アクション"
+    ],
+    "recommendationText": "除隊後のナム・ジュヒョクが呪われた宮殿に挑む。キングダム系ダークファンタジーの今季最大注目作。",
+    "streaming": {
+      "service": "Netflix",
+      "class": "netflix",
+      "url": "https://www.netflix.com/jp/",
+      "since": "2026年7月17日〜"
+    },
+    "hasDetailPage": true,
+    "detailUrl": "./titles/tongun-s1.html",
+    "seriesOverview": "ナム・ジュヒョク主演の韓国ダーク時代劇。呪われた宮殿「東宮」の秘密を巡り退魔師と宮女が宮廷の陰謀と戦う。Netflix、2026年7月17日より。",
+    "pickedAt": "2026-07-18",
+    "pickedLabel": "2026年7月18日ピックアップ"
+  },
+  {
+    "slug": "lucky-s1",
+    "title": "Lucky S1",
+    "titleJa": "LUCKY",
+    "genre": "suspense",
+    "primaryCategory": "サスペンス",
+    "rtScore": null,
+    "youtubeId": null,
+    "imageUrl": "./titles/Lucky.png",
+    "tags": [
+      "逃走劇",
+      "犯罪サスペンス"
+    ],
+    "yearTag": "2026",
+    "seasonTag": null,
+    "description": "「クイーンズ・ギャンビット」で世界的スターになったアニャ・テイラー=ジョイが主演・製作総指揮を兼任するApple TV+新作サスペンス。詐欺師「ラッキー」が数百万ドル規模の強盗に失敗し、FBIと犯罪組織の両方から追われるノンストップ逃走劇。Hello Sunshine製作。7月15日より配信。",
+    "highlight": "クイーンズ・ギャンビットの「静」から、追われる「動」へ——アニャ・テイラー=ジョイが全速力で駆け抜ける新境地。",
+    "reviewNote": "アニャ・テイラー=ジョイがクイーンズ・ギャンビット以降で最も「能動的に動く」役を選んだ。Hello Sunshineは「クイーンズ・ギャンビット」を含む複数のヒット作を手がけた製作会社で品質面の信頼性が高い。アニャ自身が製作総指揮として参加している。",
+    "whyPick": "アニャ・テイラー=ジョイの名前だけで日本の検索需要を生む力がある。Hello Sunshine製作という品質保証と、「走り続ける」というシンプルながら映像的に映えるコンセプトが選定理由。",
+    "watchPoint": "前作品不要、独立した一作として楽しめる。クイーンズ・ギャンビットファンが期待するような静的なドラマとは異なるアクション路線の作品。",
+    "mood": [
+      "スタイリッシュ",
+      "スリリング",
+      "テンポが速い",
+      "予測不能"
+    ],
+    "appealTags": [
+      "アニャ・テイラー=ジョイ",
+      "Apple TV+",
+      "逃走劇",
+      "Hello Sunshine",
+      "犯罪サスペンス"
+    ],
+    "recommendationText": "アニャ・テイラー=ジョイが詐欺師を熱演。FBIと犯罪組織の両方から追われるノンストップ逃走劇。",
+    "streaming": {
+      "service": "Apple TV+",
+      "class": "apple",
+      "url": "https://tv.apple.com/jp/",
+      "since": "2026年7月15日〜"
+    },
+    "hasDetailPage": true,
+    "detailUrl": "./titles/lucky-s1.html",
+    "seriesOverview": "アニャ・テイラー=ジョイ主演・製作総指揮のApple TV+新作サスペンス。詐欺師がFBIと犯罪組織の両方から追われるノンストップ逃走劇。Hello Sunshine製作。",
+    "pickedAt": "2026-07-18",
+    "pickedLabel": "2026年7月18日ピックアップ"
+  },
+  {
+    "slug": "killers-shop-s2",
+    "title": "Killers' Shop S2",
+    "titleJa": "殺し屋たちの店2",
+    "genre": "suspense",
+    "primaryCategory": "クライム",
+    "rtScore": null,
+    "youtubeId": "2uel6OseuZY",
+    "tags": [
+      "韓国ドラマ",
+      "日韓共演"
+    ],
+    "yearTag": "2026",
+    "seasonTag": "S2",
+    "description": "イ・ドンウクとキム・ヘジュン主演、S1で世界的高評価を獲得した韓国犯罪スリラーの続編。シーズン2から岡田将生と玄理がメインキャストとして参戦。岡田将生はバビロン東アジア支部の謎めいた傭兵Jを演じ、主人公の亡き叔父の過去に深く関わる。全8話、Disney+で毎週水曜日配信中。",
+    "highlight": "「岡田将生が韓国ドラマに参戦する」——それだけで画面は変わる。日本が韓国クライムスリラーに本格合流する記念碑的なシーズン2。",
+    "reviewNote": "S1公開時から「イ・ドンウクがようやくはまり役を見つけた」と話題だった韓国犯罪スリラーが、S2で岡田将生を迎えてスケールアップ。「韓国ドラマ×日本の実力派俳優」という方程式の最新事例。全8話、毎週水曜配信。",
+    "whyPick": "「岡田将生の韓国ドラマ出演」という日本独自の切り口が最大の差別化要素。S1の世界的評価という前提があるうえに、日本人視聴者が感情移入できるエントリーポイントが生まれた。",
+    "watchPoint": "S1からの視聴を推奨。S1は比較的コンパクトで、S2前の予習として負担は小さい。岡田将生のアクションシーンはS1にはない新要素なので、S1既視聴者も新鮮に楽しめる。",
+    "mood": [
+      "スリリング",
+      "ダーク",
+      "スタイリッシュ",
+      "アクション"
+    ],
+    "appealTags": [
+      "岡田将生",
+      "イ・ドンウク",
+      "韓国ドラマ",
+      "Disney+",
+      "日韓共演"
+    ],
+    "recommendationText": "岡田将生が傭兵として韓国犯罪スリラーに参戦。日韓共演の化学反応がS2最大の見どころ。",
+    "streaming": {
+      "service": "Disney+",
+      "class": "disney",
+      "url": "https://www.disneyplus.com/ja-jp/",
+      "since": "2026年7月〜毎週水曜"
+    },
+    "hasDetailPage": true,
+    "detailUrl": "./titles/killers-shop-s2.html",
+    "seriesOverview": "イ・ドンウク主演の韓国犯罪スリラー続編。S2から岡田将生・玄理が参戦。全8話、Disney+で毎週水曜日配信。",
+    "pickedAt": "2026-07-18",
+    "pickedLabel": "2026年7月18日ピックアップ"
   }
 ]

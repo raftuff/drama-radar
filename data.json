@@ -1,222 +1,204 @@
 {
-  "updated": "2026年10月4日",
+  "updated": "2026年11月17日",
   "shows": [
     {
-      "slug": "steal-s1",
-      "title": "Steal S1",
-      "titleJa": "スティール",
-      "genre": "suspense",
-      "primaryCategory": "サスペンス",
-      "rtScore": 69,
-      "youtubeId": null,
-      "imageUrl": "./titles/STEAL.jpg",
+      "slug": "12-12-12",
+      "titleJa": "12 12 12",
+      "title": "12 12 12",
+      "originalLine": "",
+      "genre": "crime",
+      "primaryCategory": "犯罪ドラマ",
       "tags": [
-        "英国ドラマ",
-        "ヒスト・強盗"
+        "クライム",
+        "強盗"
       ],
-      "yearTag": "2026",
-      "seasonTag": null,
-      "description": "ソフィー・ターナー＆アーチー・マデクウェのダブル主演で贈る英国金融強盗スリラー。金融機関を標的とした大規模な犯罪計画とその実行を軸に、計画者と実行者のあいだに生まれる緊張した人間関係を描く。派手なアクションよりも心理描写と計画の精緻さを重視した作風が特徴。全6話、Amazon Prime Video独占配信。RT批評家スコア約69%。",
-      "highlight": "GoT後のソフィー・ターナーが選んだのは、英国式の知的強盗劇——緻密な計画と人間の欲望が交差するスタイリッシュなスリラー。",
-      "reviewNote": "ソフィー・ターナー（ゲーム・オブ・スローンズ）とアーチー・マデクウェが共演する英国犯罪ドラマ。Amazon UK・US製作の全6話作品で、金融機関を舞台にした犯罪劇という希少なジャンル。RT 69%。",
-      "whyPick": "GoTのソフィー・ターナーがハリウッド大作路線ではなく英国クライムドラマを選んだ眼力と、ジャンルとしての完成度が選定理由。全6話の短さもイッキ見向きの訴求点。",
-      "watchPoint": "前作不要、本作単独で楽しめる。英国ドラマ特有の抑えたトーンとテンポに慣れると、そのぶん緊張感が積み上がっていく。全6話なので週末のまとめ視聴にも最適。",
-      "mood": [
-        "スタイリッシュ",
-        "静かな緊張感",
-        "頭脳戦",
-        "ダーク"
-      ],
-      "appealTags": [
-        "ソフィー・ターナー",
-        "アーチー・マデクウェ",
-        "英国ドラマ",
-        "Amazon",
-        "ヒスト"
-      ],
-      "recommendationText": "GoT後のソフィー・ターナーが選んだ英国式知的強盗劇——緻密な計画と人間の欲望が交差する6話。",
-      "streaming": {
-        "service": "Amazon Prime Video",
-        "class": "prime",
-        "url": "https://www.amazon.co.jp/gp/video/detail/",
-        "since": "2026年7月"
+      "releaseLabel": "2026年11月13日配信開始",
+      "description": "チューリッヒの地下にある銀行金庫を狙う強盗事件を、12か月の準備・12時間の犯行・12日間の事件後という3つの時間軸で描くクライムドラマ。アンソニー・マッキーとジェイミー・ドーナンが主演。準備と事件後を同時に見せる構成に注目しています。",
+      "imageUrl": "./images/guides/autumn-2026-07-12-12-12.webp",
+      "imageAlt": "12 12 12のイメージイラスト",
+      "link": {
+        "url": "./guides/pickup-2026-autumn.html#12-12-12",
+        "type": "internal"
       },
-      "hasDetailPage": true,
-      "detailUrl": "./titles/steal-s1.html",
-      "seriesOverview": "ソフィー・ターナー＆アーチー・マデクウェ主演の英国金融強盗スリラー。Amazon Prime Video独占、全6話。"
-    },
-    {
-      "slug": "tongun-s1",
-      "title": "Tongun S1",
-      "titleJa": "トングン -呪いの宮-",
-      "genre": "drama",
-      "primaryCategory": "時代劇",
+      "streaming": {
+        "service": "Apple TV",
+        "url": "https://tv.apple.com/jp/show/12-12-12/umc.cmc.2xeasogpeiwbaegczytrdg1uh",
+        "since": "2026年11月13日",
+        "class": "apple"
+      },
       "rtScore": null,
-      "youtubeId": "hua5UjPDssA",
-      "tags": [
-        "韓国時代劇",
-        "退魔アクション"
-      ],
-      "yearTag": "2026",
+      "youtubeId": null,
+      "yearTag": null,
       "seasonTag": null,
-      "description": "ナム・ジュヒョクの兵役除隊後初の復帰作。呪われた宮殿「東宮（トングン）」の深い秘密に挑む退魔師クチョン（ナム・ジュヒョク）と、霊の声が聞こえる宮女センガン（ノ・ユンソ）が宮廷の陰謀と死闘を繰り広げる。王役にチョ・スンウ。CGを駆使した退魔アクション×ダーク宮廷劇。Netflixで7月17日より配信開始。",
-      "highlight": "除隊を「呪われた宮殿」という最大の舞台で飾る——ナム・ジュヒョクの復帰は、キングダム系ダークファンタジーの新章を告げるか。",
-      "reviewNote": "ナム・ジュヒョクが兵役から戻り最初に選んだのは大型退魔ダークファンタジー。チョ・スンウは韓国演劇・映像界の至宝とも呼ばれる重鎮で、3者の化学反応は並の時代劇とは格が違う。「キングダム」「ミスターサンシャイン」系の時代劇ファンに今季の最大注目作。",
-      "whyPick": "ナム・ジュヒョクの除隊後初作品という韓ドラファンへの訴求力と、時代劇×ホラー×退魔アクションという鉄板ジャンルの組み合わせが選定理由。7月17日配信開始でまさに「今週」の旬。",
-      "watchPoint": "前作不要。「キングダム」が好きな人ならシームレスに入れるが、ホラー演出が含まれる点は注意。チョ・スンウの重厚な演技は彼を知らない人でも十分に楽しめる。",
-      "mood": [
-        "ダーク",
-        "スリリング",
-        "ドラマティック",
-        "ミステリアス"
-      ],
-      "appealTags": [
-        "ナム・ジュヒョク",
-        "チョ・スンウ",
-        "韓国時代劇",
-        "Netflix",
-        "退魔アクション"
-      ],
-      "recommendationText": "除隊後のナム・ジュヒョクが呪われた宮殿に挑む。キングダム系ダークファンタジーの今季最大注目作。",
-      "streaming": {
-        "service": "Netflix",
-        "class": "netflix",
-        "url": "https://www.netflix.com/jp/",
-        "since": "2026年7月17日〜"
-      },
-      "hasDetailPage": true,
-      "detailUrl": "./titles/tongun-s1.html",
-      "seriesOverview": "ナム・ジュヒョク主演の韓国ダーク時代劇。呪われた宮殿「東宮」の秘密を巡り退魔師と宮女が宮廷の陰謀と戦う。Netflix、2026年7月17日より。"
+      "highlight": null,
+      "hasDetailPage": false,
+      "detailUrl": "./guides/pickup-2026-autumn.html#12-12-12"
     },
     {
-      "slug": "house-of-the-dragon-s3",
-      "title": "House of the Dragon S3",
-      "titleJa": "ハウス・オブ・ザ・ドラゴン S3",
+      "slug": "black-doves-s2",
+      "titleJa": "ブラック・ダヴ",
+      "title": "Black Doves",
+      "originalLine": "Black Doves · シーズン2",
       "genre": "action",
       "primaryCategory": "アクション",
-      "rtScore": 82,
-      "youtubeId": "gCna2m-dKEE",
       "tags": [
-        "ファンタジー",
-        "大作"
+        "スパイ",
+        "サスペンス"
       ],
-      "yearTag": null,
-      "seasonTag": "S3",
-      "description": "HBO製作「ゲーム・オブ・スローンズ」の前日譚シリーズ、シーズン3。七王国史上最も熾烈とされるターガリエン家の内乱「双竜の舞踏」が最大局面を迎える。制作陣が「テレビ史上最も狂気じみた回」と語る海戦「ガレットの海戦」とドラゴン同士の激突が展開。U-NEXTで6月22日より毎週配信中。RT 82%。",
-      "highlight": "「テレビ史上最狂」と制作陣が自ら豪語するガレットの海戦——炎と竜と血の饗宴が、HBOの予算とファンタジーの可能性の限界を試す。",
-      "reviewNote": "S1・S2を追いかけてきた人には「いよいよここまで来た」という達成感と戦慄が同時に来るシーズン。GoTと比べてもスケールでは上回るとも言われるS3「双竜の舞踏」クライマックスを見逃す手はない。RT 82%。",
-      "whyPick": "GoTファンへの訴求力と大型ファンタジーとしてのブランド力が最大の選定理由。毎週更新による継続的なアクセス流入も期待できる。",
-      "watchPoint": "S1・S2の視聴が前提。ターガリエン家の家系図予習を推奨。GoT本編知識はあると嬉しいが必須ではない。毎週新エピソード配信。",
-      "mood": [
-        "壮大",
-        "緊迫",
-        "ダーク",
-        "スペクタクル"
-      ],
-      "appealTags": [
-        "HBO",
-        "ゲーム・オブ・スローンズ",
-        "ファンタジー",
-        "U-NEXT",
-        "ドラゴン"
-      ],
-      "recommendationText": "「テレビ史上最狂」の海戦とドラゴン対決がクライマックスへ。GoTファン必見のS3。",
-      "streaming": {
-        "service": "U-NEXT",
-        "class": "unext",
-        "url": "https://video.unext.jp/title/SID0071046",
-        "since": "2026年6月（6/22〜）"
+      "releaseLabel": "配信中",
+      "description": "表向きは政治家の妻、その実態は潜入スパイ。旧友の暗殺者の助けを借りながら二重生活を送る主人公を描く、キーラ・ナイトレイとベン・ウィショー主演のスパイ・サスペンス。シーズン2で二重生活がどこへ向かうのか気になります。",
+      "imageUrl": "./images/guides/black-doves-s2.webp",
+      "imageAlt": "ブラック・ダヴ シーズン2の作品画像",
+      "link": {
+        "url": "https://www.netflix.com/jp/title/81682935",
+        "type": "external"
       },
-      "hasDetailPage": true,
-      "detailUrl": "./titles/house-of-the-dragon-s3.html",
-      "seriesOverview": "HBO製作「ゲーム・オブ・スローンズ」前日譚シリーズ。ターガリエン家の内乱「双竜の舞踏」が描かれる。U-NEXT独占、6月22日より毎週配信。"
-    },
-    {
-      "slug": "lucky-s1",
-      "title": "Lucky S1",
-      "titleJa": "LUCKY",
-      "genre": "suspense",
-      "primaryCategory": "サスペンス",
+      "streaming": {
+        "service": "Netflix",
+        "url": "https://www.netflix.com/jp/title/81682935",
+        "since": "2026年11月5日",
+        "class": "netflix"
+      },
       "rtScore": null,
       "youtubeId": null,
-      "imageUrl": "./titles/Lucky.png",
-      "tags": [
-        "逃走劇",
-        "犯罪サスペンス"
-      ],
-      "yearTag": "2026",
+      "yearTag": null,
       "seasonTag": null,
-      "description": "「クイーンズ・ギャンビット」で世界的スターになったアニャ・テイラー=ジョイが主演・製作総指揮を兼任するApple TV+新作サスペンス。詐欺師「ラッキー」が数百万ドル規模の強盗に失敗し、FBIと犯罪組織の両方から追われるノンストップ逃走劇。Hello Sunshine製作。7月15日より配信。",
-      "highlight": "クイーンズ・ギャンビットの「静」から、追われる「動」へ——アニャ・テイラー=ジョイが全速力で駆け抜ける新境地。",
-      "reviewNote": "アニャ・テイラー=ジョイがクイーンズ・ギャンビット以降で最も「能動的に動く」役を選んだ。Hello Sunshineは「クイーンズ・ギャンビット」を含む複数のヒット作を手がけた製作会社で品質面の信頼性が高い。アニャ自身が製作総指揮として参加している。",
-      "whyPick": "アニャ・テイラー=ジョイの名前だけで日本の検索需要を生む力がある。Hello Sunshine製作という品質保証と、「走り続ける」というシンプルながら映像的に映えるコンセプトが選定理由。",
-      "watchPoint": "前作品不要、独立した一作として楽しめる。クイーンズ・ギャンビットファンが期待するような静的なドラマとは異なるアクション路線の作品。",
-      "mood": [
-        "スタイリッシュ",
-        "スリリング",
-        "テンポが速い",
-        "予測不能"
-      ],
-      "appealTags": [
-        "アニャ・テイラー=ジョイ",
-        "Apple TV+",
-        "逃走劇",
-        "Hello Sunshine",
-        "犯罪サスペンス"
-      ],
-      "recommendationText": "アニャ・テイラー=ジョイが詐欺師を熱演。FBIと犯罪組織の両方から追われるノンストップ逃走劇。",
-      "streaming": {
-        "service": "Apple TV+",
-        "class": "apple",
-        "url": "https://tv.apple.com/jp/",
-        "since": "2026年7月15日〜"
-      },
-      "hasDetailPage": true,
-      "detailUrl": "./titles/lucky-s1.html",
-      "seriesOverview": "アニャ・テイラー=ジョイ主演・製作総指揮のApple TV+新作サスペンス。詐欺師がFBIと犯罪組織の両方から追われるノンストップ逃走劇。Hello Sunshine製作。"
+      "highlight": null,
+      "hasDetailPage": false,
+      "detailUrl": null
     },
     {
-      "slug": "killers-shop-s2",
-      "title": "Killers' Shop S2",
-      "titleJa": "殺し屋たちの店2",
-      "genre": "suspense",
-      "primaryCategory": "クライム",
-      "rtScore": null,
-      "youtubeId": "2uel6OseuZY",
+      "slug": "from-s4",
+      "titleJa": "フロム -閉ざされた街-",
+      "title": "From",
+      "originalLine": "From · シーズン4",
+      "genre": "horror",
+      "primaryCategory": "ホラー",
       "tags": [
-        "韓国ドラマ",
-        "日韓共演"
+        "ホラー",
+        "ミステリー"
       ],
-      "yearTag": "2026",
-      "seasonTag": "S2",
-      "description": "イ・ドンウクとキム・ヘジュン主演、S1で世界的高評価を獲得した韓国犯罪スリラーの続編。シーズン2から岡田将生と玄理がメインキャストとして参戦。岡田将生はバビロン東アジア支部の謎めいた傭兵Jを演じ、主人公の亡き叔父の過去に深く関わる。全8話、Disney+で毎週水曜日配信中。",
-      "highlight": "「岡田将生が韓国ドラマに参戦する」——それだけで画面は変わる。日本が韓国クライムスリラーに本格合流する記念碑的なシーズン2。",
-      "reviewNote": "S1公開時から「イ・ドンウクがようやくはまり役を見つけた」と話題だった韓国犯罪スリラーが、S2で岡田将生を迎えてスケールアップ。「韓国ドラマ×日本の実力派俳優」という方程式の最新事例。全8話、毎週水曜配信。",
-      "whyPick": "「岡田将生の韓国ドラマ出演」という日本独自の切り口が最大の差別化要素。S1の世界的評価という前提があるうえに、日本人視聴者が感情移入できるエントリーポイントが生まれた。",
-      "watchPoint": "S1からの視聴を推奨。S1は比較的コンパクトで、S2前の予習として負担は小さい。岡田将生のアクションシーンはS1にはない新要素なので、S1既視聴者も新鮮に楽しめる。",
-      "mood": [
-        "スリリング",
-        "ダーク",
-        "スタイリッシュ",
-        "アクション"
-      ],
-      "appealTags": [
-        "岡田将生",
-        "イ・ドンウク",
-        "韓国ドラマ",
-        "Disney+",
-        "日韓共演"
-      ],
-      "recommendationText": "岡田将生が傭兵として韓国犯罪スリラーに参戦。日韓共演の化学反応がS2最大の見どころ。",
-      "streaming": {
-        "service": "Disney+",
-        "class": "disney",
-        "url": "https://www.disneyplus.com/ja-jp/",
-        "since": "2026年7月〜毎週水曜"
+      "releaseLabel": "2026年11月20日配信開始予定",
+      "description": "一度入ると抜け出せず、夜になると化け物が現れる森の中の小さな町。閉じ込められた住民たちの生き残りを描くサバイバル・ホラーのシーズン4。U-NEXT独占配信。町の謎がどこまで明かされるのか注目しています。",
+      "imageUrl": "./images/guides/from-s4.webp",
+      "imageAlt": "フロム -閉ざされた街- シーズン4の作品画像",
+      "link": {
+        "url": "https://www.unext.co.jp/ja/press-room/2026-11-unext-lineup",
+        "type": "external",
+        "label": "U-NEXTの配信情報を見る"
       },
-      "hasDetailPage": true,
-      "detailUrl": "./titles/killers-shop-s2.html",
-      "seriesOverview": "イ・ドンウク主演の韓国犯罪スリラー続編。S2から岡田将生・玄理が参戦。全8話、Disney+で毎週水曜日配信。"
+      "streaming": {
+        "service": "U-NEXT",
+        "url": null,
+        "since": "2026年11月20日",
+        "class": "unext"
+      },
+      "rtScore": null,
+      "youtubeId": null,
+      "yearTag": null,
+      "seasonTag": null,
+      "highlight": null,
+      "hasDetailPage": false,
+      "detailUrl": null
+    },
+    {
+      "slug": "nocturne",
+      "titleJa": "ノクターン",
+      "title": "Nocturne",
+      "originalLine": "Nocturne",
+      "genre": "crime",
+      "primaryCategory": "犯罪ドラマ",
+      "tags": [
+        "犯罪",
+        "サスペンス"
+      ],
+      "releaseLabel": "2026年10月30日配信開始",
+      "description": "静かな町へ移った元軍人の刑事ジョナ・リンが、町と家族を脅かす連続殺人犯ユレク・ヴァルターを追う犯罪サスペンス。原作はラーシュ・ケプレルの北欧ミステリー、ヨーナ・リンナ・シリーズ。リーヴ・シュレイバー、ザジー・ビーツ出演。",
+      "imageUrl": "./images/guides/autumn-2026-06-nocturne.webp",
+      "imageAlt": "ノクターンのイメージイラスト",
+      "link": {
+        "url": "./guides/pickup-2026-autumn.html#nocturne",
+        "type": "internal"
+      },
+      "streaming": {
+        "service": "Apple TV",
+        "url": "https://tv.apple.com/jp/show/%E3%83%8E%E3%82%AF%E3%82%BF%E3%83%BC%E3%83%B3/umc.cmc.4cfsq1juke72zutv5xp0pw3rj",
+        "since": "2026年10月30日",
+        "class": "apple"
+      },
+      "rtScore": null,
+      "youtubeId": null,
+      "yearTag": null,
+      "seasonTag": null,
+      "highlight": null,
+      "hasDetailPage": false,
+      "detailUrl": "./guides/pickup-2026-autumn.html#nocturne"
+    },
+    {
+      "slug": "carrie",
+      "titleJa": "キャリー",
+      "title": "Carrie",
+      "originalLine": "Carrie",
+      "genre": "horror",
+      "primaryCategory": "ホラー",
+      "tags": [
+        "ホラー",
+        "スティーヴン・キング原作"
+      ],
+      "releaseLabel": "2026年10月7日配信開始",
+      "description": "スティーヴン・キングの代表作を、ザ・ホーンティング・オブ・ヒルハウスのマイク・フラナガンが全8話でドラマ化。孤立した高校生と支配的な母親という原作の核に、SNSやサイバーいじめなど現代の高校生活を重ねた心理ホラーです。",
+      "imageUrl": "./images/guides/autumn-2026-01-carrie.webp",
+      "imageAlt": "キャリーのイメージイラスト",
+      "link": {
+        "url": "./guides/pickup-2026-autumn.html#carrie",
+        "type": "internal"
+      },
+      "streaming": {
+        "service": "Prime Video",
+        "url": "https://www.primevideo.com/-/ja/detail/0QHLPZ8O1W9VTEDNG03QCGAPI2",
+        "since": "2026年10月7日",
+        "class": "prime"
+      },
+      "rtScore": null,
+      "youtubeId": null,
+      "yearTag": null,
+      "seasonTag": null,
+      "highlight": null,
+      "hasDetailPage": false,
+      "detailUrl": "./guides/pickup-2026-autumn.html#carrie"
+    },
+    {
+      "slug": "mindhunter",
+      "titleJa": "マインドハンター",
+      "title": "Mindhunter",
+      "originalLine": "Mindhunter · シーズン1〜2",
+      "genre": "crime",
+      "primaryCategory": "犯罪ドラマ",
+      "tags": [
+        "犯罪",
+        "心理サスペンス"
+      ],
+      "releaseLabel": "配信中",
+      "description": "1970年代後半、FBI捜査官が収監中の連続殺人犯へのインタビューを重ね、犯罪プロファイリングの手法を築いていく犯罪心理サスペンス。デヴィッド・フィンチャーが製作総指揮・監督。会話だけで生まれる緊張感に圧倒される、管理人おすすめの傑作です。",
+      "imageUrl": "./images/guides/netflix-35-main-03-mindhunter.webp",
+      "imageAlt": "マインドハンターのイメージイラスト",
+      "link": {
+        "url": "./guides/netflix-best-20.html#mindhunter",
+        "type": "internal"
+      },
+      "streaming": {
+        "service": "Netflix",
+        "url": "https://www.netflix.com/jp/title/80114855",
+        "since": "配信中",
+        "class": "netflix"
+      },
+      "rtScore": null,
+      "youtubeId": null,
+      "yearTag": null,
+      "seasonTag": null,
+      "highlight": null,
+      "hasDetailPage": false,
+      "detailUrl": "./guides/netflix-best-20.html#mindhunter"
     }
   ]
 }

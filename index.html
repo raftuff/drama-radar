@@ -41,27 +41,20 @@
   "description": "海外ドラマの話題作・新作情報、管理人の視聴記録・レビュー・年間BESTを紹介する個人サイト。2017年から続く視聴記録アーカイブも公開中。"
 }
 </script>
-<!-- 構造化データ: ItemList（今週のピックアップ作品） -->
+<!-- 構造化データ: ItemList（ピックアップ作品。data.json の掲載内容と合わせる） -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "ItemList",
-  "name": "今週のピックアップ作品",
+  "name": "ピックアップ作品",
   "url": "https://raftuff.github.io/drama-radar/",
   "itemListElement": [
-    {"@type": "ListItem", "position": 1,  "name": "Human Vapor",                      "url": "https://raftuff.github.io/drama-radar/#gas-ningen"},
-    {"@type": "ListItem", "position": 2,  "name": "The Bear S5",                      "url": "https://raftuff.github.io/drama-radar/#the-bear-s5"},
-    {"@type": "ListItem", "position": 3,  "name": "The Eternaut",                     "url": "https://raftuff.github.io/drama-radar/#el-eternauta"},
-    {"@type": "ListItem", "position": 4,  "name": "Secrets We Keep",                  "url": "https://raftuff.github.io/drama-radar/#secrets-we-keep"},
-    {"@type": "ListItem", "position": 5,  "name": "The Boroughs S1",                  "url": "https://raftuff.github.io/drama-radar/#the-boroughs-s1"},
-    {"@type": "ListItem", "position": 6,  "name": "Widow's Bay S1",                   "url": "https://raftuff.github.io/drama-radar/#widows-bay-s1"},
-    {"@type": "ListItem", "position": 7,  "name": "Margo's Got Money Troubles S1",    "url": "https://raftuff.github.io/drama-radar/#margos-got-money-troubles-s1"},
-    {"@type": "ListItem", "position": 8,  "name": "The Diplomat S3",                  "url": "https://raftuff.github.io/drama-radar/#the-diplomat-s3"},
-    {"@type": "ListItem", "position": 9,  "name": "Star City S1",                     "url": "https://raftuff.github.io/drama-radar/#star-city-s1"},
-    {"@type": "ListItem", "position": 10,  "name": "A Good Girl's Guide to Murder S2", "url": "https://raftuff.github.io/drama-radar/#a-good-girls-guide-to-murder-s2"},
-    {"@type": "ListItem", "position": 11, "name": "Maximum Pleasure Guaranteed S1",   "url": "https://raftuff.github.io/drama-radar/#maximum-pleasure-guaranteed-s1"},
-    {"@type": "ListItem", "position": 12, "name": "Sugar S2",                         "url": "https://raftuff.github.io/drama-radar/#sugar-s2"},
-    {"@type": "ListItem", "position": 13, "name": "Beef S2",                          "url": "https://raftuff.github.io/drama-radar/#beef-s2"}
+    {"@type": "ListItem", "position": 1, "name": "12 12 12", "url": "https://raftuff.github.io/drama-radar/#12-12-12"},
+    {"@type": "ListItem", "position": 2, "name": "ブラック・ダヴ", "url": "https://raftuff.github.io/drama-radar/#black-doves-s2"},
+    {"@type": "ListItem", "position": 3, "name": "フロム -閉ざされた街-", "url": "https://raftuff.github.io/drama-radar/#from-s4"},
+    {"@type": "ListItem", "position": 4, "name": "ノクターン", "url": "https://raftuff.github.io/drama-radar/#nocturne"},
+    {"@type": "ListItem", "position": 5, "name": "キャリー", "url": "https://raftuff.github.io/drama-radar/#carrie"},
+    {"@type": "ListItem", "position": 6, "name": "マインドハンター", "url": "https://raftuff.github.io/drama-radar/#mindhunter"}
   ]
 }
 </script>
@@ -494,6 +487,49 @@ a.streaming-badge.apple     { background: #444; }
 a.streaming-badge.paramount { background: #0064ff; }
 a.streaming-badge.unext     { background: #3d1f8c; }
 
+/* ===== ピックアップ作品カード（PICK UP タブ専用。ジャンル別アーカイブは従来の .card のまま） ===== */
+.editorial-updated { margin-left: 10px; font-size: 12px; font-weight: 600; color: #9ca3af; }
+.editorial-updated:empty { display: none; }
+.cards-grid.pickup-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+@media (max-width: 959px) { .cards-grid.pickup-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 640px) { .cards-grid.pickup-grid { grid-template-columns: minmax(0, 1fr); gap: 16px; } }
+.pk-card .card-body { padding: 14px 16px 12px; gap: 7px; }
+.pk-date { font-size: 11px; font-weight: 700; color: var(--accent); letter-spacing: 0.2px; }
+.pk-title { font-size: 16px; font-weight: 800; line-height: 1.35; color: var(--text); }
+.pk-title a { color: inherit; text-decoration: none; }
+.pk-title a:hover { color: var(--accent); }
+.pk-orig { font-size: 11px; color: var(--text-muted); margin-top: -3px; }
+.pk-card .card-desc { font-size: 12.5px; line-height: 1.75; }
+.pk-foot {
+  border-top: 1px solid var(--border);
+  padding: 10px 16px 12px;
+  display: flex; flex-direction: column; align-items: flex-start; gap: 8px;
+}
+.pk-service {
+  display: inline-block; font-size: 11px; font-weight: 700;
+  padding: 4px 11px; border-radius: 6px; color: #fff; white-space: nowrap;
+}
+.pk-service.netflix { background: #e50914; }
+.pk-service.prime   { background: #00a8e0; }
+.pk-service.disney  { background: #113ccf; }
+.pk-service.apple   { background: #444; }
+.pk-service.unext   { background: #3d1f8c; }
+.pk-link { font-size: 12px; font-weight: 700; color: var(--accent); text-decoration: none; min-height: 18px; }
+.pk-link:hover { text-decoration: underline; }
+.pk-link.is-external { color: var(--text-muted); }
+.pk-link.is-external:hover { color: var(--accent); }
+.pk-nolink { font-size: 11.5px; color: #9ca3af; min-height: 18px; }
+/* 画像がまだない作品：作品名の文字タイル */
+.pk-noimg {
+  width: 100%; height: 100%;
+  display: flex; flex-direction: column; justify-content: flex-end;
+  padding: 14px 16px;
+  background: linear-gradient(145deg, #1d1f26 0%, #2b2f3a 100%);
+  color: #fff;
+}
+.pk-noimg-title { font-size: 18px; font-weight: 900; line-height: 1.3; }
+.pk-noimg-sub { font-size: 11px; font-weight: 700; color: rgba(255,255,255,0.55); margin-top: 3px; }
+
 /* ===== シェアバー ===== */
 .card-share {
   border-top: 1px solid var(--border);
@@ -897,7 +933,7 @@ footer a:hover { text-decoration: underline; }
 <nav class="genre-nav" aria-label="タブナビゲーション">
   <div class="genre-nav-inner" role="tablist">
     <button class="tab-btn tab-weekly active" data-tab="weekly" role="tab" aria-selected="true">
-      今週のピックアップ作品<span class="tab-new-badge">NEW</span>
+      ピックアップ作品<span class="tab-new-badge">NEW</span>
     </button>
     <button class="tab-btn" data-tab="suspense" role="tab" aria-selected="false">サスペンス・ミステリー</button>
     <button class="tab-btn" data-tab="crime" role="tab" aria-selected="false">犯罪ドラマ</button>
@@ -918,9 +954,9 @@ footer a:hover { text-decoration: underline; }
       <h2 class="editorial-title">
         ピックアップ作品
       </h2>
-      <span class="editorial-count" id="count">—作品</span>
+      <span class="editorial-count"><span id="count">—作品</span><span class="editorial-updated" id="pickup-updated"></span></span>
     </div>
-    <p class="editorial-desc">海外レビューと日本配信情報をもとに、いま注目の作品や評価の高い近作、DRAMA RADARが注目する作品などを中心に不定期更新します。</p>
+    <p class="editorial-desc">新作・話題作から管理人おすすめの傑作まで、DRAMA RADARが今注目する6作品を紹介します。</p>
   </div>
 
   <!-- ジャンル別 セクションヘッダー（ジャンルタブ時のみ表示） -->
@@ -1248,6 +1284,12 @@ function render(data, archive) {
   /* showsData = 全作品（シェアボタンが参照） */
   showsData = Array.from(map.values());
 
+  /* ピックアップの更新日 */
+  var ud = parseDateStr(data.updated);
+  if (/^\d{4}-\d{2}-\d{2}$/.test(ud)) {
+    document.getElementById('pickup-updated').textContent = ud.replace(/-/g, '.') + ' 更新';
+  }
+
   /* デフォルトタブを表示 */
   showTab('weekly');
 
@@ -1285,7 +1327,8 @@ function showTab(tabKey) {
 
     document.getElementById('count').textContent = weeklyShows.length + '作品';
 
-    grid.innerHTML = weeklyShows.map(function(s) { return buildCard(s, null); }).join('');
+    grid.classList.add('pickup-grid');
+    grid.innerHTML = weeklyShows.map(function(s, i) { return buildPickupCard(s, i + 1); }).join('');
 
   } else {
     /* === ジャンルタブ === */
@@ -1305,6 +1348,7 @@ function showTab(tabKey) {
 
     document.getElementById('genre-count-text').textContent = filtered.length + '作品';
 
+    grid.classList.remove('pickup-grid');
     grid.innerHTML = filtered.length > 0
       ? filtered.map(function(s) { return buildCard(s, s.pickedLabel); }).join('')
       : '<div class="state-empty"><div class="state-empty-icon">📡</div><p class="state-empty-msg">このジャンルのアーカイブはまだありません。</p><p class="state-empty-sub">今後の週刊ピックアップで追加予定です。</p></div>';
@@ -1382,9 +1426,9 @@ function buildCard(show, pickedLabel) {
       <span class="streaming-since">${esc(show.streaming.since)}〜</span>
     </div>
     <div class="streaming-badges">
-      <a class="streaming-badge ${esc(show.streaming.class)}"
+      ${show.streaming.url ? `<a class="streaming-badge ${esc(show.streaming.class)}"
          href="${esc(show.streaming.url)}"
-         target="_blank" rel="noopener noreferrer">${esc(show.streaming.service)}</a>
+         target="_blank" rel="noopener noreferrer">${esc(show.streaming.service)}</a>` : `<span class="streaming-badge ${esc(show.streaming.class)}">${esc(show.streaming.service)}</span>`}
     </div>
   </div>
   <div class="card-share">
@@ -1402,6 +1446,71 @@ function buildCard(show, pickedLabel) {
   </div>
 </article>`;
 }
+
+/* =================================================================
+   ピックアップ作品カード（PICK UP タブ）
+   サムネイル → 配信開始日 → 作品名 → 原題・シーズン → ジャンル → 紹介文 → 配信サービス → 詳細リンク
+   link.type: internal（DRAMA RADAR内の記事）/ external（公式作品ページ）。link が null の作品はリンクなし
+================================================================= */
+function buildPickupCard(show, pos) {
+  var link = show.link || null;
+  var ext  = link && link.type === 'external';
+  function trackAttrs() {
+    return ' data-pickup="1" data-title="' + esc(show.titleJa) + '" data-pos="' + pos +
+           '" data-service="' + esc(show.streaming.service) + '" data-type="' + (ext ? 'external' : 'internal') + '"' +
+           (ext ? ' target="_blank" rel="noopener noreferrer"' : '');
+  }
+  var href = link ? esc(link.url) : '';
+
+  var imgHtml = show.imageUrl
+    ? '<img src="' + esc(show.imageUrl) + '" width="1280" height="720" alt="' + esc(show.imageAlt || '') + '" loading="lazy" decoding="async">'
+    : '<div class="pk-noimg"><span class="pk-noimg-title">' + esc(show.titleJa) + '</span>' +
+      (show.originalLine ? '<span class="pk-noimg-sub">' + esc(show.originalLine) + '</span>' : '') + '</div>';
+  var thumb = link
+    ? '<a class="card-image-link" href="' + href + '"' + trackAttrs() + ' tabindex="-1" aria-hidden="true">' + imgHtml + '</a>'
+    : imgHtml;
+
+  var titleHtml = link ? '<a href="' + href + '"' + trackAttrs() + '>' + esc(show.titleJa) + '</a>' : esc(show.titleJa);
+  var tags = (show.tags || []).slice(0, 3).map(function(t) { return '<span class="tag">' + esc(t) + '</span>'; }).join('');
+
+  var linkHtml;
+  if (!link) {
+    linkHtml = '<span class="pk-nolink" aria-hidden="true"></span>';   /* 確認できたリンク先がない作品：高さだけ確保 */
+  } else if (ext) {
+    linkHtml = '<a class="pk-link is-external" href="' + href + '"' + trackAttrs() + '>' + esc(link.label || (show.streaming.service + 'の公式作品ページへ')) + ' ↗</a>';
+  } else {
+    linkHtml = '<a class="pk-link" href="' + href + '"' + trackAttrs() + '>作品紹介・注目ポイントを見る →</a>';
+  }
+
+  return `
+<article class="card pk-card" id="${esc(show.slug)}" data-genre="${esc(show.genre)}">
+  <div class="card-thumb">${thumb}</div>
+  <div class="card-body">
+    <p class="pk-date">${esc(show.releaseLabel)}</p>
+    <h3 class="pk-title">${titleHtml}</h3>
+    ${show.originalLine ? `<p class="pk-orig" lang="en">${esc(show.originalLine)}</p>` : ''}
+    <div class="card-tags">${tags}</div>
+    <p class="card-desc">${esc(show.description)}</p>
+  </div>
+  <div class="pk-foot">
+    <span class="pk-service ${esc(show.streaming.class)}">${esc(show.streaming.service)}</span>
+    ${linkHtml}
+  </div>
+</article>`;
+}
+
+/* GA4：ピックアップ作品からの遷移（画像・作品名・詳細リンク）。#grid に1回だけ登録し、二重発火を防ぐ */
+document.getElementById('grid').addEventListener('click', function(ev) {
+  var a = ev.target.closest ? ev.target.closest('a[data-pickup]') : null;
+  if (!a || typeof gtag !== 'function') return;
+  gtag('event', 'pickup_click', {
+    work_title: a.dataset.title,
+    card_position: Number(a.dataset.pos),
+    streaming_service: a.dataset.service,
+    link_url: a.href,
+    link_type: a.dataset.type
+  });
+});
 
 /* =================================================================
    起動
