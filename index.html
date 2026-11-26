@@ -1,1521 +1,657 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>DRAMA RADAR｜海外ドラマの話題作・レビュー・視聴記録</title>
-<meta name="description" content="DRAMA RADARは、海外ドラマを中心に話題の新作情報、実際に視聴した作品のレビュー、2017年から続く視聴記録や年間BESTを紹介する個人サイトです。">
-<link rel="canonical" href="https://raftuff.github.io/drama-radar/">
-<meta name="theme-color" content="#e63946">
-<!-- Favicon / App Icon -->
-<link rel="icon" type="image/png" sizes="32x32" href="https://raftuff.github.io/drama-radar/favicon-32x32.png?v=20260612-2">
-<link rel="icon" type="image/png" sizes="192x192" href="https://raftuff.github.io/drama-radar/icon-192.png?v=20260612-2">
-<link rel="shortcut icon" href="https://raftuff.github.io/drama-radar/favicon.ico?v=20260612-2">
-<link rel="apple-touch-icon" sizes="180x180" href="https://raftuff.github.io/drama-radar/apple-touch-icon.png?v=20260612-2">
-<!-- OGP -->
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://raftuff.github.io/drama-radar/">
-<meta property="og:site_name" content="DRAMA RADAR">
-<meta property="og:title" content="DRAMA RADAR｜海外ドラマの話題作・レビュー・視聴記録">
-<meta property="og:description" content="海外ドラマの話題作・新作情報、管理人の視聴記録・レビュー・年間BESTを紹介する個人サイト。2017年から続く視聴記録アーカイブも公開中。">
-<meta property="og:image" content="https://raftuff.github.io/drama-radar/images/hero-home-theater.jpg?v=20261004">
-<meta property="og:image:width" content="1672">
-<meta property="og:image:height" content="941">
-<!-- Twitter Card -->
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="DRAMA RADAR｜海外ドラマの話題作・レビュー・視聴記録">
-<meta name="twitter:description" content="海外ドラマの話題作・新作情報、管理人の視聴記録・レビュー・年間BESTを紹介する個人サイト。2017年から続く視聴記録アーカイブも公開中。">
-<meta name="twitter:image" content="https://raftuff.github.io/drama-radar/images/hero-home-theater.jpg?v=20261004">
-<!-- Cache control (補助) -->
-<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
-<meta http-equiv="Pragma" content="no-cache">
-<meta http-equiv="Expires" content="0">
-<!-- 構造化データ: WebSite -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "WebSite",
-  "name": "DRAMA RADAR｜海外ドラマの話題作・レビュー・視聴記録",
-  "alternateName": "DRAMA RADAR",
-  "url": "https://raftuff.github.io/drama-radar/",
-  "description": "海外ドラマの話題作・新作情報、管理人の視聴記録・レビュー・年間BESTを紹介する個人サイト。2017年から続く視聴記録アーカイブも公開中。"
-}
-</script>
-<!-- 構造化データ: ItemList（ピックアップ作品。data.json の掲載内容と合わせる） -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "ItemList",
-  "name": "ピックアップ作品",
-  "url": "https://raftuff.github.io/drama-radar/",
-  "itemListElement": [
-    {"@type": "ListItem", "position": 1, "name": "12 12 12", "url": "https://raftuff.github.io/drama-radar/#12-12-12"},
-    {"@type": "ListItem", "position": 2, "name": "ブラック・ダヴ", "url": "https://raftuff.github.io/drama-radar/#black-doves-s2"},
-    {"@type": "ListItem", "position": 3, "name": "フロム -閉ざされた街-", "url": "https://raftuff.github.io/drama-radar/#from-s4"},
-    {"@type": "ListItem", "position": 4, "name": "ノクターン", "url": "https://raftuff.github.io/drama-radar/#nocturne"},
-    {"@type": "ListItem", "position": 5, "name": "キャリー", "url": "https://raftuff.github.io/drama-radar/#carrie"},
-    {"@type": "ListItem", "position": 6, "name": "マインドハンター", "url": "https://raftuff.github.io/drama-radar/#mindhunter"}
-  ]
-}
-</script>
-<style>
-/* ===== RESET & BASE ===== */
-:root {
-  color-scheme: light;
-  --bg: #f4f5f7;
-  --surface: #ffffff;
-  --border: #e2e6ea;
-  --text: #1a1d23;
-  --text-muted: #6b7280;
-  --accent: #e63946;
-  --accent-dark: #c0303c;
-  --tag-bg: #eef2ff;
-  --tag-text: #3730a3;
-  --shadow-sm: 0 1px 4px rgba(0,0,0,0.06);
-  --shadow: 0 2px 14px rgba(0,0,0,0.09);
-  --shadow-hover: 0 8px 32px rgba(0,0,0,0.16);
-  --radius: 14px;
-}
-* { box-sizing: border-box; margin: 0; padding: 0; }
-body {
-  font-family: -apple-system, BlinkMacSystemFont, 'Hiragino Kaku Gothic ProN',
-    'Hiragino Sans', 'Noto Sans JP', sans-serif;
-  background: var(--bg);
-  color: var(--text);
-  line-height: 1.6;
-  min-height: 100vh;
-}
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-/* ===== HERO ===== */
-.hero {
-  position: relative;
-  overflow: hidden;
-  background-color: #0c0c10;
-  height: clamp(420px, 52vw, 680px);
-}
-.hero-visual {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  /* テレビと宇宙人たちが残るよう、やや下寄りでトリミング */
-  object-position: 50% 62%;
-  display: block;
-}
-.hero-shade {
-  position: absolute;
-  inset: 0;
-  /* 文字のある左上だけを自然に沈める（イラスト全体は暗くしない） */
-  background:
-    radial-gradient(ellipse 52% 60% at 18% 26%, rgba(6,6,10,0.62) 0%, rgba(6,6,10,0.30) 55%, transparent 100%);
-  pointer-events: none;
-}
-.hero::after {
-  content: '';
-  position: absolute;
-  bottom: 0; left: 0; right: 0;
-  height: 1px;
-  background: linear-gradient(90deg, transparent 0%, rgba(200,140,60,0.4) 40%, rgba(200,140,60,0.4) 60%, transparent 100%);
-}
-.hero-inner {
-  position: relative;
-  z-index: 1;
-  width: 100%;
-  max-width: 1100px;
-  margin: 0 auto;
-  padding: clamp(40px, 6vw, 84px) 24px 0;
-  /* ロゴ → キャッチ → リードを1グループとして、DOM順のまま縦に積む */
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-}
-.hero-title { margin: 0; font-weight: normal; line-height: 1; display: flex; flex-direction: column; align-items: flex-start; }
-.hero-logo {
-  display: block;
-  flex: none;
-  aspect-ratio: 1200 / 187; /* 画像の読み込み前から高さを確保し、縦横比を固定 */
-  width: clamp(300px, 36vw, 500px);
-  height: auto; /* 縦横比を維持 */
-  filter: drop-shadow(0 2px 10px rgba(0,0,0,0.45));
-}
-.hero-tagline {
-  display: block;
-  margin-top: clamp(14px, 1.6vw, 22px);
-  font-family: inherit; /* サイト共通のゴシック（body と同じ） */
-  font-size: clamp(19px, 1.9vw, 26px);
-  font-weight: 600;
-  letter-spacing: 0.12em;
-  color: #fff;
-  text-shadow: 0 1px 8px rgba(0,0,0,0.55);
-}
-.hero-subtitle {
-  margin-top: 12px;
-  font-size: 12.5px; font-weight: 500;
-  line-height: 1.7;
-  color: rgba(255,255,255,0.68);
-  letter-spacing: 0.04em;
-  text-shadow: 0 1px 6px rgba(0,0,0,0.6);
-}
-.hero-phrase { display: inline-block; } /* 文節の途中で改行しない */
-/* 公式X：ヒーロー右上の小さな丸ボタン（PCは右上、更新日は右下） */
-.hero-x {
-  position: absolute; z-index: 2;
-  top: 16px; right: 16px;
-  width: 36px; height: 36px; border-radius: 50%;
-  display: flex; align-items: center; justify-content: center;
-  color: #fff; background: rgba(6,6,10,0.55);
-  border: 1px solid rgba(255,255,255,0.22);
-  transition: background 0.15s, border-color 0.15s;
-}
-.hero-x:hover { background: var(--accent); border-color: var(--accent); }
-.hero-x:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+  <!-- Google tag (gtag.js) - GA4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-45LHMV58RH"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-45LHMV58RH');
+  </script>
 
-/* ===== TAB NAV ===== */
-.genre-nav {
-  background: var(--surface);
-  border-bottom: 1px solid var(--border);
-  position: sticky;
-  top: 0;
-  z-index: 100;
-  box-shadow: 0 2px 10px rgba(0,0,0,0.07);
-}
-.genre-nav-inner {
-  max-width: 1100px;
-  margin: 0 auto;
-  padding: 12px 24px;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  align-items: center;
-}
+  <title>FICTION RADAR｜海外小説の話題作・名作ガイド</title>
+  <meta name="description" content="海外の受賞作、映像化原作、注目の新刊から、日本語で読める次の一冊を探すWebマガジン。サスペンス・犯罪小説・社会派文学・ディストピアを中心に紹介。" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://raftuff.github.io/fiction-radar/" />
 
-/* 共通タブボタン（ピル型） */
-.tab-btn {
-  background: transparent;
-  border: 1px solid var(--border);
-  padding: 7px 16px;
-  font-size: 13px; font-weight: 600;
-  color: var(--text-muted);
-  cursor: pointer;
-  border-radius: 20px;
-  transition: color 0.15s, border-color 0.15s, background 0.15s, box-shadow 0.15s, opacity 0.15s;
-  font-family: inherit;
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  white-space: nowrap;
-  line-height: 1.4;
-}
-.tab-btn:hover {
-  border-color: var(--accent);
-  color: var(--accent);
-  background: rgba(230,57,70,0.04);
-}
-.tab-btn.active {
-  border-color: var(--accent);
-  color: var(--accent);
-  background: rgba(230,57,70,0.07);
-}
-/* ブラウザデフォルト青アウトライン除去 */
-.tab-btn:focus { outline: none; }
-/* focus-visible: 赤系アウトライン（アクセシビリティ維持） */
-.tab-btn:focus-visible {
-  outline: 2px solid rgba(230,57,70,0.45);
-  outline-offset: 3px;
-  border-radius: 20px;
-}
+  <!-- OGP -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="FICTION RADAR" />
+  <meta property="og:locale" content="ja_JP" />
+  <meta property="og:title" content="FICTION RADAR｜海外小説の話題作・名作ガイド" />
+  <meta property="og:description" content="海外の受賞作、映像化原作、注目の新刊から、日本語で読める次の一冊を探すWebマガジン。サスペンス・犯罪小説・社会派文学・ディストピアを中心に紹介。" />
+  <meta property="og:url" content="https://raftuff.github.io/fiction-radar/" />
+  <meta property="og:image" content="https://raftuff.github.io/fiction-radar/assets/images/main-visual.png" />
 
-/* 今週タブ — 非選択時は他タブと同様、選択中のみ赤背景 */
-.tab-btn.tab-weekly {
-  font-weight: 700;
-  /* 非選択時は .tab-btn 共通スタイル（白背景・グレー文字）を継承 */
-}
-.tab-btn.tab-weekly:hover {
-  border-color: var(--accent);
-  color: var(--accent);
-  background: rgba(230,57,70,0.04);
-}
-.tab-btn.tab-weekly.active {
-  background: var(--accent);
-  border-color: var(--accent);
-  color: #fff;
-  box-shadow: 0 2px 10px rgba(230,57,70,0.28);
-}
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="FICTION RADAR｜海外小説の話題作・名作ガイド" />
+  <meta name="twitter:description" content="海外の受賞作、映像化原作、注目の新刊から、日本語で読める次の一冊を探すWebマガジン。" />
+  <meta name="twitter:image" content="https://raftuff.github.io/fiction-radar/assets/images/main-visual.png" />
 
-/* NEWバッジ — 非選択時は赤バッジ、選択時（赤背景上）は半透明白 */
-.tab-new-badge {
-  display: inline-block;
-  background: var(--accent);
-  color: #fff;
-  font-size: 8px;
-  font-weight: 800;
-  letter-spacing: 0.5px;
-  padding: 2px 5px;
-  border-radius: 3px;
-  line-height: 13px;
-  flex-shrink: 0;
-}
-.tab-btn.tab-weekly.active .tab-new-badge {
-  background: rgba(255,255,255,0.25);
-}
+  <!-- JSON-LD: WebSite -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "FICTION RADAR",
+    "alternateName": "海外小説の話題作・名作ガイド",
+    "url": "https://raftuff.github.io/fiction-radar/",
+    "inLanguage": "ja",
+    "description": "海外の受賞作、映像化原作、注目の新刊から、日本語で読める次の一冊を探すWebマガジン。サスペンス・犯罪小説・社会派文学・ディストピアを中心に紹介。"
+  }
+  </script>
 
-/* ===== MAIN ===== */
-main {
-  max-width: 1100px;
-  margin: 0 auto;
-  padding: 40px 24px 60px;
-}
-
-/* ===== EDITORIAL SECTION HEADER ===== */
-.section-editorial {
-  margin-bottom: 36px;
-  padding-bottom: 28px;
-  border-bottom: 1px solid var(--border);
-}
-.editorial-label {
-  display: inline-block;
-  background: var(--accent);
-  color: #fff;
-  font-size: 10px; font-weight: 800;
-  letter-spacing: 2.5px;
-  padding: 4px 11px;
-  border-radius: 3px;
-  margin-bottom: 14px;
-}
-.editorial-label.archive-label {
-  background: #374151;
-}
-.editorial-heading-row {
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 16px;
-  flex-wrap: wrap;
-  margin-bottom: 10px;
-}
-.editorial-title {
-  font-size: clamp(20px, 2.8vw, 28px);
-  font-weight: 900;
-  letter-spacing: -0.5px;
-  color: var(--text);
-  line-height: 1.2;
-}
-.editorial-title .hl { color: var(--accent); }
-.editorial-count {
-  font-size: 13px; font-weight: 600;
-  color: var(--text-muted);
-  white-space: nowrap;
-  flex-shrink: 0;
-}
-.editorial-rule {
-  width: 36px; height: 2px;
-  background: var(--accent);
-  border-radius: 2px;
-  margin-bottom: 12px;
-}
-.editorial-desc {
-  font-size: 13px;
-  color: var(--text-muted);
-  line-height: 1.75;
-}
-
-/* ===== CARDS GRID ===== */
-.cards-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-  gap: 22px;
-}
-
-/* ===== CARD ===== */
-.card {
-  background: var(--surface);
-  border-radius: var(--radius);
-  border: 1px solid var(--border);
-  overflow: hidden;
-  box-shadow: var(--shadow);
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
-  display: flex;
-  flex-direction: column;
-  scroll-margin-top: 80px;
-}
-.card:hover { transform: translateY(-4px); box-shadow: var(--shadow-hover); }
-.card.hidden { display: none; }
-
-/* サムネ */
-.card-thumb {
-  position: relative;
-  aspect-ratio: 16 / 9;
-  overflow: hidden;
-  background: #111;
-  flex-shrink: 0;
-}
-.card-thumb img {
-  width: 100%; height: 100%;
-  object-fit: cover; object-position: center 20%;
-  display: block;
-  transition: transform 0.35s ease;
-}
-.card:hover .card-thumb img { transform: scale(1.05); }
-
-/* ジャンル別カラーバー */
-.card[data-genre="suspense"] .card-thumb::after { background: #7c3aed; }
-.card[data-genre="sf"]       .card-thumb::after { background: #0284c7; }
-.card[data-genre="crime"]    .card-thumb::after { background: #dc2626; }
-.card[data-genre="action"]   .card-thumb::after { background: #ea580c; }
-.card[data-genre="detective"].card-thumb::after { background: #0891b2; }
-.card-thumb::after {
-  content: '';
-  position: absolute; bottom: 0; left: 0; right: 0;
-  height: 3px; background: #aaa;
-}
-
-/* RTバッジ（サムネ上） */
-.rt-badge {
-  position: absolute; top: 10px; right: 10px;
-  background: rgba(0,0,0,0.72);
-  backdrop-filter: blur(8px);
-  -webkit-backdrop-filter: blur(8px);
-  border-radius: 8px;
-  padding: 5px 9px;
-  display: flex; align-items: center; gap: 5px;
-  border: 1px solid rgba(255,255,255,0.12);
-  z-index: 2; /* オーバーレイの上に表示 */
-}
-.rt-badge .tomato { font-size: 13px; line-height: 1; }
-.rt-badge .score { font-size: 13px; font-weight: 800; color: #ff6b35; line-height: 1; }
-
-/* カード本文 */
-.card-body { padding: 16px 18px 12px; flex: 1; display: flex; flex-direction: column; gap: 9px; }
-.card-title { font-size: 15px; font-weight: 800; line-height: 1.3; color: var(--text); }
-.card-title-ja { font-size: 11px; color: var(--text-muted); margin-top: 2px; }
-
-.card-tags { display: flex; flex-wrap: wrap; gap: 5px; }
-.tag { background: var(--tag-bg); color: var(--tag-text); font-size: 11px; font-weight: 600; padding: 2px 8px; border-radius: 20px; }
-.tag.year   { background: #fef3c7; color: #92400e; }
-.tag.season { background: #f0fdf4; color: #166534; }
-
-/* ピックアップ日表示（アーカイブタブのみ） */
-.card-picked-label {
-  display: flex;
-  align-items: center;
-  gap: 5px;
-  font-size: 10px;
-  color: #9ca3af;
-  font-weight: 600;
-}
-.picked-dot {
-  display: inline-block;
-  width: 5px; height: 5px;
-  border-radius: 50%;
-  background: var(--accent);
-  opacity: 0.55;
-  flex-shrink: 0;
-}
-
-.card-desc { font-size: 12.5px; color: var(--text-muted); line-height: 1.7; }
-.card-highlight { font-size: 11.5px; font-weight: 600; color: var(--accent); padding: 5px 10px; background: rgba(230,57,70,0.055); border-left: 2px solid var(--accent); border-radius: 0 4px 4px 0; line-height: 1.6; }
-
-/* 詳細ページリンク */
-.card-detail-wrap { padding: 0 18px 8px; }
-.card-detail-link {
-  display: inline-block; font-size: 11.5px; font-weight: 700;
-  color: var(--accent); text-decoration: none;
-  border: 1px solid rgba(230,57,70,0.28);
-  padding: 5px 14px; border-radius: 16px;
-  transition: background 0.15s, color 0.15s, border-color 0.15s;
-}
-.card-detail-link:hover { background: var(--accent); color: #fff; border-color: var(--accent); }
-
-/* ===== サムネイル画像リンク（詳細ページあり作品のみ） ===== */
-.card-image-link {
-  display: block;
-  width: 100%; height: 100%;
-  position: relative;
-  overflow: hidden;
-  text-decoration: none;
-}
-.card-image-overlay {
-  position: absolute;
-  inset: 0;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background: rgba(0,0,0,0.36);
-  opacity: 0;
-  transition: opacity 0.25s ease;
-  pointer-events: none;
-}
-.card-image-overlay-text {
-  color: #fff;
-  font-weight: 800;
-  font-size: 14px;
-  letter-spacing: 0.06em;
-  padding: 8px 16px;
-  border: 1px solid rgba(255,255,255,0.65);
-  border-radius: 999px;
-  background: rgba(0,0,0,0.22);
-}
-.card-image-link:hover .card-image-overlay {
-  opacity: 1;
-}
-
-/* 配信フッター */
-.card-footer {
-  border-top: 1px solid var(--border);
-  padding: 10px 18px;
-  display: flex; align-items: center;
-  justify-content: space-between; gap: 10px;
-}
-.streaming-meta { display: flex; flex-direction: column; gap: 2px; }
-.streaming-label { font-size: 11px; color: var(--text-muted); font-weight: 600; white-space: nowrap; }
-.streaming-since { font-size: 10px; color: #9ca3af; white-space: nowrap; }
-.streaming-badges { display: flex; gap: 6px; flex-wrap: wrap; justify-content: flex-end; align-items: center; }
-a.streaming-badge {
-  display: inline-block;
-  font-size: 11px; font-weight: 700;
-  padding: 5px 12px; border-radius: 6px;
-  color: #fff; white-space: nowrap;
-  text-decoration: none;
-  transition: opacity 0.15s, transform 0.15s;
-}
-a.streaming-badge:hover { opacity: 0.82; transform: translateY(-1px); }
-a.streaming-badge.netflix   { background: #e50914; }
-a.streaming-badge.prime     { background: #00a8e0; }
-a.streaming-badge.disney    { background: #113ccf; }
-a.streaming-badge.apple     { background: #444; }
-a.streaming-badge.paramount { background: #0064ff; }
-a.streaming-badge.unext     { background: #3d1f8c; }
-
-/* ===== ピックアップ作品カード（PICK UP タブ専用。ジャンル別アーカイブは従来の .card のまま） ===== */
-.editorial-updated { margin-left: 10px; font-size: 12px; font-weight: 600; color: #9ca3af; }
-.editorial-updated:empty { display: none; }
-.cards-grid.pickup-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
-@media (max-width: 959px) { .cards-grid.pickup-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (max-width: 640px) { .cards-grid.pickup-grid { grid-template-columns: minmax(0, 1fr); gap: 16px; } }
-.pk-card .card-body { padding: 14px 16px 12px; gap: 7px; }
-.pk-date { font-size: 11px; font-weight: 700; color: var(--accent); letter-spacing: 0.2px; }
-.pk-title { font-size: 16px; font-weight: 800; line-height: 1.35; color: var(--text); }
-.pk-title a { color: inherit; text-decoration: none; }
-.pk-title a:hover { color: var(--accent); }
-.pk-orig { font-size: 11px; color: var(--text-muted); margin-top: -3px; }
-.pk-card .card-desc { font-size: 12.5px; line-height: 1.75; }
-.pk-foot {
-  border-top: 1px solid var(--border);
-  padding: 10px 16px 12px;
-  display: flex; flex-direction: column; align-items: flex-start; gap: 8px;
-}
-.pk-service {
-  display: inline-block; font-size: 11px; font-weight: 700;
-  padding: 4px 11px; border-radius: 6px; color: #fff; white-space: nowrap;
-}
-.pk-service.netflix { background: #e50914; }
-.pk-service.prime   { background: #00a8e0; }
-.pk-service.disney  { background: #113ccf; }
-.pk-service.apple   { background: #444; }
-.pk-service.unext   { background: #3d1f8c; }
-.pk-link { font-size: 12px; font-weight: 700; color: var(--accent); text-decoration: none; min-height: 18px; }
-.pk-link:hover { text-decoration: underline; }
-.pk-link.is-external { color: var(--text-muted); }
-.pk-link.is-external:hover { color: var(--accent); }
-.pk-nolink { font-size: 11.5px; color: #9ca3af; min-height: 18px; }
-/* 画像がまだない作品：作品名の文字タイル */
-.pk-noimg {
-  width: 100%; height: 100%;
-  display: flex; flex-direction: column; justify-content: flex-end;
-  padding: 14px 16px;
-  background: linear-gradient(145deg, #1d1f26 0%, #2b2f3a 100%);
-  color: #fff;
-}
-.pk-noimg-title { font-size: 18px; font-weight: 900; line-height: 1.3; }
-.pk-noimg-sub { font-size: 11px; font-weight: 700; color: rgba(255,255,255,0.55); margin-top: 3px; }
-
-/* ===== シェアバー ===== */
-.card-share {
-  border-top: 1px solid var(--border);
-  padding: 8px 18px;
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  background: #fafafa;
-}
-.share-label {
-  font-size: 9px; font-weight: 700;
-  letter-spacing: 1.5px; text-transform: uppercase;
-  color: #c4c9d4;
-  margin-right: 2px;
-  flex-shrink: 0;
-}
-.share-btns { display: flex; gap: 2px; margin-left: auto; }
-.share-btn {
-  background: none; border: none;
-  cursor: pointer;
-  width: 32px; height: 32px;
-  border-radius: 7px;
-  display: flex; align-items: center; justify-content: center;
-  color: #9ca3af;
-  transition: background 0.15s, color 0.15s, transform 0.1s;
-  font-size: 11px; font-weight: 700;
-  font-family: inherit;
-  flex-shrink: 0;
-}
-.share-btn:hover { background: #f0f2f5; color: var(--text); transform: scale(1.08); }
-.share-btn:active { transform: scale(0.95); }
-.share-btn.copied { color: #22c55e !important; }
-.share-btn svg { width: 13px; height: 13px; pointer-events: none; }
-
-/* ===== STATE ===== */
-.state-msg { text-align: center; padding: 60px 24px; color: var(--text-muted); font-size: 14px; grid-column: 1 / -1; }
-
-/* 空ジャンルタブ用メッセージ */
-.state-empty {
-  grid-column: 1 / -1;
-  text-align: center;
-  padding: 72px 24px 80px;
-}
-.state-empty-icon {
-  font-size: 28px;
-  margin-bottom: 16px;
-  opacity: 0.45;
-}
-.state-empty-msg {
-  font-size: 14px; font-weight: 700;
-  color: var(--text-muted);
-  margin-bottom: 8px;
-}
-.state-empty-sub {
-  font-size: 12px;
-  color: #b0b8c4;
-  line-height: 1.8;
-}
-
-/* ===== FOOTER ===== */
-footer {
-  text-align: center; padding: 28px 24px;
-  color: var(--text-muted); font-size: 12px;
-  border-top: 1px solid var(--border);
-  line-height: 2;
-}
-footer a { color: var(--accent); text-decoration: none; }
-footer a:hover { text-decoration: underline; }
-.footer-nav {
-  margin-bottom: 14px;
-}
-.footer-about-link {
-  display: inline-block;
-  font-size: 12px; font-weight: 700;
-  color: var(--accent) !important;
-  border: 1px solid rgba(230,57,70,0.40);
-  padding: 7px 22px; border-radius: 20px;
-  text-decoration: none !important;
-  transition: color 0.15s, border-color 0.15s, background 0.15s;
-  letter-spacing: 0.3px;
-}
-.footer-about-link:hover {
-  background: var(--accent) !important;
-  color: #fff !important;
-  border-color: var(--accent) !important;
-  text-decoration: none !important;
-}
-
-/* ===== 特集 SECTION ===== */
-.guides-section {
-  background: var(--surface);
-  border-top: 1px solid var(--border);
-}
-.guides-section-inner {
-  max-width: 1100px; margin: 0 auto; padding: 36px 24px 44px;
-}
-.guides-section-head { margin-bottom: 20px; }
-.guides-editorial-label {
-  display: inline-block;
-  background: #374151; color: #fff;
-  font-size: 10px; font-weight: 800; letter-spacing: 2.5px;
-  padding: 4px 11px; border-radius: 3px; margin-bottom: 10px;
-}
-.guides-heading {
-  font-size: clamp(17px, 2.2vw, 21px); font-weight: 900;
-  color: var(--text); line-height: 1.2;
-}
-.guides-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-  gap: 16px;
-}
-.guide-card {
-  background: var(--bg); border: 1px solid var(--border);
-  border-radius: 12px; padding: 20px 22px;
-  text-decoration: none; color: var(--text);
-  display: flex; flex-direction: column; gap: 8px;
-  transition: border-color 0.15s, box-shadow 0.15s, transform 0.15s;
-  box-shadow: var(--shadow-sm);
-}
-.guide-card:hover {
-  border-color: rgba(230,57,70,0.35);
-  box-shadow: 0 6px 22px rgba(0,0,0,0.11);
-  transform: translateY(-2px);
-}
-.guide-card-top { display: flex; align-items: center; gap: 8px; }
-.guide-card-svc {
-  display: inline-block; background: #e50914; color: #fff;
-  font-size: 10px; font-weight: 800; padding: 2px 8px; border-radius: 3px; flex-shrink: 0;
-}
-.guide-card-type {
-  font-size: 10px; font-weight: 700; color: var(--text-muted);
-  letter-spacing: 1px; text-transform: uppercase;
-}
-.guide-card-title {
-  font-size: 15px; font-weight: 800; color: var(--text); line-height: 1.35;
-}
-.guide-card-desc { font-size: 12.5px; color: var(--text-muted); line-height: 1.7; }
-.guide-card-cta { font-size: 12px; font-weight: 700; color: var(--accent); margin-top: 2px; }
-
-/* ===== FEATURE（ヒーロー直下・サムネイル付き） ===== */
-.feature-section { border-top: none; }
-.feature-grid { grid-template-columns: repeat(3, 1fr); gap: 20px; }
-.feature-card { padding: 0; gap: 0; overflow: hidden; }
-.feature-thumb {
-  display: block;
-  width: 100%;
-  height: auto;
-  aspect-ratio: 612 / 574; /* 3枚とも同じ比率。画像の縦横比のまま表示 */
-  object-fit: cover;
-  background: #0c0c10;
-}
-.feature-grid > .feature-card:nth-child(n+10) { display: none; } /* FEATURE は最大9件（3列×3段）まで表示 */
-.feature-body { padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
-.feature-body .guide-card-cta { margin-top: auto; padding-top: 2px; }
-
-/* ===== 視聴記録インデックス SECTION ===== */
-/* guides-section のスタイルを継承し、追加分だけ定義 */
-.archive-index-year {
-  display: inline-block;
-  background: #374151;
-  color: #fff;
-  font-size: 10px; font-weight: 800; letter-spacing: 1px;
-  padding: 2px 8px; border-radius: 3px; flex-shrink: 0;
-}
-.archive-index-type {
-  font-size: 10px; font-weight: 700; color: var(--text-muted);
-  letter-spacing: 1px; text-transform: uppercase;
-}
-.archive-index-type.best { color: #d4af37; }
-
-/* ===== 視聴記録 年別カード ===== */
-.archive-year-card {
-  background: var(--bg); border: 1px solid var(--border);
-  border-radius: 12px; padding: 20px 22px;
-  color: var(--text);
-  display: flex; flex-direction: column; gap: 8px;
-  box-shadow: var(--shadow-sm);
-}
-.archive-year-links {
-  display: flex; gap: 10px; margin-top: 6px; flex-wrap: wrap;
-}
-.archive-year-link {
-  font-size: 12px; font-weight: 700; color: var(--accent);
-  text-decoration: none; padding: 5px 12px;
-  border: 1px solid rgba(230,57,70,0.3); border-radius: 20px;
-  transition: background 0.15s, color 0.15s, border-color 0.15s;
-}
-.archive-year-link:hover {
-  background: var(--accent); color: #fff; border-color: var(--accent);
-}
-.archive-year-link.best {
-  color: #d4af37; border-color: rgba(212,175,55,0.35);
-}
-.archive-year-link.best:hover {
-  background: #d4af37; color: #fff; border-color: #d4af37;
-}
-
-/* ===== フッター追加ナビ ===== */
-.footer-archive-nav {
-  font-size: 12px;
-  margin-bottom: 14px;
-}
-.footer-archive-nav a {
-  color: var(--text-muted) !important;
-  font-weight: 600;
-}
-.footer-archive-nav a:hover {
-  color: var(--accent) !important;
-}
-
-/* ===== ARCHIVE HUB 導線 ===== */
-.archive-hub-intro {
-  margin-bottom: 20px;
-  padding-bottom: 20px;
-  border-bottom: 1px solid var(--border);
-}
-.archive-hub-desc {
-  font-size: 13px;
-  color: var(--text-muted);
-  line-height: 1.75;
-  margin-bottom: 14px;
-}
-.archive-hub-stats {
-  display: flex;
-  align-items: baseline;
-  gap: 14px;
-  flex-wrap: wrap;
-  margin-bottom: 16px;
-}
-.archive-stat {
-  display: flex;
-  align-items: baseline;
-  gap: 5px;
-}
-.archive-stat-label {
-  font-size: 9px;
-  font-weight: 800;
-  letter-spacing: 2px;
-  text-transform: uppercase;
-  color: var(--text-muted);
-}
-.archive-stat-value {
-  font-size: 19px;
-  font-weight: 900;
-  letter-spacing: -0.5px;
-  color: var(--text);
-}
-.archive-stat-sep {
-  font-size: 13px;
-  color: var(--border);
-  align-self: center;
-}
-.archive-hub-cta {
-  display: inline-block;
-  font-size: 13px;
-  font-weight: 700;
-  color: #fff;
-  background: var(--accent);
-  padding: 8px 20px;
-  border-radius: 20px;
-  text-decoration: none;
-  transition: background 0.15s, transform 0.15s;
-}
-.archive-hub-cta:hover {
-  background: var(--accent-dark);
-  transform: translateY(-1px);
-}
-.best-no-record {
-  font-size: 12px;
-  font-weight: 600;
-  color: var(--text-muted);
-  padding: 5px 12px;
-  border: 1px dashed var(--border);
-  border-radius: 20px;
-}
-
-/* ===== RESPONSIVE ===== */
-@media (max-width: 640px) {
-  /* SP: 画像を上、ロゴ・キャッチ・リードを画像の下に置き、文字と画像を重ねない */
-  .hero { height: auto; }
-  .hero-visual { position: relative; height: auto; aspect-ratio: 16 / 10; object-position: 52% 60%; }
-  .hero-shade { display: none; }
-  .hero-inner { padding: 16px 20px 22px; }
-  .hero-logo { width: min(68vw, 260px); filter: none; }
-  .hero-tagline { margin-top: 11px; font-size: 18px; letter-spacing: 0.1em; }
-  .hero-subtitle { margin-top: 6px; font-size: 12px; }
-  .hero-x { top: 10px; right: 12px; width: 32px; height: 32px; }
-  /* SP: ピルが折り返し2〜3段になる想定。余白・サイズを小さめに */
-  .genre-nav-inner { padding: 10px 16px; gap: 7px; }
-  .tab-btn { font-size: 12px; padding: 6px 12px; }
-  /* SP: 折り返し時のナビ高さを考慮したスクロールマージン */
-  .card { scroll-margin-top: 160px; }
-  main { padding: 28px 16px 48px; }
-  .editorial-title { font-size: 19px; }
-  .feature-grid { grid-template-columns: 1fr; gap: 16px; }
-  .cards-grid { grid-template-columns: 1fr; gap: 16px; }
-  .card-footer { flex-direction: column; align-items: flex-start; gap: 8px; }
-  .streaming-badges { justify-content: flex-start; }
-}
-</style>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-4GY84BFJ0J"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-4GY84BFJ0J');
-</script>
+  <link rel="icon" type="image/png" href="assets/images/icon.png" />
+  <link rel="apple-touch-icon" href="assets/images/icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700;900&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
-<!-- ===== HERO ===== -->
-<header class="hero">
-  <img class="hero-visual" src="images/hero-home-theater.jpg" width="1672" height="941" fetchpriority="high"
-       alt="夜の未来都市を望むホームシアターで、宇宙人たちがソファに並んで大きなスクリーンのドラマを観ているイラスト">
-  <div class="hero-shade" aria-hidden="true"></div>
-  <div class="hero-inner">
-    <h1 class="hero-title">
-      <img class="hero-logo" src="images/logo-drama-radar-white.png" width="1200" height="187" alt="DRAMA RADAR">
-      <span class="hero-tagline">海外ドラマ、良作推薦。</span>
-    </h1>
-    <p class="hero-subtitle"><span class="hero-phrase">新作情報・レビュー・年間BESTを、</span><span class="hero-phrase">視聴記録とともに紹介します。</span></p>
-  </div>
-  <a class="hero-x" href="https://x.com/dramaradar_jp" target="_blank" rel="noopener noreferrer" aria-label="DRAMA RADAR 公式X（@dramaradar_jp）新しいタブで開きます" title="公式X（@dramaradar_jp）"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
-</header>
-
-<!-- ===== 特集 SECTION ===== -->
-<section class="guides-section feature-section">
-  <div class="guides-section-inner">
-    <div class="guides-section-head">
-      <span class="guides-editorial-label">FEATURE</span>
-      <h2 class="guides-heading">特集</h2>
-    </div>
-    <div class="guides-grid feature-grid">
-      <a href="./guides/experimental-music-2026.html" class="guide-card feature-card">
-        <img class="feature-thumb" src="images/feature-experimental-music-2026.png" width="612" height="574" loading="lazy" alt="2026年のエクスペリメンタル・ミュージック特集のサムネイル">
-        <div class="feature-body">
-        <div class="guide-card-top">
-          <span class="guide-card-svc" style="background:#0c0c10;">SPECIAL</span>
-          <span class="guide-card-type">番外編</span>
-        </div>
-        <p class="guide-card-title">2026年のエクスペリメンタル・ミュージックを聴く｜世界の実験音楽と重要アルバム33選</p>
-        <p class="guide-card-desc">映像作品の音響世界とも通じ合う実験音楽の現在地を、6ジャンル33作品でたどるDRAMA RADARの番外編。</p>
-        <span class="guide-card-cta">読む →</span>
-        </div>
+  <!-- ============ ヘッダー ============ -->
+  <header class="header">
+    <div class="header__inner">
+      <a href="#top" class="logo" id="show-all">
+        <img class="logo__icon" src="assets/images/icon.png" alt="" aria-hidden="true" width="32" height="32" />
+        <span class="logo__text">FICTION&nbsp;RADAR</span>
       </a>
-      <a href="./guides/pickup-2026-autumn.html" class="guide-card feature-card">
-        <img class="feature-thumb" src="images/feature-pickup-2026-autumn.png" width="612" height="574" loading="lazy" alt="2026年秋に観たい海外ドラマ21選のサムネイル">
-        <div class="feature-body">
-        <div class="guide-card-top">
-          <span class="guide-card-svc" style="background:#374151;">Netflix / Apple TV+ ほか</span>
-          <span class="guide-card-type">新着 <span style="display:inline-block;background:var(--accent);color:#fff;font-size:8px;font-weight:800;letter-spacing:0.5px;padding:1px 5px;border-radius:2px;line-height:14px;vertical-align:middle;">NEW</span></span>
-        </div>
-        <p class="guide-card-title">2026年秋に観たい海外ドラマ21選</p>
-        <p class="guide-card-desc">2026年9月後半〜11月に日本で配信される海外ドラマ・ドキュメンタリーから、DRAMA RADARが注目する21作品をピックアップ。</p>
-        <span class="guide-card-cta">読む →</span>
-        </div>
+
+      <div class="header__util">
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+
+      <button class="menu-toggle" id="menu-toggle" aria-label="メニューを開く" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav" id="main-nav">
+        <a href="index.html" data-cat="__all">作品一覧</a>
+        <a href="category.html?cat=new" data-cat="new">新着・注目の翻訳本</a>
+        <a href="category.html?cat=awards" data-cat="awards">受賞作</a>
+        <a href="category.html?cat=adaptations" data-cat="adaptations">映像化原作</a>
+        <a href="category.html?cat=suspense" data-cat="suspense">サスペンス</a>
+        <a href="category.html?cat=dystopia" data-cat="dystopia">社会派・ディストピア</a>
+        <a href="category.html?cat=classics" data-cat="classics">名作</a>
+        <!-- 翻訳待ちウォッチ：実在作品を掲載したら復活 <a href="category.html?cat=wishlist" data-cat="wishlist">翻訳待ち</a> -->
+        <a href="category.html?cat=recommend" data-cat="recommend" class="nav__pick">管理人おすすめ</a>
+        <a href="about.html" class="nav__util nav__util--sep">About</a>
+        <a href="contact.html" class="nav__util">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ============ ファーストビュー ============ -->
+  <section class="hero" id="top">
+    <div class="hero__inner">
+      <div class="hero__copy">
+        <p class="hero__eyebrow">海外小説・翻訳小説のWebマガジン</p>
+        <h1 class="hero__title">海外小説の<br />話題作・名作ガイド</h1>
+        <p class="hero__sub">海外の受賞作、映像化原作、注目の新刊から、<br class="pc-only" />日本語で読める「次の一冊」を探すWebマガジン。</p>
+      </div>
+
+      <!-- メインビジュアル -->
+      <div class="hero__visual" id="main-visual">
+        <img class="visual-img" src="assets/images/main-visual.png" alt="FICTION RADAR メインビジュアル" style="width:100%;max-width:480px;height:auto;object-fit:contain;" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 特集・ガイド（サイトのメインコンテンツ） ============
+       カードを1枚追加するだけで増やせる（PC・タブレット2列／SP1列）。
+       サムネイルは assets/images/feature-{記事名}-thumb.webp（16:9 で表示。alt="" の装飾扱い）。
+       最大8枚（PC 2列×4段）。それを超えたら古いものから外すか「特集一覧」ページを作る。 -->
+  <section class="container feature-block" aria-labelledby="feature-title">
+    <p class="feature-block__eyebrow" aria-hidden="true">FEATURES</p>
+    <h2 class="feature-block__title" id="feature-title">特集・ガイド</h2>
+    <div class="feature-grid">
+      <a class="feature-card" href="best-translated-fiction-2026.html">
+        <img class="feature-card__image" src="assets/images/feature-best-2026-thumb.webp" alt="" width="526" height="321" decoding="async" />
+        <span class="feature-card__tag">特集｜選ぶ</span>
+        <span class="feature-card__title">2026年に読むべき海外小説10選</span>
+        <span class="feature-card__sub">迷ったらここから。今年読む理由がある10冊を順位つきで。</span>
       </a>
-      <a href="./guides/pickup-2026-aug-sep.html" class="guide-card feature-card">
-        <img class="feature-thumb" src="images/feature-pickup-2026-aug-sep.png" width="612" height="574" loading="lazy" alt="2026年8〜9月配信 気になる海外ドラマ7選のサムネイル">
-        <div class="feature-body">
-        <div class="guide-card-top">
-          <span class="guide-card-svc" style="background:#374151;">Netflix / Apple TV+ / Prime</span>
-          <span class="guide-card-type">新着 <span style="display:inline-block;background:var(--accent);color:#fff;font-size:8px;font-weight:800;letter-spacing:0.5px;padding:1px 5px;border-radius:2px;line-height:14px;vertical-align:middle;">NEW</span></span>
-        </div>
-        <p class="guide-card-title">2026年8〜9月配信｜気になる海外ドラマ7選</p>
-        <p class="guide-card-desc">Netflix・Apple TV+・Prime Videoから、8〜9月の気になる新作・新シーズンをピックアップ。なかでも『ブラッド・サクリファイス』は今回ぜひ観てほしい一本。</p>
-        <span class="guide-card-cta">読む →</span>
-        </div>
+      <a class="feature-card" href="translated-fiction-2026.html">
+        <img class="feature-card__image" src="assets/images/feature-catalog-2026-thumb.webp" alt="" width="526" height="321" decoding="async" />
+        <span class="feature-card__tag">年間カタログ｜探す</span>
+        <span class="feature-card__title">2026年注目の海外小説・翻訳小説</span>
+        <span class="feature-card__sub">受賞作・映像化・話題の新刊を月別に。随時更新。</span>
       </a>
-      <a href="./guides/netflix-best-20.html" class="guide-card feature-card">
-        <img class="feature-thumb" src="images/feature-netflix-35.png?v=20261013-2" width="612" height="574" loading="lazy" alt="Netflix 海外ドラマ35選のサムネイル">
-        <div class="feature-body">
-        <div class="guide-card-top">
-          <span class="guide-card-svc">Netflix</span>
-          <span class="guide-card-type">まとめ記事</span>
-        </div>
-        <p class="guide-card-title">Netflixで観るべき海外ドラマおすすめ35選【2026年最新版】</p>
-        <p class="guide-card-desc">SF、サスペンス、クライム、ホラー、社会派から、管理人が厳選した35本。次点10作品と日本ドラマ5作品も掲載。</p>
-        <span class="guide-card-cta">読む →</span>
-        </div>
+      <a class="feature-card" href="neuromancer-guide.html">
+        <img class="feature-card__image" src="assets/images/feature-neuromancer-thumb.webp" alt="" width="525" height="321" decoding="async" />
+        <span class="feature-card__tag">読みものガイド｜深く読む</span>
+        <span class="feature-card__title">『ニューロマンサー』完全読書ガイド</span>
+        <span class="feature-card__sub">Apple TVドラマ化で再注目。人物・用語・結末まで解説。</span>
       </a>
-      <a href="./guides/apple-tv-best-15.html" class="guide-card feature-card">
-        <img class="feature-thumb" src="images/feature-apple-tv-15.png" width="612" height="574" loading="lazy" alt="Apple TV 海外ドラマ15選のサムネイル">
-        <div class="feature-body">
-        <div class="guide-card-top">
-          <span class="guide-card-svc" style="background:#1d1d1f;">Apple TV</span>
-          <span class="guide-card-type">まとめ記事</span>
-        </div>
-        <p class="guide-card-title">Apple TVで観るべき海外ドラマおすすめ15選【2026年最新版】</p>
-        <p class="guide-card-desc">SF・サスペンス・ヒューマンドラマから管理人が厳選した15本。良作率の高いApple TVの看板作品を一挙紹介。</p>
-        <span class="guide-card-cta">読む →</span>
-        </div>
+      <a class="feature-card" href="nordic-mystery-best-30.html">
+        <img class="feature-card__image" src="assets/images/nordic-mystery-thumb.webp" alt="" width="800" height="450" decoding="async" />
+        <span class="feature-card__tag">入門ガイド｜知る</span>
+        <span class="feature-card__title">北欧ミステリ傑作30選</span>
+        <span class="feature-card__sub">スウェーデンからアイスランドまで。社会派の名作、犯罪スリラー、人気シリーズを紹介する完全入門ガイド。</span>
+      </a>
+      <a class="feature-card" href="edgar-award-best-30.html">
+        <span class="feature-card__image feature-card__image--placeholder" aria-hidden="true"></span>
+        <span class="feature-card__tag">入門ガイド｜知る</span>
+        <span class="feature-card__title">エドガー賞受賞作30選</span>
+        <span class="feature-card__sub">『長いお別れ』から最新作まで。日本語で読める受賞作30作と、1954年からの歴代受賞作一覧。</span>
       </a>
     </div>
-  </div>
-</section>
+  </section>
 
-<!-- ===== TAB NAV ===== -->
-<nav class="genre-nav" aria-label="タブナビゲーション">
-  <div class="genre-nav-inner" role="tablist">
-    <button class="tab-btn tab-weekly active" data-tab="weekly" role="tab" aria-selected="true">
-      ピックアップ作品<span class="tab-new-badge">NEW</span>
-    </button>
-    <button class="tab-btn" data-tab="suspense" role="tab" aria-selected="false">サスペンス・ミステリー</button>
-    <button class="tab-btn" data-tab="crime" role="tab" aria-selected="false">犯罪ドラマ</button>
-    <button class="tab-btn" data-tab="sf" role="tab" aria-selected="false">SF</button>
-    <button class="tab-btn" data-tab="action" role="tab" aria-selected="false">アクション</button>
-    <button class="tab-btn" data-tab="documentary" role="tab" aria-selected="false">ドキュメンタリー</button>
-    <button class="tab-btn" data-tab="horror" role="tab" aria-selected="false">ホラー</button>
-  </div>
-</nav>
-
-<!-- ===== MAIN ===== -->
-<main>
-
-  <!-- 週間ピックアップ セクションヘッダー（weeklyタブ時のみ表示） -->
-  <div class="section-editorial" id="section-weekly-header">
-    <span class="editorial-label">PICK UP</span>
-    <div class="editorial-heading-row">
-      <h2 class="editorial-title">
-        ピックアップ作品
-      </h2>
-      <span class="editorial-count"><span id="count">—作品</span><span class="editorial-updated" id="pickup-updated"></span></span>
-    </div>
-    <p class="editorial-desc">新作・話題作から管理人おすすめの傑作まで、DRAMA RADARが今注目する6作品を紹介します。</p>
-  </div>
-
-  <!-- ジャンル別 セクションヘッダー（ジャンルタブ時のみ表示） -->
-  <div class="section-editorial" id="section-genre-header" style="display:none">
-    <span class="editorial-label archive-label">ARCHIVE</span>
-    <div class="editorial-heading-row">
-      <h2 class="editorial-title" id="genre-title-text"></h2>
-      <span class="editorial-count" id="genre-count-text">—作品</span>
-    </div>
-    <p class="editorial-desc" id="genre-desc-text"></p>
-  </div>
-
-  <!-- カードグリッド（タブ共通） -->
-  <div class="cards-grid" id="grid">
-    <p class="state-msg">データを読み込んでいます...</p>
-  </div>
-
-</main>
-
-<!-- ===== 視聴記録 SECTION ===== -->
-<section class="guides-section">
-  <div class="guides-section-inner">
-    <div class="guides-section-head">
-      <span class="guides-editorial-label">ARCHIVE</span>
-      <h2 class="guides-heading">2017年からの視聴記録</h2>
-    </div>
-    <!-- Archive Hub 導線 -->
-    <div class="archive-hub-intro">
-      <p class="archive-hub-desc">海外ドラマ・映画・ドキュメンタリーを中心に、2017年から視聴した作品を年ごとに記録しています。6年間の視聴記録は計1,138件。各年の視聴一覧と年間BESTをまとめています。</p>
-      <div class="archive-hub-stats">
-        <div class="archive-stat">
-          <span class="archive-stat-label">SINCE</span>
-          <span class="archive-stat-value">2017</span>
-        </div>
-        <span class="archive-stat-sep">—</span>
-        <div class="archive-stat">
-          <span class="archive-stat-value">1,138</span>
-          <span class="archive-stat-label">VIEWING RECORDS</span>
-        </div>
+  <!-- ============ 作品一覧 ============
+       見出しと検索・絞り込みは固定のHTML。カード部分（#sections）だけをJSで描画する（入力中にフォーカスが外れないように） -->
+  <main class="container catalog" id="catalog">
+    <section class="section section--catalog" aria-labelledby="catalog-title">
+      <div class="section__head">
+        <h2 class="section__title" id="catalog-title">作品一覧</h2>
+        <p class="section__note" id="catalog-note">いま話題の翻訳本や、いまあらためて注目したい海外小説を紹介します。</p>
       </div>
-      <a href="./archive/" class="archive-hub-cta">視聴アーカイブを見る →</a>
-    </div>
-    <div class="guides-grid">
-      <!-- 2022年 -->
-      <div class="archive-year-card">
-        <div class="guide-card-top">
-          <span class="archive-index-year">2022</span>
-          <span class="archive-index-type">VIEWING ARCHIVE</span>
-        </div>
-        <p class="guide-card-title">2022年の視聴記録</p>
-        <p class="guide-card-desc">ドラマ44・映画43・ドキュメンタリー27｜計114本</p>
-        <div class="archive-year-links">
-          <a href="./archive/2022.html" class="archive-year-link">記録を見る →</a>
-          <a href="./best/2022.html" class="archive-year-link best">★ 年間BESTを見る →</a>
-        </div>
+      <div class="catalog-tools" role="search">
+        <input type="search" id="search" class="search" placeholder="🔍 タイトル・著者・キーワードで探す" aria-label="作品をタイトル・著者・キーワードで探す" />
+        <select id="genre-filter" class="genre-filter" aria-label="ジャンルで絞り込む">
+          <option value="all">すべてのジャンル</option>
+        </select>
       </div>
-      <!-- 2021年 -->
-      <div class="archive-year-card">
-        <div class="guide-card-top">
-          <span class="archive-index-year">2021</span>
-          <span class="archive-index-type">VIEWING ARCHIVE</span>
-        </div>
-        <p class="guide-card-title">2021年の視聴記録</p>
-        <p class="guide-card-desc">ドラマ75・映画114・ドキュメンタリー50・バラエティ2｜計241本</p>
-        <div class="archive-year-links">
-          <a href="./archive/2021.html" class="archive-year-link">記録を見る →</a>
-          <a href="./best/2021.html" class="archive-year-link best">★ 年間BESTを見る →</a>
-        </div>
+      <div id="sections">
+      <!-- STATIC-CARDS:START（JS無効時・クローラー用。build_static_cards.js で再生成。JS有効時は script.js が描き直す） -->
+      <div class="cards">
+        <a class="card" href="book.html?id=ansatsu-no-fuyu">
+          
+          <div class="cover cover--card">
+            <img class="cover__img" alt="『暗殺の冬』書影" loading="lazy" src="https://b-bunshun.ismcdn.jp/mwimgs/c/e/480/img_cec081fdd50f50ad3af60a4c57c3801a4841269.jpg" data-fallbacks="[&quot;https://b-bunshun.ismcdn.jp/mwimgs/c/e/480/img_cec081fdd50f50ad3af60a4c57c3801a4841269.jpg&quot;,&quot;gb:9784167925147&quot;]" onerror="coverFallback(this)">
+            <div class="cover__ph" aria-hidden="true">
+              <span class="cover__ph-icon">📖</span>
+              <span class="cover__ph-text">No Image</span>
+            </div>
+          </div>
+          <div class="card__body">
+            <div class="card__badges"><span class="badge badge--newest">NEW</span><span class="badge badge--ja">日本語版あり</span><span class="badge badge--award">受賞作</span><span class="badge badge--new">話題の新刊</span></div>
+            <h3 class="card__title">暗殺の冬</h3>
+            <p class="card__sub">クリストフェル・カールソン</p>
+            <p class="card__pub">文藝春秋｜翻訳：棚橋志行</p>
+            <p class="card__genre">犯罪小説・ミステリー・サスペンス　<span class="chip chip--ja">日本語版あり</span></p>
+            <p class="card__summary">1986年、スウェーデン首相暗殺の夜、寒村で女性が殺された。それは長い連続殺人の始まりだった。二世代の刑事と、帰郷した作家が封印された罪に迫る、北欧の重厚な警察小説。</p>
+            <span class="card__more">詳しく見る →</span>
+          </div>
+        </a>
+        <a class="card" href="book.html?id=hai-no-o">
+          
+          <div class="cover cover--card">
+            <img class="cover__img" alt="『灰の王』書影" loading="lazy" src="https://www.harpercollins.co.jp/upload/save_image/h_h250_l.jpg" data-fallbacks="[&quot;https://www.harpercollins.co.jp/upload/save_image/h_h250_l.jpg&quot;,&quot;gb:9784302121892&quot;]" onerror="coverFallback(this)">
+            <div class="cover__ph" aria-hidden="true">
+              <span class="cover__ph-icon">📖</span>
+              <span class="cover__ph-text">No Image</span>
+            </div>
+          </div>
+          <div class="card__body">
+            <div class="card__badges"><span class="badge badge--newest">NEW</span><span class="badge badge--ja">日本語版あり</span><span class="badge badge--award">受賞作</span><span class="badge badge--new">話題の新刊</span></div>
+            <h3 class="card__title">灰の王</h3>
+            <p class="card__sub">S・A・コスビー｜原題：King of Ashes</p>
+            <p class="card__pub">ハーパーコリンズ・ジャパン｜翻訳：加賀山卓朗</p>
+            <p class="card__genre">犯罪小説・サスペンス　<span class="chip chip--ja">日本語版あり</span></p>
+            <p class="card__summary">投資会社を成功に導いた男が、父の事故をきっかけに故郷へ帰る。弟が抱えたギャングとのトラブルから、彼は暴力の支配する裏社会へと引きずり込まれていく。『このミス』1位作家によるクライム・ノワール。</p>
+            <span class="card__more">詳しく見る →</span>
+          </div>
+        </a>
+        <a class="card" href="book.html?id=titan-noir">
+          
+          <div class="cover cover--card">
+            <img class="cover__img" alt="『タイタン・ノワール』書影" loading="lazy" src="https://www.hayakawa-online.co.jp/img/goods/L/12465.jpg" data-fallbacks="[&quot;https://www.hayakawa-online.co.jp/img/goods/L/12465.jpg&quot;,&quot;gb:9784150124656&quot;]" onerror="coverFallback(this)">
+            <div class="cover__ph" aria-hidden="true">
+              <span class="cover__ph-icon">📖</span>
+              <span class="cover__ph-text">No Image</span>
+            </div>
+          </div>
+          <div class="card__body">
+            <div class="card__badges"><span class="badge badge--newest">NEW</span><span class="badge badge--ja">日本語版あり</span><span class="badge badge--new">話題の新刊</span></div>
+            <h3 class="card__title">タイタン・ノワール</h3>
+            <p class="card__sub">ニック・ハーカウェイ｜原題：Titanium Noir</p>
+            <p class="card__pub">早川書房｜翻訳：酒井昭伸</p>
+            <p class="card__genre">サスペンス・ミステリー・社会派文学　<span class="chip chip--ja">日本語版あり</span></p>
+            <p class="card__summary">特別な処置で若返り、巨大化した富裕層「タイタン」。壮年にしか見えない90代の巨人の死をきっかけに、探偵サウンダーは技術を独占する一族の闇へ踏み込む。近未来を舞台にした傑作SFノワール。</p>
+            <span class="card__more">詳しく見る →</span>
+          </div>
+        </a>
+        <a class="card" href="book.html?id=marble-hall">
+          
+          <div class="cover cover--card">
+            <img class="cover__img" alt="『マーブル館殺人事件』書影" loading="lazy" src="https://www.tsogen.co.jp/img/cover_image_l/26516.jpg" data-fallbacks="[&quot;https://www.tsogen.co.jp/img/cover_image_l/26516.jpg&quot;,&quot;gb:9784488265168&quot;]" onerror="coverFallback(this)">
+            <div class="cover__ph" aria-hidden="true">
+              <span class="cover__ph-icon">📖</span>
+              <span class="cover__ph-text">No Image</span>
+            </div>
+          </div>
+          <div class="card__body">
+            <div class="card__badges"><span class="badge badge--newest">NEW</span><span class="badge badge--ja">日本語版あり</span><span class="badge badge--new">話題の新刊</span><span class="badge badge--jp">このミス海外編</span></div>
+            <h3 class="card__title">マーブル館殺人事件</h3>
+            <p class="card__sub">アンソニー・ホロヴィッツ｜原題：Marble Hall Murders</p>
+            <p class="card__pub">東京創元社｜翻訳：山田蘭</p>
+            <p class="card__genre">ミステリー・サスペンス　<span class="chip chip--ja">日本語版あり</span></p>
+            <p class="card__summary">『カササギ殺人事件』『ヨルガオ殺人事件』に続く、編集者スーザン・ライランドと名探偵アティカス・ピュントのシリーズ完結編。作中作と現実の事件が二重に絡み合う本格ミステリ。</p>
+            <span class="card__more">詳しく見る →</span>
+          </div>
+        </a>
+        <a class="card" href="book.html?id=alperton-angels">
+          
+          <div class="cover cover--card">
+            <img class="cover__img" alt="『アルパートンの天使たち』書影" loading="lazy" src="https://dosbg3xlm0x1t.cloudfront.net/images/items/9784087607949/500/9784087607949.jpg" data-fallbacks="[&quot;https://dosbg3xlm0x1t.cloudfront.net/images/items/9784087607949/500/9784087607949.jpg&quot;,&quot;gb:9784087607949&quot;]" onerror="coverFallback(this)">
+            <div class="cover__ph" aria-hidden="true">
+              <span class="cover__ph-icon">📖</span>
+              <span class="cover__ph-text">No Image</span>
+            </div>
+          </div>
+          <div class="card__body">
+            <div class="card__badges"><span class="badge badge--newest">NEW</span><span class="badge badge--ja">日本語版あり</span><span class="badge badge--new">話題の新刊</span></div>
+            <h3 class="card__title">アルパートンの天使たち</h3>
+            <p class="card__sub">ジャニス・ハレット｜原題：The Mysterious Case of the Alperton Angels</p>
+            <p class="card__pub">集英社｜翻訳：山田蘭</p>
+            <p class="card__genre">犯罪小説・ミステリー・サスペンス　<span class="chip chip--ja">日本語版あり</span></p>
+            <p class="card__summary">18年前、ロンドンで起きたカルト教団《アルパートンの天使》の凄惨な事件。犯罪ノンフィクション作家の取材記録という形式で、隠された真相が少しずつあぶり出されていく、実験的なミステリー。</p>
+            <span class="card__more">詳しく見る →</span>
+          </div>
+        </a>
+        <a class="card" href="book.html?id=yoake-madeni-dareka-ga">
+          
+          <div class="cover cover--card">
+            <img class="cover__img" alt="『夜明けまでに誰かが』書影" loading="lazy" src="https://www.tsogen.co.jp/img/cover_image_l/13509.jpg" data-fallbacks="[&quot;https://www.tsogen.co.jp/img/cover_image_l/13509.jpg&quot;,&quot;gb:9784488135096&quot;]" onerror="coverFallback(this)">
+            <div class="cover__ph" aria-hidden="true">
+              <span class="cover__ph-icon">📖</span>
+              <span class="cover__ph-text">No Image</span>
+            </div>
+          </div>
+          <div class="card__body">
+            <div class="card__badges"><span class="badge badge--newest">NEW</span><span class="badge badge--ja">日本語版あり</span><span class="badge badge--new">話題の新刊</span></div>
+            <h3 class="card__title">夜明けまでに誰かが</h3>
+            <p class="card__sub">ホリー・ジャクソン</p>
+            <p class="card__pub">東京創元社｜翻訳：服部京子</p>
+            <p class="card__genre">サスペンス・ミステリー・心理スリラー　<span class="chip chip--ja">日本語版あり</span></p>
+            <p class="card__summary">人里離れた場所でキャンピングカーに閉じ込められた6人。狙撃者は「誰かが秘密を抱えている。命が惜しければ明かせ」と迫る。夜明けまでの極限の一夜を描く、緊迫の密室サスペンス。</p>
+            <span class="card__more">詳しく見る →</span>
+          </div>
+        </a>
+        <a class="card" href="book.html?id=anomaly">
+          
+          <div class="cover cover--card">
+            <img class="cover__img" alt="『異常【アノマリー】』書影" loading="lazy" src="https://www.hayakawa-online.co.jp/img/goods/L/613921.jpg" data-fallbacks="[&quot;https://www.hayakawa-online.co.jp/img/goods/L/613921.jpg&quot;,&quot;gb:9784152100795&quot;]" onerror="coverFallback(this)">
+            <div class="cover__ph" aria-hidden="true">
+              <span class="cover__ph-icon">📖</span>
+              <span class="cover__ph-text">No Image</span>
+            </div>
+          </div>
+          <div class="card__body">
+            <div class="card__badges"><span class="badge badge--newest">NEW</span><span class="badge badge--pick">管理人おすすめ</span><span class="badge badge--ja">日本語版あり</span><span class="badge badge--award">受賞作</span></div>
+            <h3 class="card__title">異常【アノマリー】</h3>
+            <p class="card__sub">エルヴェ・ル・テリエ｜原題：L'Anomalie</p>
+            <p class="card__pub">早川書房｜翻訳：加藤かおり</p>
+            <p class="card__genre">翻訳文学・サスペンス・社会派文学　<span class="chip chip--ja">日本語版あり</span></p>
+            <p class="card__summary">殺し屋、歌手、作家、軍人の妻——互いに無関係な乗客を乗せた飛行機が巨大乱気流に遭遇する。そこから始まる不可解な出来事。ゴンクール賞に輝いた、知的で不穏な話題作。</p>
+            <span class="card__more">詳しく見る →</span>
+          </div>
+        </a>
+        <a class="card" href="book.html?id=kokuya-no-hai">
+          
+          <div class="cover cover--card">
+            <img class="cover__img" alt="『極夜の灰』書影" loading="lazy" src="https://www.tsogen.co.jp/img/cover_image_l/12611.jpg" data-fallbacks="[&quot;https://www.tsogen.co.jp/img/cover_image_l/12611.jpg&quot;,&quot;gb:9784488126117&quot;]" onerror="coverFallback(this)">
+            <div class="cover__ph" aria-hidden="true">
+              <span class="cover__ph-icon">📖</span>
+              <span class="cover__ph-text">No Image</span>
+            </div>
+          </div>
+          <div class="card__body">
+            <div class="card__badges"><span class="badge badge--newest">NEW</span><span class="badge badge--pick">管理人おすすめ</span><span class="badge badge--ja">日本語版あり</span></div>
+            <h3 class="card__title">極夜の灰</h3>
+            <p class="card__sub">サイモン・モックラー</p>
+            <p class="card__pub">東京創元社｜翻訳：冨田ひろみ</p>
+            <p class="card__genre">犯罪小説・ミステリー・サスペンス　<span class="chip chip--ja">日本語版あり</span></p>
+            <p class="card__summary">1967年、北極圏の極秘基地で起きた火災。唯一の生存者は顔に重傷を負い、記憶を失っていた。精神科医が真相に迫る、謎と陰謀が渦巻く北極ミステリ。</p>
+            <span class="card__more">詳しく見る →</span>
+          </div>
+        </a>
+        <a class="card" href="book.html?id=wasureta-towa-iwasenai">
+          
+          <div class="cover cover--card">
+            <img class="cover__img" alt="『忘れたとは言わせない』書影" loading="lazy" src="https://cdn.kdkw.jp/cover_1000/322309/322309001227.webp" data-fallbacks="[&quot;https://cdn.kdkw.jp/cover_1000/322309/322309001227.webp&quot;,&quot;gb:9784041145593&quot;]" onerror="coverFallback(this)">
+            <div class="cover__ph" aria-hidden="true">
+              <span class="cover__ph-icon">📖</span>
+              <span class="cover__ph-text">No Image</span>
+            </div>
+          </div>
+          <div class="card__body">
+            <div class="card__badges"><span class="badge badge--newest">NEW</span><span class="badge badge--pick">管理人おすすめ</span><span class="badge badge--ja">日本語版あり</span><span class="badge badge--award">受賞作</span></div>
+            <h3 class="card__title">忘れたとは言わせない</h3>
+            <p class="card__sub">トーヴェ・アルステルダール</p>
+            <p class="card__pub">KADOKAWA｜翻訳：染田屋茂</p>
+            <p class="card__genre">犯罪小説・ミステリー・サスペンス　<span class="chip chip--ja">日本語版あり</span></p>
+            <p class="card__summary">14歳で凶悪事件を自白し施設で育った男が、23年後に釈放され帰郷した矢先、父親が死体で発見される。同郷の女性警察官が捜査を進めるうち、過去の別の事件が浮かび上がる、北欧の警察小説。</p>
+            <span class="card__more">詳しく見る →</span>
+          </div>
+        </a>
+        <a class="card" href="book.html?id=mabataki-sura-yurusanai">
+          
+          <div class="cover cover--card">
+            <img class="cover__img" alt="『瞬きすら許さない』書影" loading="lazy" src="https://www.tsogen.co.jp/img/cover_image_l/25905.jpg" data-fallbacks="[&quot;https://www.tsogen.co.jp/img/cover_image_l/25905.jpg&quot;,&quot;gb:9784488259051&quot;]" onerror="coverFallback(this)">
+            <div class="cover__ph" aria-hidden="true">
+              <span class="cover__ph-icon">📖</span>
+              <span class="cover__ph-text">No Image</span>
+            </div>
+          </div>
+          <div class="card__body">
+            <div class="card__badges"><span class="badge badge--newest">NEW</span><span class="badge badge--ja">日本語版あり</span><span class="badge badge--award">受賞作</span><span class="badge badge--new">話題の新刊</span></div>
+            <h3 class="card__title">瞬きすら許さない</h3>
+            <p class="card__sub">ジョー・キャラハン｜原題：In the Blink of an Eye</p>
+            <p class="card__pub">東京創元社｜翻訳：吉野弘人</p>
+            <p class="card__genre">犯罪小説・ミステリー・サスペンス　<span class="chip chip--ja">日本語版あり</span></p>
+            <p class="card__summary">百戦錬磨の警視正と、新たに導入されたAI捜査官がバディを組み、難事件に挑む。英国発の近未来クライム・ミステリー。</p>
+            <span class="card__more">詳しく見る →</span>
+          </div>
+        </a>
+        <a class="card" href="book.html?id=taiwan-manyu">
+          
+          <div class="cover cover--card">
+            <img class="cover__img" alt="『台湾漫遊鉄道のふたり』書影" loading="lazy" src="https://www.chuko.co.jp/book/005652.jpg" data-fallbacks="[&quot;https://www.chuko.co.jp/book/005652.jpg&quot;,&quot;gb:9784120056529&quot;]" onerror="coverFallback(this)">
+            <div class="cover__ph" aria-hidden="true">
+              <span class="cover__ph-icon">📖</span>
+              <span class="cover__ph-text">No Image</span>
+            </div>
+          </div>
+          <div class="card__body">
+            <div class="card__badges"><span class="badge badge--newest">NEW</span><span class="badge badge--ja">日本語版あり</span><span class="badge badge--award">受賞作</span></div>
+            <h3 class="card__title">台湾漫遊鉄道のふたり</h3>
+            <p class="card__sub">楊双子｜原題：臺灣漫遊錄</p>
+            <p class="card__pub">中央公論新社｜翻訳：三浦裕子</p>
+            <p class="card__genre">翻訳文学・社会派文学　<span class="chip chip--ja">日本語版あり</span></p>
+            <p class="card__summary">1938年、日本統治下の台湾。縦貫鉄道で各地を巡る日本人作家と、通訳を務める台湾人女性。食と旅を通して、二人の間に静かで深い絆が育っていく。国際ブッカー賞・全米図書賞に輝いた話題作。</p>
+            <span class="card__more">詳しく見る →</span>
+          </div>
+        </a>
+        <a class="card" href="book.html?id=sokoku-naki-monotachi-e">
+          
+          <div class="cover cover--card">
+            <img class="cover__img" alt="『祖国なき者たちへ』書影" loading="lazy" src="https://www.tsogen.co.jp/img/cover_image_l/25206.jpg" data-fallbacks="[&quot;https://www.tsogen.co.jp/img/cover_image_l/25206.jpg&quot;,&quot;gb:9784488252069&quot;]" onerror="coverFallback(this)">
+            <div class="cover__ph" aria-hidden="true">
+              <span class="cover__ph-icon">📖</span>
+              <span class="cover__ph-text">No Image</span>
+            </div>
+          </div>
+          <div class="card__body">
+            <div class="card__badges"><span class="badge badge--newest">NEW</span><span class="badge badge--ja">日本語版あり</span><span class="badge badge--award">受賞作</span><span class="badge badge--new">話題の新刊</span></div>
+            <h3 class="card__title">祖国なき者たちへ</h3>
+            <p class="card__sub">エリザベス・ウェイン｜原題：Stateless</p>
+            <p class="card__pub">東京創元社｜翻訳：吉澤康子</p>
+            <p class="card__genre">ミステリー・サスペンス　<span class="chip chip--ja">日本語版あり</span></p>
+            <p class="card__summary">1937年、ヨーロッパの青少年エアレースのさなか、飛行機を使った不審な墜落死が起きる。唯一の女性パイロットが真相を追う、『コードネーム・ヴェリティ』の著者による爽快な歴史ミステリ。</p>
+            <span class="card__more">詳しく見る →</span>
+          </div>
+        </a>
+        <a class="card" href="book.html?id=anna-o">
+          
+          <div class="cover cover--card">
+            <img class="cover__img" alt="『眠れるアンナ・O』書影" loading="lazy" src="https://www.shinchosha.co.jp/images_v2/book/cover/241021/241021_l.jpg" data-fallbacks="[&quot;https://www.shinchosha.co.jp/images_v2/book/cover/241021/241021_l.jpg&quot;,&quot;gb:9784102410219&quot;]" onerror="coverFallback(this)">
+            <div class="cover__ph" aria-hidden="true">
+              <span class="cover__ph-icon">📖</span>
+              <span class="cover__ph-text">No Image</span>
+            </div>
+          </div>
+          <div class="card__body">
+            <div class="card__badges"><span class="badge badge--newest">NEW</span><span class="badge badge--ja">日本語版あり</span><span class="badge badge--screen">映像化原作</span><span class="badge badge--new">話題の新刊</span></div>
+            <h3 class="card__title">眠れるアンナ・O</h3>
+            <p class="card__sub">マシュー・ブレイク｜原題：Anna O</p>
+            <p class="card__pub">新潮社｜翻訳：池田真紀子</p>
+            <p class="card__genre">心理スリラー・サスペンス・ミステリー　<span class="chip chip--ja">日本語版あり</span></p>
+            <p class="card__summary">友人殺害の容疑をかけられたまま4年間眠り続ける女性アンナ。眠りと犯罪の専門家が、彼女を目覚めさせる任務に挑む。ドラマ化も話題の英国発・心理スリラー。</p>
+            <span class="card__more">詳しく見る →</span>
+          </div>
+        </a>
+        <a class="card" href="book.html?id=stone-circle">
+          
+          <div class="cover cover--card">
+            <img class="cover__img" alt="『ストーンサークルの殺人』書影" loading="lazy" src="https://www.hayakawa-online.co.jp/img/goods/L/613012.jpg" data-fallbacks="[&quot;https://www.hayakawa-online.co.jp/img/goods/L/613012.jpg&quot;]" onerror="coverFallback(this)">
+            <div class="cover__ph" aria-hidden="true">
+              <span class="cover__ph-icon">📖</span>
+              <span class="cover__ph-text">No Image</span>
+            </div>
+          </div>
+          <div class="card__body">
+            <div class="card__badges"><span class="badge badge--newest">NEW</span><span class="badge badge--pick">管理人おすすめ</span><span class="badge badge--ja">日本語版あり</span><span class="badge badge--award">受賞作</span></div>
+            <h3 class="card__title">ストーンサークルの殺人</h3>
+            <p class="card__sub"></p>
+            <p class="card__pub">早川書房</p>
+            <p class="card__genre">犯罪小説・ミステリー・サスペンス　<span class="chip chip--ja">日本語版あり</span></p>
+            <p class="card__summary">英国推理作家協会賞ゴールド・ダガー賞を受賞した、英国ミステリーらしい不穏さと謎解きの面白さを楽しめる一冊。</p>
+            <span class="card__more">詳しく見る →</span>
+          </div>
+        </a>
+        <a class="card" href="book.html?id=faceless-killers">
+          
+          <div class="cover cover--card">
+            <img class="cover__img" alt="『殺人者の顔』書影" loading="lazy" src="https://www.tsogen.co.jp/img/cover_image_l/20902.jpg" data-fallbacks="[&quot;https://www.tsogen.co.jp/img/cover_image_l/20902.jpg&quot;]" onerror="coverFallback(this)">
+            <div class="cover__ph" aria-hidden="true">
+              <span class="cover__ph-icon">📖</span>
+              <span class="cover__ph-text">No Image</span>
+            </div>
+          </div>
+          <div class="card__body">
+            <div class="card__badges"><span class="badge badge--newest">NEW</span><span class="badge badge--pick">管理人おすすめ</span><span class="badge badge--ja">日本語版あり</span><span class="badge badge--award">受賞作</span><span class="badge badge--screen">映像化原作</span><span class="badge badge--classic">名作</span></div>
+            <h3 class="card__title">殺人者の顔</h3>
+            <p class="card__sub">ヘニング・マンケル</p>
+            <p class="card__pub">東京創元社</p>
+            <p class="card__genre">犯罪小説・ミステリー・北欧ミステリー　<span class="chip chip--ja">日本語版あり</span></p>
+            <p class="card__summary">北欧ミステリーの代表的シリーズの入口として読みたい、重厚な犯罪小説。ヴァランダー刑事シリーズとして映像化もされている。</p>
+            <span class="card__more">詳しく見る →</span>
+          </div>
+        </a>
+        <a class="card" href="book.html?id=prophet-song">
+          
+          <div class="cover cover--card">
+            <img class="cover__img" alt="『預言者の歌』書影" loading="lazy" src="https://www.hayakawa-online.co.jp/img/goods/L/5210514.jpg" data-fallbacks="[&quot;https://www.hayakawa-online.co.jp/img/goods/L/5210514.jpg&quot;,&quot;gb:9784152105141&quot;,&quot;assets/covers/prophet-song-original.jpg&quot;]" onerror="coverFallback(this)">
+            <div class="cover__ph" aria-hidden="true">
+              <span class="cover__ph-icon">📖</span>
+              <span class="cover__ph-text">No Image</span>
+            </div>
+          </div>
+          <div class="card__body">
+            <div class="card__badges"><span class="badge badge--newest">NEW</span><span class="badge badge--ja">日本語版あり</span><span class="badge badge--award">受賞作</span></div>
+            <h3 class="card__title">預言者の歌</h3>
+            <p class="card__sub">ポール・リンチ｜原題：Prophet Song</p>
+            <p class="card__pub">早川書房</p>
+            <p class="card__genre">社会派文学・ディストピア　<span class="chip chip--ja">日本語版あり</span></p>
+            <p class="card__summary">全体主義化するアイルランドで、家族を守ろうとする母親の視点から描かれる不穏な文学。</p>
+            <span class="card__more">詳しく見る →</span>
+          </div>
+        </a>
+        <a class="card" href="book.html?id=the-housemaid">
+          
+          <div class="cover cover--card">
+            <img class="cover__img" alt="『ハウスメイド』書影" loading="lazy" src="https://www.hayakawa-online.co.jp/img/goods/L/614856.jpg" data-fallbacks="[&quot;https://www.hayakawa-online.co.jp/img/goods/L/614856.jpg&quot;,&quot;gb:9784151867019&quot;,&quot;assets/covers/the-housemaid-original.jpg&quot;]" onerror="coverFallback(this)">
+            <div class="cover__ph" aria-hidden="true">
+              <span class="cover__ph-icon">📖</span>
+              <span class="cover__ph-text">No Image</span>
+            </div>
+          </div>
+          <div class="card__body">
+            <div class="card__badges"><span class="badge badge--newest">NEW</span><span class="badge badge--ja">日本語版あり</span><span class="badge badge--new">話題の新刊</span><span class="badge badge--reader">読書メーター高反応</span></div>
+            <h3 class="card__title">ハウスメイド</h3>
+            <p class="card__sub">フリーダ・マクファデン｜原題：The Housemaid</p>
+            <p class="card__pub">早川書房</p>
+            <p class="card__genre">心理スリラー・サスペンス　<span class="chip chip--ja">日本語版あり</span></p>
+            <p class="card__summary">裕福な家庭の住み込み家政婦として働き始めた女性。屋根裏部屋の鍵は、なぜ内側からかからないのか。</p>
+            <span class="card__more">詳しく見る →</span>
+          </div>
+        </a>
+        <a class="card" href="book.html?id=where-the-crawdads-sing">
+          
+          <div class="cover cover--card">
+            <img class="cover__img" alt="『ザリガニの鳴くところ』書影" loading="lazy" src="https://www.hayakawa-online.co.jp/img/goods/L/614440.jpg" data-fallbacks="[&quot;https://www.hayakawa-online.co.jp/img/goods/L/614440.jpg&quot;,&quot;assets/covers/where-the-crawdads-sing-original.jpg&quot;]" onerror="coverFallback(this)">
+            <div class="cover__ph" aria-hidden="true">
+              <span class="cover__ph-icon">📖</span>
+              <span class="cover__ph-text">No Image</span>
+            </div>
+          </div>
+          <div class="card__body">
+            <div class="card__badges"><span class="badge badge--ja">日本語版あり</span><span class="badge badge--screen">映像化原作</span><span class="badge badge--jp">本屋大賞翻訳小説部門</span><span class="badge badge--reader">ブクログ話題</span></div>
+            <h3 class="card__title">ザリガニの鳴くところ</h3>
+            <p class="card__sub">ディーリア・オーエンズ｜原題：Where the Crawdads Sing</p>
+            <p class="card__pub">早川書房</p>
+            <p class="card__genre">ミステリー・翻訳文学　<span class="chip chip--ja">日本語版あり</span></p>
+            <p class="card__summary">湿地でひとり生きる少女と、ある男の死をめぐる謎。自然描写とミステリーが溶け合うベストセラー。</p>
+            <span class="card__more">詳しく見る →</span>
+          </div>
+        </a>
+        <a class="card" href="book.html?id=santi">
+          
+          <div class="cover cover--card">
+            <img class="cover__img" alt="『三体』書影" loading="lazy" src="https://www.hayakawa-online.co.jp/img/goods/L/614488.jpg" data-fallbacks="[&quot;https://www.hayakawa-online.co.jp/img/goods/L/614488.jpg&quot;,&quot;assets/covers/santi-original.jpg&quot;]" onerror="coverFallback(this)">
+            <div class="cover__ph" aria-hidden="true">
+              <span class="cover__ph-icon">📖</span>
+              <span class="cover__ph-text">No Image</span>
+            </div>
+          </div>
+          <div class="card__body">
+            <div class="card__badges"><span class="badge badge--ja">日本語版あり</span><span class="badge badge--award">受賞作</span><span class="badge badge--screen">映像化原作</span></div>
+            <h3 class="card__title">三体</h3>
+            <p class="card__sub">劉慈欣（リウ・ツーシン）｜原題：三体 / The Three-Body Problem</p>
+            <p class="card__pub">早川書房</p>
+            <p class="card__genre">社会派文学・ディストピア　<span class="chip chip--ja">日本語版あり</span></p>
+            <p class="card__summary">文化大革命から始まり、人類と異星文明の接触へ。壮大なスケールで描かれる中国発の話題作。</p>
+            <span class="card__more">詳しく見る →</span>
+          </div>
+        </a>
+        <a class="card" href="book.html?id=the-handmaids-tale">
+          
+          <div class="cover cover--card">
+            <img class="cover__img" alt="『侍女の物語』書影" loading="lazy" src="https://www.hayakawa-online.co.jp/img/goods/L/611254.jpg" data-fallbacks="[&quot;https://www.hayakawa-online.co.jp/img/goods/L/611254.jpg&quot;,&quot;assets/covers/the-handmaids-tale-original.jpg&quot;]" onerror="coverFallback(this)">
+            <div class="cover__ph" aria-hidden="true">
+              <span class="cover__ph-icon">📖</span>
+              <span class="cover__ph-text">No Image</span>
+            </div>
+          </div>
+          <div class="card__body">
+            <div class="card__badges"><span class="badge badge--ja">日本語版あり</span><span class="badge badge--screen">映像化原作</span><span class="badge badge--classic">名作</span></div>
+            <h3 class="card__title">侍女の物語</h3>
+            <p class="card__sub">マーガレット・アトウッド｜原題：The Handmaid's Tale</p>
+            <p class="card__pub">早川書房</p>
+            <p class="card__genre">ディストピア・社会派文学　<span class="chip chip--ja">日本語版あり</span></p>
+            <p class="card__summary">女性が出産の道具とされる近未来の管理社会。静かで容赦のないディストピアの古典。</p>
+            <span class="card__more">詳しく見る →</span>
+          </div>
+        </a>
+        <a class="card" href="book.html?id=nineteen-eighty-four">
+          
+          <div class="cover cover--card">
+            <img class="cover__img" alt="『1984年』書影" loading="lazy" src="https://www.hayakawa-online.co.jp/img/goods/L/610293.jpg" data-fallbacks="[&quot;https://www.hayakawa-online.co.jp/img/goods/L/610293.jpg&quot;,&quot;assets/covers/nineteen-eighty-four-original.jpg&quot;]" onerror="coverFallback(this)">
+            <div class="cover__ph" aria-hidden="true">
+              <span class="cover__ph-icon">📖</span>
+              <span class="cover__ph-text">No Image</span>
+            </div>
+          </div>
+          <div class="card__body">
+            <div class="card__badges"><span class="badge badge--ja">日本語版あり</span><span class="badge badge--classic">名作</span><span class="badge badge--screen">映像化原作</span></div>
+            <h3 class="card__title">1984年</h3>
+            <p class="card__sub">ジョージ・オーウェル｜原題：Nineteen Eighty-Four</p>
+            <p class="card__pub">早川書房</p>
+            <p class="card__genre">ディストピア・社会派文学　<span class="chip chip--ja">日本語版あり</span></p>
+            <p class="card__summary">監視と管理が行き届いた全体主義国家。ディストピア小説の原点にして到達点。</p>
+            <span class="card__more">詳しく見る →</span>
+          </div>
+        </a>
+        <a class="card" href="book.html?id=millennium-1">
+          
+          <div class="cover cover--card">
+            <img class="cover__img" alt="『ミレニアム1 ドラゴン・タトゥーの女』書影" loading="lazy" src="https://www.hayakawa-online.co.jp/img/goods/L/610275.jpg" data-fallbacks="[&quot;https://www.hayakawa-online.co.jp/img/goods/L/610275.jpg&quot;,&quot;assets/covers/millennium-1-original.jpg&quot;]" onerror="coverFallback(this)">
+            <div class="cover__ph" aria-hidden="true">
+              <span class="cover__ph-icon">📖</span>
+              <span class="cover__ph-text">No Image</span>
+            </div>
+          </div>
+          <div class="card__body">
+            <div class="card__badges"><span class="badge badge--pick">管理人おすすめ</span><span class="badge badge--ja">日本語版あり</span><span class="badge badge--award">受賞作</span><span class="badge badge--screen">映像化原作</span></div>
+            <h3 class="card__title">ミレニアム1 ドラゴン・タトゥーの女</h3>
+            <p class="card__sub">スティーグ・ラーソン｜原題：Män som hatar kvinnor / The Girl with the Dragon Tattoo</p>
+            <p class="card__pub">早川書房</p>
+            <p class="card__genre">犯罪小説・サスペンス・ミステリー　<span class="chip chip--ja">日本語版あり</span></p>
+            <p class="card__summary">失踪事件を追うジャーナリストと、天才ハッカーの女性。北欧ミステリーブームを牽引した一作。</p>
+            <span class="card__more">詳しく見る →</span>
+          </div>
+        </a>
+        <a class="card" href="book.html?id=alex">
+          
+          <div class="cover cover--card">
+            <img class="cover__img" alt="『その女アレックス』書影" loading="lazy" src="https://m.media-amazon.com/images/I/91lnBRpAXXL._SY522_.jpg" data-fallbacks="[&quot;https://m.media-amazon.com/images/I/91lnBRpAXXL._SY522_.jpg&quot;,&quot;assets/covers/alex-original.jpg&quot;]" onerror="coverFallback(this)">
+            <div class="cover__ph" aria-hidden="true">
+              <span class="cover__ph-icon">📖</span>
+              <span class="cover__ph-text">No Image</span>
+            </div>
+          </div>
+          <div class="card__body">
+            <div class="card__badges"><span class="badge badge--ja">日本語版あり</span><span class="badge badge--award">受賞作</span><span class="badge badge--jp">このミス海外編</span><span class="badge badge--jp">文春ミステリーベスト10</span></div>
+            <h3 class="card__title">その女アレックス</h3>
+            <p class="card__sub">ピエール・ルメートル｜原題：Alex</p>
+            <p class="card__pub">文藝春秋</p>
+            <p class="card__genre">犯罪小説・心理スリラー・ミステリー　<span class="chip chip--ja">日本語版あり</span></p>
+            <p class="card__summary">監禁された女アレックス。物語の構図がまるごとひっくり返る、フレンチ・サスペンスの代表作。</p>
+            <span class="card__more">詳しく見る →</span>
+          </div>
+        </a>
+        <a class="card" href="book.html?id=silence-of-the-lambs">
+          
+          <div class="cover cover--card">
+            <img class="cover__img" alt="『羊たちの沈黙』書影" loading="lazy" src="https://www.shinchosha.co.jp/images_v2/book/cover/216708/216708_l.jpg" data-fallbacks="[&quot;https://www.shinchosha.co.jp/images_v2/book/cover/216708/216708_l.jpg&quot;,&quot;assets/covers/silence-of-the-lambs-original.jpg&quot;]" onerror="coverFallback(this)">
+            <div class="cover__ph" aria-hidden="true">
+              <span class="cover__ph-icon">📖</span>
+              <span class="cover__ph-text">No Image</span>
+            </div>
+          </div>
+          <div class="card__body">
+            <div class="card__badges"><span class="badge badge--ja">日本語版あり</span><span class="badge badge--screen">映像化原作</span><span class="badge badge--classic">名作</span></div>
+            <h3 class="card__title">羊たちの沈黙</h3>
+            <p class="card__sub">トマス・ハリス｜原題：The Silence of the Lambs</p>
+            <p class="card__pub">新潮社</p>
+            <p class="card__genre">犯罪小説・サスペンス・心理スリラー　<span class="chip chip--ja">日本語版あり</span></p>
+            <p class="card__summary">FBI訓練生クラリスと、獄中の天才精神科医ハンニバル・レクター。心理戦サスペンスの金字塔。</p>
+            <span class="card__more">詳しく見る →</span>
+          </div>
+        </a></div>
+            <nav class="cat-nav" aria-label="カテゴリから探す"><span class="cat-nav__label">カテゴリから探す：</span><a class="cat-link" href="category.html?cat=new">新着・注目の翻訳本</a><a class="cat-link" href="category.html?cat=awards">受賞作</a><a class="cat-link" href="category.html?cat=adaptations">映像化原作</a><a class="cat-link" href="category.html?cat=suspense">サスペンス・犯罪小説</a><a class="cat-link" href="category.html?cat=dystopia">社会派・ディストピア</a><a class="cat-link" href="category.html?cat=classics">名作・定番</a><a class="cat-link" href="category.html?cat=popular">日本で読まれている海外小説</a><a class="cat-link" href="category.html?cat=recommend">管理人おすすめ</a></nav>
+      <!-- STATIC-CARDS:END -->
       </div>
-      <!-- 2020年 -->
-      <div class="archive-year-card">
-        <div class="guide-card-top">
-          <span class="archive-index-year">2020</span>
-          <span class="archive-index-type">VIEWING ARCHIVE</span>
-        </div>
-        <p class="guide-card-title">2020年の視聴記録</p>
-        <p class="guide-card-desc">ドラマ79・映画113・ドキュメンタリー42・アニメ・バラエティなど｜計238本</p>
-        <div class="archive-year-links">
-          <a href="./archive/2020.html" class="archive-year-link">記録を見る →</a>
-          <a href="./best/2020.html" class="archive-year-link best">★ 年間BESTを見る →</a>
-        </div>
+    </section>
+  </main>
+
+  <!-- ============ About ============ -->
+  <section class="about" id="about">
+    <div class="about__inner">
+      <h2 class="about__title">FICTION RADAR について</h2>
+      <p>FICTION RADARは、海外小説の話題作・受賞作・映像化原作・名作を、日本語で読める翻訳本を中心に紹介するWebマガジンです。</p>
+      <p>海外文学賞やミステリー賞、映像化ニュース、日本国内のランキングや読者レビューも参考にしながら、次に読む一冊を探しやすく整理します。</p>
+      <p>サスペンス、犯罪小説、社会派文学、ディストピアを中心に、読書の入口になる作品を紹介していきます。</p>
+    </div>
+  </section>
+
+  <!-- ============ フッター ============ -->
+  <footer class="footer" id="contact">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <img class="logo__icon" src="assets/images/icon.png" alt="" aria-hidden="true" width="32" height="32" />
+        <span class="logo__text">FICTION RADAR</span>
+        <p class="footer__tag">海外小説の話題作・名作ガイド</p>
       </div>
-      <!-- 2019年 -->
-      <div class="archive-year-card">
-        <div class="guide-card-top">
-          <span class="archive-index-year">2019</span>
-          <span class="archive-index-type">VIEWING ARCHIVE</span>
-        </div>
-        <p class="guide-card-title">2019年の視聴記録</p>
-        <p class="guide-card-desc">ドラマ102・映画103・ドキュメンタリー36・バラエティ2｜計243本</p>
-        <div class="archive-year-links">
-          <a href="./archive/2019.html" class="archive-year-link">記録を見る →</a>
-          <a href="./best/2019.html" class="archive-year-link best">★ 年間BESTを見る →</a>
-        </div>
-      </div>
-      <!-- 2018年 -->
-      <div class="archive-year-card">
-        <div class="guide-card-top">
-          <span class="archive-index-year">2018</span>
-          <span class="archive-index-type">VIEWING ARCHIVE</span>
-        </div>
-        <p class="guide-card-title">2018年の視聴記録</p>
-        <p class="guide-card-desc">ドラマ100・映画54・ドキュメンタリー23・バラエティ7｜計184本</p>
-        <div class="archive-year-links">
-          <a href="./archive/2018.html" class="archive-year-link">記録を見る →</a>
-          <a href="./best/2018.html" class="archive-year-link best">★ 年間BESTを見る →</a>
-        </div>
-      </div>
-      <!-- 2017年 -->
-      <div class="archive-year-card">
-        <div class="guide-card-top">
-          <span class="archive-index-year">2017</span>
-          <span class="archive-index-type">VIEWING ARCHIVE</span>
-        </div>
-        <p class="guide-card-title">2017年の視聴記録</p>
-        <p class="guide-card-desc">ドラマ57・映画49・ドキュメンタリー12｜計118本</p>
-        <div class="archive-year-links">
-          <a href="./archive/2017.html" class="archive-year-link">記録を見る →</a>
-          <span class="best-no-record">BEST記録なし</span>
-        </div>
+      <div class="footer__links">
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="#top" id="back-top">トップへ</a>
       </div>
     </div>
-  </div>
-</section>
+    <p class="footer__copy">© <span id="year">2026</span> FICTION RADAR. 掲載情報は変更される場合があります。</p>
+  </footer>
 
-
-<!-- ===== FOOTER ===== -->
-<footer>
-  <div class="footer-nav">
-    <a href="about.html" class="footer-about-link">About / Contact</a>
-  </div>
-  <p class="footer-archive-nav">
-    <a href="archive/">視聴アーカイブ</a> · <a href="best/2022.html">年間BEST</a> · <a href="https://x.com/dramaradar_jp" target="_blank" rel="noopener noreferrer">公式X（@dramaradar_jp）</a>
-  </p>
-  スコアは <a href="https://www.rottentomatoes.com" target="_blank" rel="noopener">Rotten Tomatoes</a> の批評家スコアを参考にしています。配信情報は掲載時点のものです。<br>
-  リンク先はできるだけ日本語の配信・公式情報へ遷移するようにしていますが、作品によっては検索結果や関連ページへ移動する場合があります。
-</footer>
-
-<script>
-/* =================================================================
-   設定
-================================================================= */
-const BASE_URL = 'https://raftuff.github.io/drama-radar/';
-
-/* =================================================================
-   ジャンルタブ定義
-================================================================= */
-const GENRE_TABS = {
-  suspense:    { name: 'サスペンス・ミステリー', category: 'サスペンス・ミステリー', desc: '心理戦、陰謀、謎解き、緊張感のある海外ドラマをアーカイブ。' },
-  crime:       { name: '犯罪ドラマ',             category: '犯罪ドラマ',             desc: '事件、組織犯罪、捜査、社会の裏側を描く海外ドラマをアーカイブ。' },
-  sf:          { name: 'SF',                     category: 'SF',                     desc: '未来、宇宙、テクノロジー、ディストピアを描く海外ドラマをアーカイブ。' },
-  action:      { name: 'アクション',             category: 'アクション',             desc: 'スパイ、逃亡劇、戦闘、サバイバル要素のある海外ドラマをアーカイブ。' },
-  documentary: { name: 'ドキュメンタリー',       category: 'ドキュメンタリー',       desc: '実話、事件、カルチャー、社会問題を扱うドキュメンタリー作品をアーカイブ。' },
-  horror:      { name: 'ホラー',                 category: 'ホラー',                 desc: '怪奇、スリラー、オカルト、不穏な空気を持つ海外ドラマをアーカイブ。' }
-};
-
-/* =================================================================
-   グローバルデータストア — inline onclick から参照する
-================================================================= */
-let showsData   = []; /* 全作品（週間 + アーカイブ合算、dedup済み）*/
-let weeklyShows = []; /* 今週分（data.json）*/
-
-/* =================================================================
-   SVGアイコン定義
-================================================================= */
-const ICON_X = `<svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" style="pointer-events:none">
-  <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.742l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
-</svg>`;
-
-const ICON_COPY = `<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="pointer-events:none">
-  <rect x="9" y="9" width="13" height="13" rx="2"/>
-  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
-</svg>`;
-
-const ICON_SHARE = `<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="pointer-events:none">
-  <circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/>
-  <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/>
-  <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/>
-</svg>`;
-
-/* =================================================================
-   シェア用ヘルパー（グローバルスコープ — inline onclick から呼び出す）
-================================================================= */
-
-function _findShow(slug) {
-  return showsData.find(function(s) { return s.slug === slug; });
-}
-
-function _shareText(show) {
-  var url = BASE_URL + '#' + show.slug;
-  return '『' + show.titleJa + '』｜DRAMA RADAR\n'
-       + 'スコア：' + show.rtScore + '%\n'
-       + '配信：' + show.streaming.service + '\n'
-       + url;
-}
-
-function _showCopied(btn) {
-  var orig = btn.innerHTML;
-  var origTitle = btn.title;
-  btn.innerHTML = '<span style="font-size:10px;font-weight:700;color:#22c55e;pointer-events:none">Copied!</span>';
-  btn.title = 'コピーしました';
-  setTimeout(function() {
-    btn.innerHTML = orig;
-    btn.title = origTitle;
-  }, 2000);
-}
-
-function _execCopy(text) {
-  try {
-    var ta = document.createElement('textarea');
-    ta.value = text;
-    ta.style.cssText = 'position:fixed;top:-9999px;left:-9999px;opacity:0;';
-    document.body.appendChild(ta);
-    ta.focus();
-    ta.select();
-    document.execCommand('copy');
-    document.body.removeChild(ta);
-    return true;
-  } catch (e) {
-    return false;
-  }
-}
-
-function drama_x(slug) {
-  var show = _findShow(slug);
-  if (!show) return;
-  window.open(
-    'https://twitter.com/intent/tweet?text=' + encodeURIComponent(_shareText(show)),
-    '_blank',
-    'noopener,noreferrer,width=600,height=500'
-  );
-}
-
-function drama_line(slug) {
-  var show = _findShow(slug);
-  if (!show) return;
-  window.open(
-    'https://line.me/R/msg/text/?' + encodeURIComponent(_shareText(show)),
-    '_blank',
-    'noopener,noreferrer'
-  );
-}
-
-function drama_copy(slug, btn) {
-  var show = _findShow(slug);
-  if (!show) return;
-  var text = _shareText(show);
-  if (navigator.clipboard && window.isSecureContext) {
-    navigator.clipboard.writeText(text)
-      .then(function() { _showCopied(btn); })
-      .catch(function() { _execCopy(text); _showCopied(btn); });
-  } else {
-    _execCopy(text);
-    _showCopied(btn);
-  }
-}
-
-function drama_share(slug, btn) {
-  var show = _findShow(slug);
-  if (!show) return;
-  if (navigator.share) {
-    navigator.share({
-      title: '『' + show.titleJa + '』｜DRAMA RADAR',
-      text:  'スコア：' + show.rtScore + '%　配信：' + show.streaming.service,
-      url:   BASE_URL + '#' + show.slug
-    }).catch(function() {});
-  } else {
-    drama_copy(slug, btn);
-  }
-}
-
-/* =================================================================
-   日付文字列変換  "2026年6月5日" → "2026-06-05"
-================================================================= */
-function parseDateStr(str) {
-  var m = str.match(/(\d{4})年(\d{1,2})月(\d{1,2})日/);
-  if (!m) return str;
-  return m[1] + '-' + m[2].padStart(2,'0') + '-' + m[3].padStart(2,'0');
-}
-
-/* =================================================================
-   初期化（data.json + archive.json を並列フェッチ）
-================================================================= */
-async function init() {
-  try {
-    const CACHE_BUSTER = Date.now();
-    const [dataRes, archiveRes] = await Promise.all([
-      fetch(`./data.json?v=${CACHE_BUSTER}`, { cache: "no-store" }),
-      fetch(`./archive.json?v=${CACHE_BUSTER}`, { cache: "no-store" })
-    ]);
-    if (!dataRes.ok) throw new Error('data.json: HTTP ' + dataRes.status);
-    const data = await dataRes.json();
-
-    var archive = [];
-    if (archiveRes.ok) {
-      archive = await archiveRes.json();
-    }
-
-    render(data, archive);
-  } catch (e) {
-    document.getElementById('grid').innerHTML =
-      '<p class="state-msg">データの読み込みに失敗しました。<br>ページを再読み込みしてください。</p>';
-    console.error(e);
-  }
-}
-
-/* =================================================================
-   レンダリング
-================================================================= */
-function render(data, archive) {
-  weeklyShows = data.shows;
-
-  /* 今週分に pickedAt / pickedLabel を付与して正規化 */
-  var dataDate  = parseDateStr(data.updated);
-  var dataLabel = data.updated + 'ピックアップ';
-  var weeklyNorm = weeklyShows.map(function(s) {
-    return Object.assign({}, s, { pickedAt: dataDate, pickedLabel: dataLabel });
-  });
-
-  /* 今週分を先に挿入し、archive は今週にない slug だけ追加（週間作品が必ず先頭に来る） */
-  var map = new Map();
-  weeklyNorm.forEach(function(s) { map.set(s.slug, s); });
-  archive.forEach(function(s) { if (!map.has(s.slug)) map.set(s.slug, s); });
-
-  /* showsData = 全作品（シェアボタンが参照） */
-  showsData = Array.from(map.values());
-
-  /* ピックアップの更新日 */
-  var ud = parseDateStr(data.updated);
-  if (/^\d{4}-\d{2}-\d{2}$/.test(ud)) {
-    document.getElementById('pickup-updated').textContent = ud.replace(/-/g, '.') + ' 更新';
-  }
-
-  /* デフォルトタブを表示 */
-  showTab('weekly');
-
-  /* タブクリック登録 */
-  setupTabs();
-
-  /* アンカー自動スクロール */
-  if (location.hash) {
-    var el = document.querySelector(location.hash);
-    if (el) setTimeout(function() {
-      el.scrollIntoView({ behavior: 'smooth', block: 'center' });
-    }, 200);
-  }
-}
-
-/* =================================================================
-   タブ切り替え
-================================================================= */
-function showTab(tabKey) {
-  /* アクティブ状態の更新（class + aria-selected） */
-  document.querySelectorAll('.tab-btn').forEach(function(b) {
-    var isActive = b.dataset.tab === tabKey;
-    b.classList.toggle('active', isActive);
-    b.setAttribute('aria-selected', isActive ? 'true' : 'false');
-  });
-
-  var weeklyHeader = document.getElementById('section-weekly-header');
-  var genreHeader  = document.getElementById('section-genre-header');
-  var grid         = document.getElementById('grid');
-
-  if (tabKey === 'weekly') {
-    /* === 今週タブ === */
-    weeklyHeader.style.display = '';
-    genreHeader.style.display  = 'none';
-
-    document.getElementById('count').textContent = weeklyShows.length + '作品';
-
-    grid.classList.add('pickup-grid');
-    grid.innerHTML = weeklyShows.map(function(s, i) { return buildPickupCard(s, i + 1); }).join('');
-
-  } else {
-    /* === ジャンルタブ === */
-    var tabInfo = GENRE_TABS[tabKey];
-    weeklyHeader.style.display = 'none';
-    genreHeader.style.display  = '';
-
-    document.getElementById('genre-title-text').textContent = tabInfo.name;
-    document.getElementById('genre-desc-text').textContent  = tabInfo.desc;
-
-    /* primaryCategory でフィルタして pickedAt 降順ソート */
-    var filtered = showsData
-      .filter(function(s) { return s.primaryCategory === tabInfo.category; })
-      .sort(function(a, b) {
-        return (b.pickedAt || '').localeCompare(a.pickedAt || '');
-      });
-
-    document.getElementById('genre-count-text').textContent = filtered.length + '作品';
-
-    grid.classList.remove('pickup-grid');
-    grid.innerHTML = filtered.length > 0
-      ? filtered.map(function(s) { return buildCard(s, s.pickedLabel); }).join('')
-      : '<div class="state-empty"><div class="state-empty-icon">📡</div><p class="state-empty-msg">このジャンルのアーカイブはまだありません。</p><p class="state-empty-sub">今後の週刊ピックアップで追加予定です。</p></div>';
-  }
-}
-
-/* =================================================================
-   タブクリックイベント登録
-================================================================= */
-function setupTabs() {
-  document.querySelectorAll('.tab-btn').forEach(function(btn) {
-    btn.addEventListener('click', function() {
-      showTab(btn.dataset.tab);
-    });
-  });
-}
-
-/* =================================================================
-   カード生成
-   - pickedLabel が null のとき：ピックアップ日表示なし（週間タブ）
-   - pickedLabel が文字列のとき：ピックアップ日バッジを表示（ジャンルタブ）
-================================================================= */
-function esc(str) {
-  if (str == null) return '';
-  return String(str)
-    .replace(/&/g,  '&amp;')
-    .replace(/</g,  '&lt;')
-    .replace(/>/g,  '&gt;')
-    .replace(/"/g,  '&quot;')
-    .replace(/'/g,  '&#39;');
-}
-
-function buildCard(show, pickedLabel) {
-  var tags      = show.tags.map(function(t) { return '<span class="tag">' + esc(t) + '</span>'; }).join('');
-  var yearTag   = show.yearTag   ? '<span class="tag year">'   + esc(show.yearTag)   + '</span>' : '';
-  var seasonTag = show.seasonTag ? '<span class="tag season">' + esc(show.seasonTag) + '</span>' : '';
-  var slug      = esc(show.slug);
-
-  var pickedHtml = pickedLabel
-    ? '<div class="card-picked-label"><span class="picked-dot"></span>' + esc(pickedLabel) + '</div>'
-    : '';
-
-  var hasDetail = show.hasDetailPage || show.detailUrl;
-  var detailHref = esc(show.detailUrl || ('./titles/' + slug + '.html'));
-  var imgSrc = show.youtubeId
-    ? `https://img.youtube.com/vi/${esc(show.youtubeId)}/mqdefault.jpg`
-    : (show.imageUrl || '');
-  var thumbInner = hasDetail
-    ? `<a class="card-image-link" href="${detailHref}" aria-label="${esc(show.title)} の詳細を見る"><img src="${imgSrc}" alt="${esc(show.title)}" loading="lazy"><span class="card-image-overlay"><span class="card-image-overlay-text">詳しく見る →</span></span></a>`
-    : `<img src="${imgSrc}" alt="${esc(show.title)}" loading="lazy">`;
-  var rtBadgeHtml = show.rtScore != null
-    ? `<div class="rt-badge"><span class="tomato">🍅</span><span class="score">${show.rtScore}%</span></div>`
-    : '';
-
-  return `
-<article class="card" id="${slug}" data-genre="${esc(show.genre)}">
-  <div class="card-thumb">
-    ${thumbInner}
-    ${rtBadgeHtml}
-  </div>
-  <div class="card-body">
-    <div>
-      <div class="card-title">${esc(show.titleJa)}</div>
-      <div class="card-title-ja">${esc(show.title)}</div>
-    </div>
-    <div class="card-tags">${tags}${yearTag}${seasonTag}</div>
-    ${pickedHtml}
-    <p class="card-desc">${esc(show.description)}</p>
-    ${show.highlight ? `<p class="card-highlight">▶ ${esc(show.highlight)}</p>` : ''}
-  </div>
-  ${(show.hasDetailPage || show.detailUrl) ? `<div class="card-detail-wrap"><a class="card-detail-link" href="${esc(show.detailUrl || './titles/' + slug + '.html')}">詳しく見る →</a></div>` : ''}
-  <div class="card-footer">
-    <div class="streaming-meta">
-      <span class="streaming-label">🇯🇵 日本配信</span>
-      <span class="streaming-since">${esc(show.streaming.since)}〜</span>
-    </div>
-    <div class="streaming-badges">
-      ${show.streaming.url ? `<a class="streaming-badge ${esc(show.streaming.class)}"
-         href="${esc(show.streaming.url)}"
-         target="_blank" rel="noopener noreferrer">${esc(show.streaming.service)}</a>` : `<span class="streaming-badge ${esc(show.streaming.class)}">${esc(show.streaming.service)}</span>`}
-    </div>
-  </div>
-  <div class="card-share">
-    <span class="share-label">SHARE</span>
-    <div class="share-btns">
-      <button class="share-btn" title="Xでシェア"
-              onclick="drama_x('${slug}')">${ICON_X}</button>
-      <button class="share-btn share-line" title="LINEでシェア"
-              onclick="drama_line('${slug}')">LINE</button>
-      <button class="share-btn" title="テキストをコピー"
-              onclick="drama_copy('${slug}',this)">${ICON_COPY}</button>
-      <button class="share-btn" title="その他の方法でシェア"
-              onclick="drama_share('${slug}',this)">${ICON_SHARE}</button>
-    </div>
-  </div>
-</article>`;
-}
-
-/* =================================================================
-   ピックアップ作品カード（PICK UP タブ）
-   サムネイル → 配信開始日 → 作品名 → 原題・シーズン → ジャンル → 紹介文 → 配信サービス → 詳細リンク
-   link.type: internal（DRAMA RADAR内の記事）/ external（公式作品ページ）。link が null の作品はリンクなし
-================================================================= */
-function buildPickupCard(show, pos) {
-  var link = show.link || null;
-  var ext  = link && link.type === 'external';
-  function trackAttrs() {
-    return ' data-pickup="1" data-title="' + esc(show.titleJa) + '" data-pos="' + pos +
-           '" data-service="' + esc(show.streaming.service) + '" data-type="' + (ext ? 'external' : 'internal') + '"' +
-           (ext ? ' target="_blank" rel="noopener noreferrer"' : '');
-  }
-  var href = link ? esc(link.url) : '';
-
-  var imgHtml = show.imageUrl
-    ? '<img src="' + esc(show.imageUrl) + '" width="1280" height="720" alt="' + esc(show.imageAlt || '') + '" loading="lazy" decoding="async">'
-    : '<div class="pk-noimg"><span class="pk-noimg-title">' + esc(show.titleJa) + '</span>' +
-      (show.originalLine ? '<span class="pk-noimg-sub">' + esc(show.originalLine) + '</span>' : '') + '</div>';
-  var thumb = link
-    ? '<a class="card-image-link" href="' + href + '"' + trackAttrs() + ' tabindex="-1" aria-hidden="true">' + imgHtml + '</a>'
-    : imgHtml;
-
-  var titleHtml = link ? '<a href="' + href + '"' + trackAttrs() + '>' + esc(show.titleJa) + '</a>' : esc(show.titleJa);
-  var tags = (show.tags || []).slice(0, 3).map(function(t) { return '<span class="tag">' + esc(t) + '</span>'; }).join('');
-
-  var linkHtml;
-  if (!link) {
-    linkHtml = '<span class="pk-nolink" aria-hidden="true"></span>';   /* 確認できたリンク先がない作品：高さだけ確保 */
-  } else if (ext) {
-    linkHtml = '<a class="pk-link is-external" href="' + href + '"' + trackAttrs() + '>' + esc(link.label || (show.streaming.service + 'の公式作品ページへ')) + ' ↗</a>';
-  } else {
-    linkHtml = '<a class="pk-link" href="' + href + '"' + trackAttrs() + '>作品紹介・注目ポイントを見る →</a>';
-  }
-
-  return `
-<article class="card pk-card" id="${esc(show.slug)}" data-genre="${esc(show.genre)}">
-  <div class="card-thumb">${thumb}</div>
-  <div class="card-body">
-    <p class="pk-date">${esc(show.releaseLabel)}</p>
-    <h3 class="pk-title">${titleHtml}</h3>
-    ${show.originalLine ? `<p class="pk-orig" lang="en">${esc(show.originalLine)}</p>` : ''}
-    <div class="card-tags">${tags}</div>
-    <p class="card-desc">${esc(show.description)}</p>
-  </div>
-  <div class="pk-foot">
-    <span class="pk-service ${esc(show.streaming.class)}">${esc(show.streaming.service)}</span>
-    ${linkHtml}
-  </div>
-</article>`;
-}
-
-/* GA4：ピックアップ作品からの遷移（画像・作品名・詳細リンク）。#grid に1回だけ登録し、二重発火を防ぐ */
-document.getElementById('grid').addEventListener('click', function(ev) {
-  var a = ev.target.closest ? ev.target.closest('a[data-pickup]') : null;
-  if (!a || typeof gtag !== 'function') return;
-  gtag('event', 'pickup_click', {
-    work_title: a.dataset.title,
-    card_position: Number(a.dataset.pos),
-    streaming_service: a.dataset.service,
-    link_url: a.href,
-    link_type: a.dataset.type
-  });
-});
-
-/* =================================================================
-   起動
-================================================================= */
-init();
-</script>
+  <script src="menu.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>
