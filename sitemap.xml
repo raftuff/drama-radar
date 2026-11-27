@@ -1,249 +1,273 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://raftuff.github.io/fiction-radar/</loc>
-    <lastmod>2026-11-16</lastmod>
+    <loc>https://raftuff.github.io/drama-radar/</loc>
+    <lastmod>2026-09-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://raftuff.github.io/fiction-radar/about.html</loc>
-    <lastmod>2026-07-08</lastmod>
+    <loc>https://raftuff.github.io/drama-radar/about.html</loc>
+    <lastmod>2026-09-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://raftuff.github.io/drama-radar/review-policy.html</loc>
+    <lastmod>2026-09-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://raftuff.github.io/fiction-radar/contact.html</loc>
-    <lastmod>2026-07-08</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://raftuff.github.io/fiction-radar/neuromancer-guide.html</loc>
-    <lastmod>2026-10-21</lastmod>
+    <loc>https://raftuff.github.io/drama-radar/archive/</loc>
+    <lastmod>2026-09-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://raftuff.github.io/fiction-radar/neuromancer-apple-tv-drama.html</loc>
-    <lastmod>2026-07-29</lastmod>
-    <changefreq>weekly</changefreq>
+    <loc>https://raftuff.github.io/drama-radar/archive/2022.html</loc>
+    <lastmod>2026-09-09</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://raftuff.github.io/drama-radar/archive/2021.html</loc>
+    <lastmod>2026-09-09</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://raftuff.github.io/drama-radar/archive/2020.html</loc>
+    <lastmod>2026-09-09</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://raftuff.github.io/drama-radar/archive/2019.html</loc>
+    <lastmod>2026-09-09</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://raftuff.github.io/drama-radar/archive/2018.html</loc>
+    <lastmod>2026-09-09</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://raftuff.github.io/drama-radar/archive/2017.html</loc>
+    <lastmod>2026-09-09</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://raftuff.github.io/drama-radar/best/2022.html</loc>
+    <lastmod>2026-09-09</lastmod>
+    <changefreq>yearly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://raftuff.github.io/fiction-radar/best-translated-fiction-2026.html</loc>
-    <lastmod>2026-10-03</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://raftuff.github.io/fiction-radar/edgar-award-best-30.html</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://raftuff.github.io/fiction-radar/nordic-mystery-best-30.html</loc>
-    <lastmod>2026-11-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://raftuff.github.io/fiction-radar/translated-fiction-2026.html</loc>
-    <lastmod>2026-10-03</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://raftuff.github.io/fiction-radar/category.html?cat=new</loc>
-    <lastmod>2026-07-08</lastmod>
-    <changefreq>weekly</changefreq>
+    <loc>https://raftuff.github.io/drama-radar/best/2021.html</loc>
+    <lastmod>2026-09-09</lastmod>
+    <changefreq>yearly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://raftuff.github.io/fiction-radar/category.html?cat=awards</loc>
-    <lastmod>2026-07-08</lastmod>
-    <changefreq>weekly</changefreq>
+    <loc>https://raftuff.github.io/drama-radar/best/2020.html</loc>
+    <lastmod>2026-09-09</lastmod>
+    <changefreq>yearly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://raftuff.github.io/fiction-radar/category.html?cat=adaptations</loc>
-    <lastmod>2026-07-08</lastmod>
-    <changefreq>weekly</changefreq>
+    <loc>https://raftuff.github.io/drama-radar/best/2019.html</loc>
+    <lastmod>2026-09-09</lastmod>
+    <changefreq>yearly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://raftuff.github.io/fiction-radar/category.html?cat=suspense</loc>
-    <lastmod>2026-07-08</lastmod>
-    <changefreq>weekly</changefreq>
+    <loc>https://raftuff.github.io/drama-radar/best/2018.html</loc>
+    <lastmod>2026-09-09</lastmod>
+    <changefreq>yearly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://raftuff.github.io/fiction-radar/category.html?cat=dystopia</loc>
-    <lastmod>2026-07-08</lastmod>
-    <changefreq>weekly</changefreq>
+    <loc>https://raftuff.github.io/drama-radar/guides/experimental-music-2026.html</loc>
+    <lastmod>2026-11-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://raftuff.github.io/drama-radar/guides/pickup-2026-autumn.html</loc>
+    <lastmod>2026-10-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://raftuff.github.io/drama-radar/guides/pickup-2026-aug-sep.html</loc>
+    <lastmod>2026-09-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://raftuff.github.io/drama-radar/guides/apple-tv-best-15.html</loc>
+    <lastmod>2026-11-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://raftuff.github.io/drama-radar/guides/netflix-best-20.html</loc>
+    <lastmod>2026-10-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://raftuff.github.io/drama-radar/titles/widows-bay-s1.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://raftuff.github.io/fiction-radar/category.html?cat=classics</loc>
-    <lastmod>2026-10-02</lastmod>
-    <changefreq>weekly</changefreq>
+    <loc>https://raftuff.github.io/drama-radar/titles/margos-got-money-troubles-s1.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://raftuff.github.io/fiction-radar/category.html?cat=popular</loc>
-    <lastmod>2026-07-08</lastmod>
-    <changefreq>weekly</changefreq>
+    <loc>https://raftuff.github.io/drama-radar/titles/the-diplomat-s3.html</loc>
+    <lastmod>2026-07-09</lastmod>
+    <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://raftuff.github.io/fiction-radar/category.html?cat=recommend</loc>
-    <lastmod>2026-07-08</lastmod>
-    <changefreq>weekly</changefreq>
+    <loc>https://raftuff.github.io/drama-radar/titles/star-city-s1.html</loc>
+    <lastmod>2026-06-27</lastmod>
+    <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://raftuff.github.io/fiction-radar/book.html?id=prophet-song</loc>
-    <lastmod>2026-07-08</lastmod>
+    <loc>https://raftuff.github.io/drama-radar/titles/invincible-s4.html</loc>
+    <lastmod>2026-06-27</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://raftuff.github.io/fiction-radar/book.html?id=the-housemaid</loc>
-    <lastmod>2026-10-03</lastmod>
+    <loc>https://raftuff.github.io/drama-radar/titles/one-piece-s2.html</loc>
+    <lastmod>2026-06-27</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://raftuff.github.io/fiction-radar/book.html?id=where-the-crawdads-sing</loc>
-    <lastmod>2026-07-08</lastmod>
+    <loc>https://raftuff.github.io/drama-radar/titles/a-good-girls-guide-to-murder-s2.html</loc>
+    <lastmod>2026-07-09</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://raftuff.github.io/fiction-radar/book.html?id=santi</loc>
-    <lastmod>2026-07-08</lastmod>
+    <loc>https://raftuff.github.io/drama-radar/titles/the-legend-of-vox-machina-s4.html</loc>
+    <lastmod>2026-06-27</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://raftuff.github.io/fiction-radar/book.html?id=the-handmaids-tale</loc>
-    <lastmod>2026-07-08</lastmod>
+    <loc>https://raftuff.github.io/drama-radar/titles/deadloch-s2.html</loc>
+    <lastmod>2026-06-27</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://raftuff.github.io/fiction-radar/book.html?id=nineteen-eighty-four</loc>
-    <lastmod>2026-07-08</lastmod>
+    <loc>https://raftuff.github.io/drama-radar/titles/maximum-pleasure-guaranteed-s1.html</loc>
+    <lastmod>2026-06-27</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://raftuff.github.io/fiction-radar/book.html?id=millennium-1</loc>
-    <lastmod>2026-10-03</lastmod>
+    <loc>https://raftuff.github.io/drama-radar/titles/sugar-s2.html</loc>
+    <lastmod>2026-06-27</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://raftuff.github.io/fiction-radar/book.html?id=alex</loc>
-    <lastmod>2026-07-08</lastmod>
+    <loc>https://raftuff.github.io/drama-radar/titles/beef-s2.html</loc>
+    <lastmod>2026-07-09</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://raftuff.github.io/fiction-radar/book.html?id=silence-of-the-lambs</loc>
-    <lastmod>2026-07-08</lastmod>
+    <loc>https://raftuff.github.io/drama-radar/titles/his-hers.html</loc>
+    <lastmod>2026-06-27</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://raftuff.github.io/fiction-radar/book.html?id=stone-circle</loc>
-    <lastmod>2026-10-03</lastmod>
+    <loc>https://raftuff.github.io/drama-radar/titles/the-boroughs-s1.html</loc>
+    <lastmod>2026-07-09</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://raftuff.github.io/fiction-radar/book.html?id=faceless-killers</loc>
-    <lastmod>2026-10-02</lastmod>
+    <loc>https://raftuff.github.io/drama-radar/titles/crystal-cuckoo.html</loc>
+    <lastmod>2026-06-27</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://raftuff.github.io/fiction-radar/book.html?id=wasureta-towa-iwasenai</loc>
-    <lastmod>2026-07-08</lastmod>
+    <loc>https://raftuff.github.io/drama-radar/titles/hijack-s2.html</loc>
+    <lastmod>2026-06-27</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://raftuff.github.io/fiction-radar/book.html?id=mabataki-sura-yurusanai</loc>
-    <lastmod>2026-07-08</lastmod>
+    <loc>https://raftuff.github.io/drama-radar/titles/the-bear-s5.html</loc>
+    <lastmod>2026-06-30</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://raftuff.github.io/fiction-radar/book.html?id=taiwan-manyu</loc>
-    <lastmod>2026-07-08</lastmod>
+    <loc>https://raftuff.github.io/drama-radar/titles/el-eternauta.html</loc>
+    <lastmod>2026-07-09</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://raftuff.github.io/fiction-radar/book.html?id=sokoku-naki-monotachi-e</loc>
-    <lastmod>2026-07-08</lastmod>
+    <loc>https://raftuff.github.io/drama-radar/titles/secrets-we-keep.html</loc>
+    <lastmod>2026-07-09</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://raftuff.github.io/fiction-radar/book.html?id=anna-o</loc>
-    <lastmod>2026-07-08</lastmod>
+    <loc>https://raftuff.github.io/drama-radar/titles/gas-ningen.html</loc>
+    <lastmod>2026-07-09</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://raftuff.github.io/fiction-radar/book.html?id=anomaly</loc>
-    <lastmod>2026-07-08</lastmod>
+    <loc>https://raftuff.github.io/drama-radar/titles/steal-s1.html</loc>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://raftuff.github.io/fiction-radar/book.html?id=kokuya-no-hai</loc>
-    <lastmod>2026-07-08</lastmod>
+    <loc>https://raftuff.github.io/drama-radar/titles/tongun-s1.html</loc>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://raftuff.github.io/fiction-radar/book.html?id=ansatsu-no-fuyu</loc>
-    <lastmod>2026-07-08</lastmod>
+    <loc>https://raftuff.github.io/drama-radar/titles/house-of-the-dragon-s3.html</loc>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://raftuff.github.io/fiction-radar/book.html?id=hai-no-o</loc>
-    <lastmod>2026-07-08</lastmod>
+    <loc>https://raftuff.github.io/drama-radar/titles/lucky-s1.html</loc>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://raftuff.github.io/fiction-radar/book.html?id=titan-noir</loc>
-    <lastmod>2026-07-08</lastmod>
+    <loc>https://raftuff.github.io/drama-radar/titles/killers-shop-s2.html</loc>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://raftuff.github.io/fiction-radar/book.html?id=marble-hall</loc>
-    <lastmod>2026-10-03</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://raftuff.github.io/fiction-radar/book.html?id=alperton-angels</loc>
-    <lastmod>2026-07-08</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://raftuff.github.io/fiction-radar/book.html?id=yoake-madeni-dareka-ga</loc>
-    <lastmod>2026-07-08</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.7</priority>
   </url>
 </urlset>
