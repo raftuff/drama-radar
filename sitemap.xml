@@ -20,7 +20,7 @@
   </url>
   <url>
     <loc>https://raftuff.github.io/drama-radar/archive/</loc>
-    <lastmod>2026-09-09</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -44,13 +44,13 @@
   </url>
   <url>
     <loc>https://raftuff.github.io/drama-radar/archive/2019.html</loc>
-    <lastmod>2026-09-09</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://raftuff.github.io/drama-radar/archive/2018.html</loc>
-    <lastmod>2026-09-09</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -74,18 +74,6 @@
   </url>
   <url>
     <loc>https://raftuff.github.io/drama-radar/best/2020.html</loc>
-    <lastmod>2026-09-09</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://raftuff.github.io/drama-radar/best/2019.html</loc>
-    <lastmod>2026-09-09</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://raftuff.github.io/drama-radar/best/2018.html</loc>
     <lastmod>2026-09-09</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
