@@ -702,16 +702,30 @@ footer a:hover { text-decoration: underline; }
 .archive-index-type.best { color: #d4af37; }
 
 /* ===== 視聴記録 年別カード ===== */
+
+/* 年カードのサムネイル（2026-12-07）。各年のアーカイブのヒーロー画像を共用し、2:1 で中央を切り抜く。画像がない年は濃色の地に年号 */
+.year-thumb{aspect-ratio:2/1;overflow:hidden;background:#1a1d23;border-radius:11px 11px 0 0;margin:-20px -22px 6px}
+.year-thumb img{width:100%;height:100%;object-fit:cover;object-position:center;display:block}
+.year-thumb.is-empty{display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#23272f,#15171c)}
+.year-thumb.is-empty span{font-family:"Avenir Next","Helvetica Neue",Helvetica,Arial,sans-serif;font-weight:700;font-size:44px;letter-spacing:.04em;color:rgba(255,255,255,.16)}
+@media (max-width:640px){.year-thumb{aspect-ratio:5/2}}
 .archive-year-card {
-  background: var(--bg); border: 1px solid var(--border);
+  background: #fafbfc; border: 1px solid var(--border);
   border-radius: 12px; padding: 20px 22px;
   color: var(--text);
   display: flex; flex-direction: column; gap: 8px;
   box-shadow: var(--shadow-sm);
 }
 .archive-year-links {
-  display: flex; gap: 10px; margin-top: 6px; flex-wrap: wrap;
+  display: flex; gap: 10px; margin-top: auto; padding-top: 6px; flex-wrap: wrap; justify-content: flex-start;
 }
+/* サムネイル・タイトルから各年の視聴記録へ（2026-12-07） */
+.year-thumb a { display: block; width: 100%; height: 100%; }
+.year-thumb.is-empty a { display: flex; align-items: center; justify-content: center; text-decoration: none; }
+.year-thumb img { transition: transform .3s ease, opacity .2s; }
+.year-thumb a:hover img { transform: scale(1.03); opacity: .92; }
+.archive-year-card .guide-card-title a { color: inherit; text-decoration: none; }
+.archive-year-card .guide-card-title a:hover { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
 .archive-year-link {
   font-size: 12px; font-weight: 700; color: var(--accent);
   text-decoration: none; padding: 5px 12px;
@@ -1002,81 +1016,78 @@ footer a:hover { text-decoration: underline; }
     <div class="guides-grid">
       <!-- 2022年 -->
       <div class="archive-year-card">
+        <div class="year-thumb is-empty"><a href="./archive/2022.html" tabindex="-1" aria-hidden="true"><span>2022</span></a></div>
         <div class="guide-card-top">
           <span class="archive-index-year">2022</span>
           <span class="archive-index-type">VIEWING ARCHIVE</span>
         </div>
-        <p class="guide-card-title">2022年の視聴記録</p>
+        <p class="guide-card-title"><a href="./archive/2022.html">2022年の視聴記録</a></p>
         <p class="guide-card-desc">ドラマ44・映画43・ドキュメンタリー27｜計114本</p>
         <div class="archive-year-links">
-          <a href="./archive/2022.html" class="archive-year-link">記録を見る →</a>
           <a href="./best/2022.html" class="archive-year-link best">★ 年間BESTを見る →</a>
         </div>
       </div>
       <!-- 2021年 -->
       <div class="archive-year-card">
+        <div class="year-thumb is-empty"><a href="./archive/2021.html" tabindex="-1" aria-hidden="true"><span>2021</span></a></div>
         <div class="guide-card-top">
           <span class="archive-index-year">2021</span>
           <span class="archive-index-type">VIEWING ARCHIVE</span>
         </div>
-        <p class="guide-card-title">2021年の視聴記録</p>
+        <p class="guide-card-title"><a href="./archive/2021.html">2021年の視聴記録</a></p>
         <p class="guide-card-desc">ドラマ75・映画114・ドキュメンタリー50・バラエティ2｜計241本</p>
         <div class="archive-year-links">
-          <a href="./archive/2021.html" class="archive-year-link">記録を見る →</a>
           <a href="./best/2021.html" class="archive-year-link best">★ 年間BESTを見る →</a>
         </div>
       </div>
       <!-- 2020年 -->
       <div class="archive-year-card">
+        <div class="year-thumb is-empty"><a href="./archive/2020.html" tabindex="-1" aria-hidden="true"><span>2020</span></a></div>
         <div class="guide-card-top">
           <span class="archive-index-year">2020</span>
           <span class="archive-index-type">VIEWING ARCHIVE</span>
         </div>
-        <p class="guide-card-title">2020年の視聴記録</p>
+        <p class="guide-card-title"><a href="./archive/2020.html">2020年の視聴記録</a></p>
         <p class="guide-card-desc">ドラマ79・映画113・ドキュメンタリー42・アニメ・バラエティなど｜計238本</p>
         <div class="archive-year-links">
-          <a href="./archive/2020.html" class="archive-year-link">記録を見る →</a>
           <a href="./best/2020.html" class="archive-year-link best">★ 年間BESTを見る →</a>
         </div>
       </div>
       <!-- 2019年 -->
       <div class="archive-year-card">
+        <div class="year-thumb"><a href="./archive/2019.html" tabindex="-1" aria-hidden="true"><img src="./images/archive/2019-hero.webp?v=20261207" alt="" width="1932" height="818" loading="lazy" decoding="async"></a></div>
         <div class="guide-card-top">
           <span class="archive-index-year">2019</span>
           <span class="archive-index-type">VIEWING ARCHIVE</span>
         </div>
-        <p class="guide-card-title">2019年の視聴記録</p>
+        <p class="guide-card-title"><a href="./archive/2019.html">2019年の視聴記録</a></p>
         <p class="guide-card-desc">ドラマ102・映画103・ドキュメンタリー35・バラエティ2・アニメ1｜計243本</p>
         <div class="archive-year-links">
-          <a href="./archive/2019.html" class="archive-year-link">記録を見る →</a>
           <a href="./archive/2019.html#best" class="archive-year-link best">★ 年間BESTを見る →</a>
         </div>
       </div>
       <!-- 2018年 -->
       <div class="archive-year-card">
+        <div class="year-thumb"><a href="./archive/2018.html" tabindex="-1" aria-hidden="true"><img src="./images/archive/2018-hero.webp?v=20261207" alt="" width="1932" height="818" loading="lazy" decoding="async"></a></div>
         <div class="guide-card-top">
           <span class="archive-index-year">2018</span>
           <span class="archive-index-type">VIEWING ARCHIVE</span>
         </div>
-        <p class="guide-card-title">2018年の視聴記録</p>
+        <p class="guide-card-title"><a href="./archive/2018.html">2018年の視聴記録</a></p>
         <p class="guide-card-desc">ドラマ96・映画57・ドキュメンタリー23・バラエティ7・アニメ1｜計184本</p>
         <div class="archive-year-links">
-          <a href="./archive/2018.html" class="archive-year-link">記録を見る →</a>
           <a href="./archive/2018.html#best" class="archive-year-link best">★ 年間BESTを見る →</a>
         </div>
       </div>
       <!-- 2017年 -->
       <div class="archive-year-card">
+        <div class="year-thumb is-empty"><a href="./archive/2017.html" tabindex="-1" aria-hidden="true"><span>2017</span></a></div>
         <div class="guide-card-top">
           <span class="archive-index-year">2017</span>
           <span class="archive-index-type">VIEWING ARCHIVE</span>
         </div>
-        <p class="guide-card-title">2017年の視聴記録</p>
+        <p class="guide-card-title"><a href="./archive/2017.html">2017年の視聴記録</a></p>
         <p class="guide-card-desc">ドラマ57・映画49・ドキュメンタリー12｜計118本</p>
-        <div class="archive-year-links">
-          <a href="./archive/2017.html" class="archive-year-link">記録を見る →</a>
-          <span class="best-no-record">BEST記録なし</span>
-        </div>
       </div>
     </div>
   </div>
