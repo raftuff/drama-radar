@@ -62,14 +62,25 @@ a{color:inherit}img{max-width:100%;display:block}
 .site-h nav a[aria-current]{color:var(--ink)}
 .crumb{font-size:12px;color:var(--muted);padding-top:20px}.crumb a{text-decoration:none}.crumb span{margin:0 8px;color:var(--soft)}
 /* hero */
-.hero{padding:56px 0 40px}
-.eyebrow{font-family:var(--latin);font-size:13px;letter-spacing:.22em;font-weight:600;margin:0 0 20px;color:var(--accent)}
-.eyebrow b{color:var(--ink);font-weight:600}
-h1{font-size:44px;line-height:1.36;font-weight:700;letter-spacing:.02em;margin:0 0 28px;max-width:16em}
-.lead{font-size:17px;line-height:2;max-width:var(--measure);color:#333;margin:0}
-.lead-note{font-size:13px;color:var(--muted);max-width:var(--measure);margin:16px 0 0;line-height:1.8}
+/* 年別ヒーロー（共通仕様）：images/archive/YYYY-hero.webp を背景に、文字はHTML。画像がない年は濃色の地 */
+.hero{padding:24px 0 0}
+.yhero{position:relative;border-radius:14px 14px 0 0;overflow:hidden;background:#1a1d23;color:#fff;aspect-ratio:1932/818;min-height:420px;display:flex;align-items:center;justify-content:center;text-align:center}
+.yhero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center}
+.yhero::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 62% 70% at 50% 50%,rgba(10,12,16,.72) 0%,rgba(10,12,16,.5) 55%,rgba(10,12,16,.28) 100%),linear-gradient(rgba(10,12,16,.18),rgba(10,12,16,.38))}
+.yhero-in{position:relative;z-index:1;padding:40px 32px;max-width:760px}
+.yhero .eyebrow{font-family:var(--latin);font-size:13px;letter-spacing:.42em;font-weight:600;margin:0 0 6px;color:#fff;padding-top:26px;position:relative;text-indent:.42em}
+.yhero .eyebrow::before{content:"";position:absolute;top:0;left:50%;width:36px;height:3px;margin-left:-18px;background:var(--accent)}
+.yhero-year{font-family:var(--latin);font-weight:700;font-size:136px;line-height:1;letter-spacing:.02em;margin:0;text-shadow:0 2px 24px rgba(0,0,0,.35)}
+.yhero h1{font-size:36px;line-height:1.4;font-weight:700;letter-spacing:.02em;margin:10px 0 22px;text-shadow:0 1px 12px rgba(0,0,0,.45)}
+.yhero .lead{font-size:15px;line-height:2;max-width:34em;margin:0 auto;color:#f1f2f4;text-shadow:0 1px 8px rgba(0,0,0,.5)}
+.yhero h1 .nb{display:inline-block}
+.yhero-panel{background:#f4f5f7;border:1px solid var(--line);border-top:0;border-radius:0 0 14px 14px;padding:24px 32px 28px}
+.lead-note{font-size:13px;color:var(--muted);margin:0;line-height:1.8;text-align:center}
 /* year nav */
 .ynav{border-top:1px dotted #b9bec6;border-bottom:1px dotted #b9bec6;margin-top:44px}
+.yhero-panel .ynav{border:0;margin-top:14px}
+.yhero-panel .ynav li{border-bottom:2px solid #e2e6ea;margin:0 4px}
+.yhero-panel .stats{margin-top:24px;max-width:720px;margin-left:auto;margin-right:auto;text-align:center}
 .ynav ol{list-style:none;margin:0;padding:0;display:flex;gap:0;overflow-x:auto}
 .ynav li{flex:1;text-align:center}
 .ynav a,.ynav span{display:block;padding:14px 8px;font-family:var(--latin);font-size:18px;letter-spacing:.06em;text-decoration:none;color:var(--soft)}
@@ -240,9 +251,18 @@ figure{margin:0}
  body{font-size:15px}
  .wrap{padding:0 20px}
  .site-h nav{display:none}
- .hero{padding:36px 0 28px}
- h1{font-size:28px;line-height:1.45;margin-bottom:20px}
- .lead{font-size:15px;line-height:1.95}
+ .hero{padding:16px 0 0}
+ .yhero{aspect-ratio:auto;min-height:480px;border-radius:12px 12px 0 0}
+ .yhero-bg{object-position:50% 50%}
+ .yhero::after{background:linear-gradient(rgba(10,12,16,.5),rgba(10,12,16,.62) 45%,rgba(10,12,16,.72))}
+ .yhero-in{padding:36px 20px}
+ .yhero .eyebrow{font-size:11px;letter-spacing:.32em;text-indent:.32em;padding-top:20px}
+ .yhero-year{font-size:84px}
+ .yhero h1{font-size:24px;line-height:1.45;margin:8px 0 16px}
+ .yhero .lead{font-size:13.5px;line-height:1.95;text-align:left}
+ .yhero-panel{padding:18px 16px 22px;border-radius:0 0 12px 12px}
+ .lead-note{font-size:12px}
+ .yhero-panel .ynav li{margin:0 2px}.yhero-panel .ynav a,.yhero-panel .ynav span{font-size:14px;padding:10px 0;letter-spacing:.02em}
  .ynav{margin-top:32px}.ynav a,.ynav span{font-size:15px;padding:12px 10px}
  .stats{margin-top:28px}.stats b{font-size:36px}.stats div{padding-left:14px}.stats span{font-size:11px}
  .bar{margin-top:32px}.bar .wrap{gap:10px;padding-top:10px;padding-bottom:10px}
@@ -280,15 +300,23 @@ figure{margin:0}
 <div class="wrap">
   <nav class="crumb" aria-label="パンくず"><a href="../index.html">TOP</a><span>/</span><a href="../archive/">VIEWING ARCHIVE</a><span>/</span>2018</nav>
   <div class="hero">
-    <p class="eyebrow">VIEWING ARCHIVE <b>/ 2018</b></p>
-    <h1>2018年に観た傑作・おすすめ作品</h1>
-    <p class="lead">2018年に視聴した184件の記録から、特に面白かった海外ドラマ、映画、ドキュメンタリーなどを紹介。年間ベストからおすすめ作品まで、過去の傑作を振り返る視聴アーカイブです。</p>
+    <div class="yhero">
+      <img class="yhero-bg" src="../images/archive/2018-hero.webp?v=20261207" alt="" width="1932" height="818" fetchpriority="high" decoding="async">
+      <div class="yhero-in">
+        <p class="eyebrow">VIEWING ARCHIVE</p>
+        <p class="yhero-year" aria-hidden="true">2018</p>
+        <h1><span class="nb">2018年に観た</span><span class="nb">傑作・おすすめ作品</span></h1>
+        <p class="lead">2018年に視聴した184件の記録から、特に面白かった海外ドラマ、映画、ドキュメンタリーなどを紹介。年間ベストからおすすめ作品まで、過去の傑作を振り返る視聴アーカイブです。</p>
+      </div>
+    </div>
+    <div class="yhero-panel">
     <p class="lead-note">掲載しているのは「2018年に公開された作品」ではなく、管理人が2018年に視聴した作品です。評価は当時の視聴記録にもとづいています。</p>
     <nav class="ynav" aria-label="視聴アーカイブ 年別ナビ"><ol><li><a href="./2017.html">2017</a></li><li><span aria-current="page">2018</span></li><li><a href="./2019.html">2019</a></li><li><a href="./2020.html">2020</a></li><li><a href="./2021.html">2021</a></li><li><a href="./2022.html">2022</a></li></ol></nav>
     <div class="stats">
       <div><b>184</b><span>視聴記録</span></div>
       <div><b>92</b><span>おすすめ作品</span></div>
       <div class="g"><b>20</b><span>年間ベスト</span></div>
+    </div>
     </div>
   </div>
 </div>
