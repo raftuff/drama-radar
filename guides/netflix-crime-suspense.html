@@ -73,32 +73,51 @@ h1,h2,h3,h4,p,ul,ol,figure,dl,dd{margin:0}
 .site-h nav a{font-family:var(--latin);font-size:12px;letter-spacing:.14em;text-decoration:none;margin-left:24px;color:rgba(255,255,255,.62)}
 .site-h nav a:hover,.site-h nav a[aria-current]{color:#fff}
 
-/* ===== HERO（全幅。PC：左＝黒地にタイトル・リード・ボタン／右＝作品イラスト3×2。横グラデーションでつなぐ。Netflix 35選と同じ） ===== */
+
+/* ===== HERO v3（_dev/scripts/guides/feature_hero.py で生成。全幅・PC：左＝黒地のテキスト／右＝作品6枚） ===== */
 .nh{position:relative;isolation:isolate;overflow:hidden;background:var(--dark);color:#fff}
 .nh-tiles{position:absolute;top:0;right:0;bottom:0;width:57%;z-index:-2;display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(2,1fr);gap:3px;background:var(--dark)}
 .nh-tiles img{width:100%;height:100%;object-fit:cover}
 .nh-shade{position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,var(--dark) 0%,var(--dark) 43%,rgba(12,12,16,.86) 49%,rgba(12,12,16,.5) 56%,rgba(12,12,16,.14) 64%,rgba(12,12,16,0) 72%)}
-.nh-inner{max-width:1280px;margin:0 auto;padding:36px 48px 40px;min-height:620px;display:flex;flex-direction:column;justify-content:center}
-.nh-text{max-width:560px}
-.nh-back{display:inline-block;font-family:var(--latin);font-size:13px;letter-spacing:.08em;color:rgba(255,255,255,.66);text-decoration:none;margin-bottom:18px}
+.nh-inner{max-width:1280px;margin:0 auto;padding:40px 48px;min-height:520px;display:flex;flex-direction:column;justify-content:center}
+.nh-text{max-width:540px}
+.nh-back{display:inline-block;font-family:var(--latin);font-size:12px;letter-spacing:.08em;color:rgba(255,255,255,.62);text-decoration:none;margin-bottom:16px}
 .nh-back:hover{color:#fff}
-.nh-eyebrow{font-family:var(--latin);font-size:13px;letter-spacing:.34em;font-weight:600;color:rgba(255,255,255,.9);display:flex;align-items:center;gap:14px;margin-bottom:14px}
-.nh-eyebrow::before{content:"";width:32px;height:3px;background:var(--accent)}
-.nh-h1{font-weight:800;line-height:1.3;letter-spacing:.02em}
+.nh-eyebrow{font-family:var(--latin);font-size:12px;letter-spacing:.3em;font-weight:600;color:rgba(255,255,255,.85);display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.nh-eyebrow::before{content:"";width:28px;height:2px;background:var(--accent)}
+.nh-h1{font-weight:700;font-size:clamp(26px,2.5vw,34px);line-height:1.45;letter-spacing:.03em}
 .nh-h1 span{display:block}
-.nh-h1 .h1-0,.nh-h1 .h1-1{font-size:clamp(28px,3vw,42px)}
-.nh-h1 .h1-2{font-family:var(--latin);font-size:clamp(60px,6.4vw,92px);line-height:1.06;letter-spacing:0;margin-top:8px}
-.nh-h1 .h1-2 small{font-family:var(--jp);font-size:.42em;font-weight:800;margin-right:.15em;letter-spacing:.02em}
-.nh-h1 .h1-3{font-size:clamp(17px,1.6vw,22px);margin-top:6px;letter-spacing:.04em}
-.nh-updated{font-size:13px;color:rgba(255,255,255,.62);margin-top:12px;letter-spacing:.06em}
-.nh-lead{font-size:15px;line-height:1.9;color:rgba(255,255,255,.9);margin-top:18px}
-.nh-lead+.nh-lead{margin-top:.6em}
-.nh-note{font-size:12px;color:rgba(255,255,255,.62);margin-top:14px}
-.nh-jump{display:flex;flex-wrap:wrap;gap:14px;margin-top:26px}
-.nh-jump a{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-width:190px;min-height:50px;padding:0 24px;border-radius:999px;font-weight:700;font-size:15px;text-decoration:none;color:#fff;background:var(--accent-d);border:1px solid rgba(255,255,255,.16);white-space:nowrap}
-.nh-jump a::after{content:"↓";font-family:var(--latin);opacity:.8}
-.nh-jump a:hover{background:var(--accent)}
+.nh-h1 .nh-sub{font-size:.52em;font-weight:600;letter-spacing:.06em;margin-top:6px;color:rgba(255,255,255,.82)}
+.nh-updated{font-size:12px;color:rgba(255,255,255,.58);margin-top:12px;letter-spacing:.06em}
+.nh-lead{font-size:14px;line-height:1.9;color:rgba(255,255,255,.88);margin-top:14px}
+.nh-lead+.nh-lead{margin-top:.5em}
+.nh-note{font-size:12px;color:rgba(255,255,255,.58);margin-top:10px;line-height:1.7}
+.nh-jump{display:flex;flex-wrap:nowrap;gap:8px;margin-top:20px}
+.nh-jump a{display:inline-flex;align-items:center;gap:6px;padding:6px 14px;border-radius:4px;font-size:13px;font-weight:600;letter-spacing:.04em;text-decoration:none;color:#fff;background:transparent;border:1px solid rgba(255,255,255,.38);white-space:nowrap;transition:border-color .2s,background .2s}
+.nh-jump a::after{content:"↓";font-family:var(--latin);font-weight:400;color:var(--accent);opacity:.9}
+.nh-jump a:hover{border-color:#fff;background:rgba(255,255,255,.08)}
 .nh a:focus-visible{outline:2px solid #fff;outline-offset:3px}
+@media (max-width:1080px){
+  .nh-tiles{width:52%}
+  .nh-shade{background:linear-gradient(90deg,var(--dark) 0%,var(--dark) 50%,rgba(12,12,16,.7) 56%,rgba(12,12,16,.25) 64%,rgba(12,12,16,0) 72%)}
+  .nh-inner{min-height:500px;padding:36px 32px}
+  .nh-text{max-width:min(470px,46vw)}
+  .nh-jump{flex-wrap:wrap}
+}
+@media (max-width:760px){
+  /* スマホ：作品グリッドを上部の帯にし、下へ黒地につなげて文字を縦に並べる */
+  .nh-tiles{width:100%;bottom:auto;height:220px}
+  .nh-shade{background:linear-gradient(180deg,rgba(12,12,16,.25) 0,rgba(12,12,16,.4) 90px,rgba(12,12,16,.88) 160px,var(--dark) 220px)}
+  .nh-inner{min-height:0;padding:18px 20px 28px;display:block}
+  .nh-text{max-width:none}
+  .nh-back{margin-bottom:72px;font-size:11px;color:#fff;background:rgba(12,12,16,.66);padding:3px 12px;border-radius:999px}
+  .nh-eyebrow{font-size:11px;letter-spacing:.24em;margin-bottom:10px}
+  .nh-h1{font-size:23px;text-shadow:0 2px 14px rgba(0,0,0,.5)}
+  .nh-lead{font-size:14px;line-height:1.85}
+  .nh-jump{flex-wrap:wrap;gap:8px;margin-top:18px}
+  .nh-jump a{font-size:13px;padding:6px 12px}
+}
+
 
 /* ===== 目次 ===== */
 .toc-box{margin:64px auto 0;border-top:2px solid var(--ink);padding-top:22px}
@@ -118,7 +137,7 @@ h1,h2,h3,h4,p,ul,ol,figure,dl,dd{margin:0}
 .toc-sub a:hover{border-color:var(--accent);color:var(--accent-d)}
 
 /* ===== まず観てほしい10本 ===== */
-.blk{padding:72px 0 88px}
+.blk{padding:72px 0 72px}
 .blk-en{font-family:var(--latin);font-size:12px;letter-spacing:.24em;font-weight:600;color:var(--accent-d);margin:0 0 10px;display:flex;align-items:center;gap:12px}
 .blk-en::before{content:"";width:32px;height:2px;background:currentColor}
 .blk-h{font-size:28px;line-height:1.4;font-weight:700;letter-spacing:.03em;margin-bottom:10px}
@@ -127,6 +146,23 @@ h1,h2,h3,h4,p,ul,ol,figure,dl,dd{margin:0}
 .pick{display:flex;align-items:center;justify-content:space-between;gap:10px;height:100%;min-height:76px;padding:14px 16px;border-top:3px solid var(--ink);background:#f4f5f7;text-decoration:none;font-size:15px;font-weight:700;line-height:1.5}
 .pick::after{content:"↓";font-family:var(--latin);font-weight:400;color:var(--accent-d)}
 .pick:hover{border-top-color:var(--accent);color:var(--accent-d)}
+
+/* ===== 今の気分から探す ===== */
+.mood-blk{padding:0 0 88px}
+.mood-sub{font-size:13px;font-weight:700;color:#3a3f49;margin:18px 0 10px}
+.mood-tags{display:flex;flex-wrap:wrap;gap:8px}
+.mood-btn{font:inherit;font-size:14px;border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 16px;cursor:pointer;color:var(--ink);display:inline-flex;align-items:center;gap:8px;letter-spacing:.04em}
+.mood-btn:hover{border-color:var(--ink)}
+.mood-btn[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+.mood-count{font-family:var(--latin);font-size:11px;color:var(--muted)}
+.mood-btn[aria-pressed="true"] .mood-count{color:#c9ced6}
+.mood-result{margin-top:20px;border-top:1px dotted #b9bec6;padding-top:16px}
+.mood-result[hidden]{display:none}
+.mood-result-head{font-size:13px;color:var(--muted);margin-bottom:8px}
+.mood-result ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:6px 22px}
+.mood-result a{font-size:15px;font-weight:700;color:var(--accent-d);text-decoration:none}
+.mood-result a:hover{text-decoration:underline}
+.mood-result .sec{font-size:11px;color:var(--muted);margin-left:6px}
 
 /* ===== ジャンル別セクション（背景はセクション単位・全幅） ===== */
 .gsec{background:var(--sec-bg,#fff);padding:96px 0 40px;scroll-margin-top:0}
@@ -138,19 +174,39 @@ h1,h2,h3,h4,p,ul,ol,figure,dl,dd{margin:0}
 .section-lead{font-size:16px;line-height:1.95;color:#2b2f36;margin-top:14px}
 
 /* ===== 作品（画像 16:9 全幅 → 左：作品情報／右：本文） ===== */
-.work{display:grid;grid-template-columns:minmax(0,34fr) minmax(0,66fr);column-gap:56px;
-  grid-template-areas:"fig fig" "info text" "cta text";grid-template-rows:auto auto 1fr;align-items:start;
+.work{display:grid;grid-template-columns:minmax(0,36fr) minmax(0,64fr);column-gap:56px;
+  grid-template-areas:"fig fig" "info text";grid-template-rows:auto auto;align-items:start;
   padding:72px 0;border-top:1px solid rgba(26,29,35,.14)}
 .work-fig{grid-area:fig;margin-bottom:36px;background:#dfe2e6}
 .work-img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
 .gsec-head+.work{margin-top:24px}
 .work-info{grid-area:info}
 .work-text{grid-area:text}
-.work-cta{grid-area:cta;margin-top:24px;display:flex;flex-wrap:wrap;gap:8px}
-.work-no{font-family:var(--latin);font-size:13px;color:#596170;letter-spacing:.08em;margin-bottom:6px}
-.work-title{font-size:28px;line-height:1.45;font-weight:700;letter-spacing:.03em}
-.work-rating{display:flex;align-items:center;flex-wrap:wrap;gap:8px 10px;margin-top:16px;padding-top:14px;border-top:1px dotted #b9bec6}
-.work-facts{list-style:none;padding:0;margin-top:10px;display:flex;flex-wrap:wrap;gap:2px 0;font-size:13px;color:#4b5563;line-height:1.7}
+.work-cta{margin-top:30px;display:flex;flex-wrap:wrap;gap:8px}
+.work-meta{display:flex;align-items:center;flex-wrap:wrap;gap:4px 12px;margin-bottom:8px;font-size:12px;color:#596170;letter-spacing:.06em;line-height:1.6}
+.work-no{font-family:var(--latin);font-size:13px;letter-spacing:.08em}
+.work-title{font-size:30px;line-height:1.45;font-weight:700;letter-spacing:.03em}
+.work-orig{font-family:var(--latin);font-size:13px;color:#596170;margin-top:6px;letter-spacing:.02em;line-height:1.5}
+.work-rating{display:flex;align-items:center;flex-wrap:wrap;gap:8px 10px;margin-top:18px;padding-top:14px;border-top:1px dotted #b9bec6}
+.work-rating-l,.work-label-s{font-size:11px;letter-spacing:.14em;color:#596170;font-weight:600}
+.work-facts{list-style:none;padding:0;margin-top:8px;display:flex;flex-wrap:wrap;gap:2px 0;font-size:13px;color:#4b5563;line-height:1.7}
+.work-mood{list-style:none;padding:0;margin-top:14px;display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;color:#4b5563}
+.work-mood li::before{content:"#";margin-right:2px;color:var(--soft)}
+.work-theme{list-style:none;padding:0;margin-top:10px;display:flex;flex-wrap:wrap;gap:6px}
+.work-theme li{font-size:12px;line-height:1.6;color:#3a3f49;border:1px solid rgba(26,29,35,.22);border-radius:999px;padding:1px 10px;background:rgba(255,255,255,.5)}
+.work-for{margin-top:20px;padding-top:16px;border-top:1px dotted #b9bec6}
+.work-for ul{list-style:none;padding:0}
+.work-for li{font-size:14px;line-height:1.75;color:#2b2f36;padding-left:1em;text-indent:-1em}
+.work-for li::before{content:"・"}
+.work-record{margin-top:16px;padding-top:12px;border-top:1px dotted #b9bec6;font-size:13px;color:#4b5563;display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline}
+.work-record a{color:var(--accent-d)}
+.work-label{font-size:12px;letter-spacing:.14em;color:#596170;font-weight:600;margin-bottom:8px}
+.work-block+.work-block{margin-top:30px}
+.work-point{border-left:2px solid var(--accent);padding-left:22px}
+.work-point .work-label{color:var(--accent-d)}
+.work-memo{background:rgba(255,255,255,.55);padding:18px 22px}
+.work-text .work-memo p{font-size:15px;line-height:1.9}
+.work-text .work-memo p.work-src{font-size:12px;color:#596170;margin-top:.8em}
 .work-facts li+li::before{content:"｜";color:var(--soft);margin:0 6px}
 /* BEST：年間BEST（金）と区別するため、黒地＋白文字＋赤い丸 */
 .best-badge{display:inline-flex;align-items:center;gap:6px;font-family:var(--latin);font-size:10px;font-weight:700;letter-spacing:.14em;line-height:1.7;color:#fff;background:var(--ink);padding:1px 8px 1px 7px}
@@ -204,13 +260,9 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
   .picks{grid-template-columns:repeat(3,minmax(0,1fr))}
   .related-list{grid-template-columns:1fr}
   .toc-list{grid-template-columns:1fr}
-  .nh-tiles{width:52%}
-  .nh-shade{background:linear-gradient(90deg,var(--dark) 0%,var(--dark) 50%,rgba(12,12,16,.7) 56%,rgba(12,12,16,.25) 64%,rgba(12,12,16,0) 72%)}
-  .nh-inner{min-height:600px;padding:40px 32px 44px}
-  .nh-text{max-width:min(470px,46vw)}
 }
 @media (max-width:900px){
-  .work{grid-template-columns:1fr;grid-template-areas:"fig" "info" "text" "cta";grid-template-rows:auto}
+  .work{grid-template-columns:1fr;grid-template-areas:"fig" "info" "text";grid-template-rows:auto}
   .work-fig{margin-bottom:24px}
   .work-info{margin-bottom:22px}
   .more-list{grid-template-columns:1fr}
@@ -220,21 +272,6 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
   .wrap{padding:0 20px}
   .site-h nav{display:none}
   .site-h .wrap{height:52px}
-  .nh-tiles{width:100%;bottom:auto;height:260px}
-  .nh-shade{background:linear-gradient(180deg,rgba(12,12,16,.25) 0,rgba(12,12,16,.4) 100px,rgba(12,12,16,.88) 190px,var(--dark) 260px)}
-  .nh-inner{min-height:0;padding:20px 20px 30px;display:block}
-  .nh-text{max-width:none}
-  .nh-back{margin-bottom:84px;font-size:11px;color:#fff;background:rgba(12,12,16,.66);padding:3px 12px;border-radius:999px}
-  .nh-h1{text-shadow:0 2px 14px rgba(0,0,0,.5)}
-  .nh-eyebrow{font-size:11px;letter-spacing:.26em;margin-bottom:12px}
-  .nh-h1 .h1-0,.nh-h1 .h1-1{font-size:23px}
-  .nh-h1 .h1-2{font-size:54px}
-  .nh-h1 .h1-3{font-size:16px}
-  .nh-updated{font-size:12px}
-  .nh-lead{font-size:14px;line-height:1.85;margin-top:16px}
-  .nh-jump{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:22px}
-  .nh-jump a{min-width:0;min-height:44px;padding:0 10px;font-size:14px}
-  .nh-jump a:last-child{grid-column:1/-1}
   .toc-box{margin-top:44px}
   .toc-list>li>a{padding:12px 2px;font-size:14px}
   .toc-sub{padding-left:31px}
@@ -340,12 +377,12 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
    <div class="nh-text">
     <a class="nh-back" href="../index.html">← DRAMA RADAR TOP</a>
     <p class="nh-eyebrow">NETFLIX / CRIME &amp; SUSPENSE</p>
-    <h1 class="nh-h1"><span class="h1-0">Netflixで観るべき</span><span class="h1-1">海外犯罪・サスペンスドラマ</span><span class="h1-2"><small>おすすめ</small>80選</span><span class="h1-3">【2026年最新版】</span></h1>
+    <h1 class="nh-h1"><span>Netflixで観るべき</span><span>海外犯罪・サスペンスドラマ</span><span>おすすめ80選</span><span class="nh-sub">【2026年最新版】</span></h1>
     <p class="nh-updated">2026年12月10日公開</p>
     <p class="nh-lead">重厚なクライムドラマから、犯罪心理を掘り下げる本格捜査もの、北欧ノワール、先の読めない心理サスペンスまで。</p>
     <p class="nh-lead">数百本の海外ドラマを観てきた管理人の視聴経験を軸に、Netflixで楽しめる犯罪・サスペンスドラマ80選を紹介。定番の傑作から知られざる良作まで、ジャンルや気分に合わせて次に観たい作品を探せる専門ガイドです。</p>
     <p class="nh-note">※配信状況は2026年12月10日時点。作品によって広告つきプランでは視聴できない場合があります。</p>
-    <p class="nh-jump"><a href="#top10">まず観てほしい10本</a><a href="#toc">ジャンルから探す</a><a href="#more">こちらもおすすめ</a></p>
+    <nav class="nh-jump" aria-label="記事内のジャンプ"><a href="#top10">まずこの10本</a><a href="#toc">ジャンルから探す</a><a href="#mood">今の気分から探す</a></nav>
    </div>
   </div>
 </header>
@@ -357,7 +394,8 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
   <details class="toc-box" id="toc" open>
     <summary><span class="toc-en">CONTENTS</span><span class="toc-h">この記事の目次</span></summary>
     <ol class="toc-list">
-      <li class="is-wide"><a href="#top10">迷ったら、まず観てほしい10本</a></li>
+      <li><a href="#top10">迷ったら、まず観てほしい10本</a></li>
+      <li><a href="#mood">今の気分から探す</a></li>
       <li class="is-wide"><a href="#crime">本選48作品（ジャンル別）</a><ul class="toc-sub"><li><a href="#crime">重厚クライム・裏社会</a></li><li><a href="#investigation">本格犯罪捜査・連続殺人</a></li><li><a href="#noir">北欧・欧州ノワール</a></li><li><a href="#psychological">心理サスペンス・ミステリー</a></li><li><a href="#spy">諜報・政治スリラー</a></li><li><a href="#true-crime">社会派・実録犯罪・法廷</a></li></ul></li>
       <li class="is-wide"><a href="#more">こちらもおすすめ32本</a></li>
       <li><a href="#rating">★評価について</a></li>
@@ -384,6 +422,20 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
     </ul>
   </section>
 
+  <!-- 今の気分から探す -->
+  <section class="mood-blk" id="mood" aria-labelledby="mood-h">
+    <p class="blk-en">MOOD &amp; THEME</p>
+    <h2 class="blk-h" id="mood-h">今の気分から探す</h2>
+    <p class="mood-sub">気分</p>
+    <div class="mood-tags" role="group" aria-label="気分のタグ"><button type="button" class="mood-btn" data-mood="緊張感" aria-pressed="false">緊張感<span class="mood-count">36</span></button><button type="button" class="mood-btn" data-mood="ダーク" aria-pressed="false">ダーク<span class="mood-count">35</span></button><button type="button" class="mood-btn" data-mood="先が気になる" aria-pressed="false">先が気になる<span class="mood-count">32</span></button><button type="button" class="mood-btn" data-mood="重厚" aria-pressed="false">重厚<span class="mood-count">30</span></button><button type="button" class="mood-btn" data-mood="心理戦" aria-pressed="false">心理戦<span class="mood-count">27</span></button><button type="button" class="mood-btn" data-mood="不穏" aria-pressed="false">不穏<span class="mood-count">23</span></button><button type="button" class="mood-btn" data-mood="スリリング" aria-pressed="false">スリリング<span class="mood-count">22</span></button><button type="button" class="mood-btn" data-mood="ヒリヒリ" aria-pressed="false">ヒリヒリ<span class="mood-count">14</span></button><button type="button" class="mood-btn" data-mood="知的" aria-pressed="false">知的<span class="mood-count">14</span></button><button type="button" class="mood-btn" data-mood="社会派" aria-pressed="false">社会派<span class="mood-count">13</span></button><button type="button" class="mood-btn" data-mood="スタイリッシュ" aria-pressed="false">スタイリッシュ<span class="mood-count">10</span></button><button type="button" class="mood-btn" data-mood="アクション" aria-pressed="false">アクション<span class="mood-count">10</span></button><button type="button" class="mood-btn" data-mood="没入感" aria-pressed="false">没入感<span class="mood-count">8</span></button><button type="button" class="mood-btn" data-mood="北欧ノワール" aria-pressed="false">北欧ノワール<span class="mood-count">8</span></button><button type="button" class="mood-btn" data-mood="ドキドキ" aria-pressed="false">ドキドキ<span class="mood-count">7</span></button><button type="button" class="mood-btn" data-mood="奇天烈" aria-pressed="false">奇天烈<span class="mood-count">7</span></button><button type="button" class="mood-btn" data-mood="ゾクゾク" aria-pressed="false">ゾクゾク<span class="mood-count">7</span></button><button type="button" class="mood-btn" data-mood="一気見" aria-pressed="false">一気見<span class="mood-count">6</span></button><button type="button" class="mood-btn" data-mood="青春" aria-pressed="false">青春<span class="mood-count">1</span></button></div>
+    <p class="mood-sub">テーマ</p>
+    <div class="mood-tags" role="group" aria-label="テーマのタグ"><button type="button" class="mood-btn" data-mood="警察捜査" aria-pressed="false">警察捜査<span class="mood-count">33</span></button><button type="button" class="mood-btn" data-mood="組織犯罪" aria-pressed="false">組織犯罪<span class="mood-count">21</span></button><button type="button" class="mood-btn" data-mood="小説原作" aria-pressed="false">小説原作<span class="mood-count">21</span></button><button type="button" class="mood-btn" data-mood="犯罪心理" aria-pressed="false">犯罪心理<span class="mood-count">19</span></button><button type="button" class="mood-btn" data-mood="実話ベース" aria-pressed="false">実話ベース<span class="mood-count">15</span></button><button type="button" class="mood-btn" data-mood="政治的陰謀" aria-pressed="false">政治的陰謀<span class="mood-count">14</span></button><button type="button" class="mood-btn" data-mood="連続殺人" aria-pressed="false">連続殺人<span class="mood-count">14</span></button><button type="button" class="mood-btn" data-mood="裏社会" aria-pressed="false">裏社会<span class="mood-count">12</span></button><button type="button" class="mood-btn" data-mood="諜報活動" aria-pressed="false">諜報活動<span class="mood-count">8</span></button><button type="button" class="mood-btn" data-mood="閉鎖的な地域社会" aria-pressed="false">閉鎖的な地域社会<span class="mood-count">5</span></button><button type="button" class="mood-btn" data-mood="法廷" aria-pressed="false">法廷<span class="mood-count">3</span></button><button type="button" class="mood-btn" data-mood="未解決事件" aria-pressed="false">未解決事件<span class="mood-count">3</span></button><button type="button" class="mood-btn" data-mood="復讐" aria-pressed="false">復讐<span class="mood-count">3</span></button></div>
+    <div class="mood-result" id="mood-result" hidden aria-live="polite">
+      <p class="mood-result-head" id="mood-result-head"></p>
+      <ul id="mood-result-list"></ul>
+    </div>
+  </section>
+
  </div>
 
   <!-- 本選48作品（ジャンル別） -->
@@ -394,168 +446,338 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
       <h2 class="section-h2" id="crime-h">重厚クライム・裏社会<span class="section-count">11作品</span></h2>
       <p class="section-lead">犯罪組織、麻薬カルテル、ギャング、裏社会。善悪では割り切れない人物たちの欲望と選択が、巨大な犯罪の構造へとつながっていく作品を集めました。</p>
     </div>
-    <article class="work" id="mobland">
+    <article class="work" id="mobland" data-mood="ヒリヒリ|ダーク|緊張感|重厚|組織犯罪|裏社会">
       <figure class="work-fig"><img class="work-img" src="../images/guides/netflix-35-main-11-mobland.webp?v=20261013-2" alt="モブランドのイメージイラスト" width="1600" height="900" loading="lazy" decoding="async"></figure>
       <div class="work-info">
-        <p class="work-no">1.</p>
+        <p class="work-meta"><span class="work-no">1.</span><span class="work-genre">重厚クライム・裏社会</span></p>
         <h3 class="work-title">モブランド</h3>
-        <p class="work-rating"><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中5"><span class="on">★★★★★</span><span class="off"></span></span><span class="best-badge">BEST</span></p>
+        <p class="work-orig">MobLand</p>
         <ul class="work-facts"><li>2025</li><li>1シーズン配信</li></ul>
+        <p class="work-rating"><span class="work-rating-l">DRAMA RADAR評価</span><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中5"><span class="on">★★★★★</span><span class="off"></span></span><span class="best-badge">BEST</span></p>
+        <ul class="work-mood" aria-label="MOOD"><li>ヒリヒリ</li><li>ダーク</li><li>緊張感</li><li>重厚</li></ul>
+        <ul class="work-theme" aria-label="テーマ"><li>組織犯罪</li><li>裏社会</li></ul>
+        <div class="work-for">
+          <p class="work-label">こんな人に</p>
+          <ul><li>マフィアや組織犯罪ものが好き</li><li>緊張感のある会話劇を楽しみたい</li><li>英国クライムドラマが好き</li></ul>
+        </div>
       </div>
       <div class="work-text">
-        <p>ロンドンで対立する犯罪組織の抗争に巻き込まれたハリガン家と、一家のトラブル処理を担うフィクサー、ハリー・ダ・ソウザ。組織と家族を守るため、危険な駆け引きに身を投じていきます。</p>
-        <p>2026年はもちろん、ここ数年のクライム系ドラマのベストです。犯罪組織同士の抗争という王道の題材ですが、登場人物のクセの強さと、誰がいつ裏切るか分からない緊張感が魅力。トム・ハーディ演じるハリーの存在感、暴力と交渉の間を行き来する危うさも見どころです。</p>
+        <div class="work-block">
+          <p class="work-label">あらすじ</p>
+          <p>ロンドンで対立する犯罪組織の抗争に巻き込まれたハリガン家と、一家のトラブル処理を担うフィクサー、ハリー・ダ・ソウザ。組織と家族を守るため、危険な駆け引きに身を投じていきます。</p>
+        </div>
+        <div class="work-block work-point">
+          <p class="work-label">DRAMA RADAR注目ポイント</p>
+          <p>2026年はもちろん、ここ数年のクライム系ドラマのベストです。犯罪組織同士の抗争という王道の題材ですが、登場人物のクセの強さと、誰がいつ裏切るか分からない緊張感が魅力。トム・ハーディ演じるハリーの存在感、暴力と交渉の間を行き来する危うさも見どころです。</p>
+        </div>
+        <div class="work-block work-memo">
+          <p class="work-label">管理人の視聴メモ</p>
+          <p>女性陣の方が極悪という視点も新鮮。家族と組織の利害が絡む人間ドラマとしての見応えもあります。</p>
+          <p class="work-src">出典：Netflix 35選「DRAMA RADAR注目ポイント」より抜粋</p>
+        </div>
+        <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/82058991" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
       </div>
-      <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/82058991" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
     </article>
 
-    <article class="work" id="breaking-bad">
+    <article class="work" id="breaking-bad" data-mood="重厚|ヒリヒリ|ダーク|没入感|組織犯罪|裏社会">
       <figure class="work-fig"><img class="work-img" src="../images/archive/2018-best-breaking-bad-s1.webp" alt="ブレイキング・バッドの作品画像" width="1600" height="900" loading="lazy" decoding="async"></figure>
       <div class="work-info">
-        <p class="work-no">2.</p>
+        <p class="work-meta"><span class="work-no">2.</span><span class="work-genre">重厚クライム・裏社会</span></p>
         <h3 class="work-title">ブレイキング・バッド</h3>
-        <p class="work-rating"><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中5"><span class="on">★★★★★</span><span class="off"></span></span><span class="best-badge">BEST</span></p>
+        <p class="work-orig">Breaking Bad</p>
         <ul class="work-facts"><li>2008</li><li>アメリカ</li><li>全5シーズン</li></ul>
+        <p class="work-rating"><span class="work-rating-l">DRAMA RADAR評価</span><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中5"><span class="on">★★★★★</span><span class="off"></span></span><span class="best-badge">BEST</span></p>
+        <ul class="work-mood" aria-label="MOOD"><li>重厚</li><li>ヒリヒリ</li><li>ダーク</li><li>没入感</li></ul>
+        <ul class="work-theme" aria-label="テーマ"><li>組織犯罪</li><li>裏社会</li></ul>
+        <div class="work-for">
+          <p class="work-label">こんな人に</p>
+          <ul><li>普通の人物が犯罪に染まっていく物語が好き</li><li>長編の犯罪ドラマにじっくり浸りたい</li><li>『ベター・コール・ソウル』とあわせて観たい</li></ul>
+        </div>
+        <p class="work-record"><span class="work-label-s">視聴記録</span><a href="../archive/2018.html">2018年</a>（年間BEST）</p>
       </div>
       <div class="work-text">
-        <p>余命宣告を受けた高校の化学教師ウォルター・ホワイトが、家族に金を残すため元教え子とドラッグ製造を始めるところから、巨大な犯罪の世界へ踏み込んでいきます。</p>
-        <p>ごく普通の人間の小さな選択が次の問題を呼び込み、やがて取り返しのつかない場所へ向かっていく。その変化を5シーズンにわたって描く犯罪ドラマです。</p>
+        <div class="work-block">
+          <p class="work-label">あらすじ</p>
+          <p>余命宣告を受けた高校の化学教師ウォルター・ホワイトが、家族に金を残すため元教え子とドラッグ製造を始めるところから、巨大な犯罪の世界へ踏み込んでいきます。</p>
+        </div>
+        <div class="work-block work-point">
+          <p class="work-label">DRAMA RADAR注目ポイント</p>
+          <p>ごく普通の人間の小さな選択が次の問題を呼び込み、やがて取り返しのつかない場所へ向かっていく。その変化を5シーズンにわたって描く犯罪ドラマです。</p>
+        </div>
+        <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/70143836" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
       </div>
-      <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/70143836" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
     </article>
 
-    <article class="work" id="better-call-saul">
+    <article class="work" id="better-call-saul" data-mood="ヒリヒリ|重厚|知的|没入感|組織犯罪|裏社会|法廷">
       <figure class="work-fig"><img class="work-img" src="../images/guides/netflix-35-main-02-better-call-saul.webp?v=20261013-2" alt="ベター・コール・ソウルのイメージイラスト" width="1600" height="900" loading="lazy" decoding="async"></figure>
       <div class="work-info">
-        <p class="work-no">3.</p>
+        <p class="work-meta"><span class="work-no">3.</span><span class="work-genre">重厚クライム・裏社会</span></p>
         <h3 class="work-title">ベター・コール・ソウル</h3>
-        <p class="work-rating"><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中5"><span class="on">★★★★★</span><span class="off"></span></span><span class="best-badge">BEST</span></p>
+        <p class="work-orig">Better Call Saul</p>
         <ul class="work-facts"><li>2015</li><li>アメリカ</li><li>全6シーズン</li></ul>
+        <p class="work-rating"><span class="work-rating-l">DRAMA RADAR評価</span><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中5"><span class="on">★★★★★</span><span class="off"></span></span><span class="best-badge">BEST</span></p>
+        <ul class="work-mood" aria-label="MOOD"><li>ヒリヒリ</li><li>重厚</li><li>知的</li><li>没入感</li></ul>
+        <ul class="work-theme" aria-label="テーマ"><li>組織犯罪</li><li>裏社会</li><li>法廷</li></ul>
+        <div class="work-for">
+          <p class="work-label">こんな人に</p>
+          <ul><li>緻密な脚本と人物描写が好き</li><li>心理戦をじっくり楽しみたい</li><li>『ブレイキング・バッド』が好き</li></ul>
+        </div>
+        <p class="work-record"><span class="work-label-s">視聴記録</span><a href="../archive/2018.html">2018年</a>（年間BEST）・<a href="../archive/2020.html">2020年</a>・<a href="../archive/2022.html">2022年</a>（年間BEST）</p>
       </div>
       <div class="work-text">
-        <p>一介の弁護士ジミー・マッギルが、なぜ『ブレイキング・バッド』のソウル・グッドマンになったのか。その過程を、弁護士業界と裏社会の両側から描きます。</p>
-        <p>スピンオフ作品でありながら、本家と並び、ドラマ史に残る名作だと思います。人物同士の会話や小さな選択を積み重ねる脚本、ジミーとキムの関係、マイクたちの裏社会の攻防を介した精緻な心理描写が秀逸です。</p>
+        <div class="work-block">
+          <p class="work-label">あらすじ</p>
+          <p>一介の弁護士ジミー・マッギルが、なぜ『ブレイキング・バッド』のソウル・グッドマンになったのか。その過程を、弁護士業界と裏社会の両側から描きます。</p>
+        </div>
+        <div class="work-block work-point">
+          <p class="work-label">DRAMA RADAR注目ポイント</p>
+          <p>スピンオフ作品でありながら、本家と並び、ドラマ史に残る名作だと思います。人物同士の会話や小さな選択を積み重ねる脚本、ジミーとキムの関係、マイクたちの裏社会の攻防を介した精緻な心理描写が秀逸です。</p>
+        </div>
+        <div class="work-block work-memo">
+          <p class="work-label">管理人の視聴メモ</p>
+          <p>『ブレイキング・バッド』のスピンオフという枠を超えて、独自の作品性を積み上げてきた6シーズン。その到達点として、このシーズン6は2010年代以降の海外ドラマの中でも最高峰だと思っています。イリーガルな世界を舞台にしながら、人間の欲望・弱さ・業まで掘り下げる演出の密度が圧倒的で、演技・脚本・音楽・映像のすべてが高い水準で揃っています。エンターテインメントとして十分に面白い一方で、観終わったあともずっと心に残り、人間について考えさせられる作品でもあります。これ以上のドラマはなかなか出てこないと思っています。</p>
+          <p class="work-src">出典：2022年 視聴記録「見どころ」（シーズン6 Part1・年間BEST）</p>
+        </div>
+        <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/80021955" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
       </div>
-      <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/80021955" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
     </article>
 
-    <article class="work" id="narcos">
+    <article class="work" id="narcos" data-mood="スリリング|緊張感|重厚|一気見|組織犯罪|裏社会|実話ベース">
       <figure class="work-fig"><img class="work-img" src="../images/guides/netflix-35-main-04-narcos.webp?v=20261013-2" alt="ナルコスのイメージイラスト" width="1600" height="900" loading="lazy" decoding="async"></figure>
       <div class="work-info">
-        <p class="work-no">4.</p>
+        <p class="work-meta"><span class="work-no">4.</span><span class="work-genre">重厚クライム・裏社会</span></p>
         <h3 class="work-title">ナルコス</h3>
-        <p class="work-rating"><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中5"><span class="on">★★★★★</span><span class="off"></span></span><span class="best-badge">BEST</span></p>
+        <p class="work-orig">Narcos</p>
         <ul class="work-facts"><li>2015</li><li>アメリカ</li><li>全3シーズン</li></ul>
+        <p class="work-rating"><span class="work-rating-l">DRAMA RADAR評価</span><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中5"><span class="on">★★★★★</span><span class="off"></span></span><span class="best-badge">BEST</span></p>
+        <ul class="work-mood" aria-label="MOOD"><li>スリリング</li><li>緊張感</li><li>重厚</li><li>一気見</li></ul>
+        <ul class="work-theme" aria-label="テーマ"><li>組織犯罪</li><li>裏社会</li><li>実話ベース</li></ul>
+        <div class="work-for">
+          <p class="work-label">こんな人に</p>
+          <ul><li>実話ベースの犯罪大作が好き</li><li>犯罪組織と捜査機関の攻防を楽しみたい</li><li>骨太な海外ドラマを観たい</li></ul>
+        </div>
+        <p class="work-record"><span class="work-label-s">視聴記録</span><a href="../archive/2017.html">2017年</a></p>
       </div>
       <div class="work-text">
-        <p>1980年代のコロンビアを舞台に、麻薬王パブロ・エスコバルと、彼を追うDEA捜査官たちの攻防を描いた実録クライム。</p>
-        <p>戦慄の抗争と攻防がノンストップで展開し、実話ベースながらその“物語”に引きずり込まれる推進力をもったNetflixを代表する1作。巨大な犯罪ビジネスが社会全体を侵食していく過程も描かれます。</p>
+        <div class="work-block">
+          <p class="work-label">あらすじ</p>
+          <p>1980年代のコロンビアを舞台に、麻薬王パブロ・エスコバルと、彼を追うDEA捜査官たちの攻防を描いた実録クライム。</p>
+        </div>
+        <div class="work-block work-point">
+          <p class="work-label">DRAMA RADAR注目ポイント</p>
+          <p>戦慄の抗争と攻防がノンストップで展開し、実話ベースながらその“物語”に引きずり込まれる推進力をもったNetflixを代表する1作。巨大な犯罪ビジネスが社会全体を侵食していく過程も描かれます。</p>
+        </div>
+        <div class="work-block work-memo">
+          <p class="work-label">管理人の視聴メモ</p>
+          <p>実際のニュース映像などを交えたドキュメンタリー的な演出も効果的。特にシーズン1は、犯罪大作としてのスケールと緊張感が凝縮されています。</p>
+          <p class="work-src">出典：Netflix 35選「DRAMA RADAR注目ポイント」より抜粋</p>
+        </div>
+        <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/80025172" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
       </div>
-      <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/80025172" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
     </article>
 
-    <article class="work" id="ozark">
+    <article class="work" id="ozark" data-mood="ダーク|緊張感|ヒリヒリ|重厚|組織犯罪|裏社会">
       <figure class="work-fig"><img class="work-img" src="../images/archive/2018-best-ozark-s2.webp" alt="オザークへようこその作品画像" width="1333" height="750" loading="lazy" decoding="async"></figure>
       <div class="work-info">
-        <p class="work-no">5.</p>
+        <p class="work-meta"><span class="work-no">5.</span><span class="work-genre">重厚クライム・裏社会</span></p>
         <h3 class="work-title">オザークへようこそ</h3>
-        <p class="work-rating"><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中5"><span class="on">★★★★★</span><span class="off"></span></span><span class="best-badge">BEST</span></p>
+        <p class="work-orig">Ozark</p>
         <ul class="work-facts"><li>2017</li><li>アメリカ</li><li>全4シーズン</li></ul>
+        <p class="work-rating"><span class="work-rating-l">DRAMA RADAR評価</span><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中5"><span class="on">★★★★★</span><span class="off"></span></span><span class="best-badge">BEST</span></p>
+        <ul class="work-mood" aria-label="MOOD"><li>ダーク</li><li>緊張感</li><li>ヒリヒリ</li><li>重厚</li></ul>
+        <ul class="work-theme" aria-label="テーマ"><li>組織犯罪</li><li>裏社会</li></ul>
+        <div class="work-for">
+          <p class="work-label">こんな人に</p>
+          <ul><li>家族が犯罪に巻き込まれていく物語が好き</li><li>資金洗浄や裏取引を題材にした作品に興味がある</li><li>完結済みの長編クライムドラマを探している</li></ul>
+        </div>
+        <p class="work-record"><span class="work-label-s">視聴記録</span><a href="../archive/2017.html">2017年</a>（年間BEST）・<a href="../archive/2018.html">2018年</a>（年間BEST）・<a href="../archive/2020.html">2020年</a>・<a href="../archive/2022.html">2022年</a>（年間BEST）</p>
       </div>
       <div class="work-text">
-        <p>麻薬カルテルの資金洗浄を強いられた財務アドバイザーが、家族とともにミズーリ州オザークへ移住。カルテル、地元犯罪組織、FBIの間で生き延びるための綱渡りを続けます。</p>
-        <p>危機を乗り越えたと思えば、さらに厄介な問題が待ち受ける緊張感のある脚本が魅力。犯罪に巻き込まれた家族が少しずつ変化していく過程にも見応えがあります。</p>
+        <div class="work-block">
+          <p class="work-label">あらすじ</p>
+          <p>麻薬カルテルの資金洗浄を強いられた財務アドバイザーが、家族とともにミズーリ州オザークへ移住。カルテル、地元犯罪組織、FBIの間で生き延びるための綱渡りを続けます。</p>
+        </div>
+        <div class="work-block work-point">
+          <p class="work-label">DRAMA RADAR注目ポイント</p>
+          <p>危機を乗り越えたと思えば、さらに厄介な問題が待ち受ける緊張感のある脚本が魅力。犯罪に巻き込まれた家族が少しずつ変化していく過程にも見応えがあります。</p>
+        </div>
+        <div class="work-block work-memo">
+          <p class="work-label">管理人の視聴メモ</p>
+          <p>登場人物たちが少しずつ逃げ場を失っていく構造は、『ブレイキング・バッド』にも通じますが、本作の核心は「家族のために生き抜く」という目的のもと、ごく普通の両親が善悪の境界を越えていく過程にあります。映像美、音楽、怒涛の展開が噛み合って、毎話「この先どうなるのか」と引っ張られる推進力がとにかく強い。シーズン4はシリーズのクライマックスとして特に見応えがありました。時間が経っても古さを感じないシリーズで、まだ観ていない方には今でもかなりおすすめできます。</p>
+          <p class="work-src">出典：2022年 視聴記録「見どころ」（シーズン4 Part1・年間BEST）</p>
+        </div>
+        <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/80117552" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
       </div>
-      <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/80117552" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
     </article>
 
-    <article class="work" id="peaky-blinders">
+    <article class="work" id="peaky-blinders" data-mood="重厚|スタイリッシュ|ダーク|没入感|組織犯罪|裏社会">
       <figure class="work-fig"><img class="work-img" src="https://img.youtube.com/vi/Lq3qd6gqzYg/maxresdefault.jpg" alt="ピーキー・ブラインダーズの予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
       <div class="work-info">
-        <p class="work-no">6.</p>
+        <p class="work-meta"><span class="work-no">6.</span><span class="work-genre">重厚クライム・裏社会</span></p>
         <h3 class="work-title">ピーキー・ブラインダーズ</h3>
-        <p class="work-rating"><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中5"><span class="on">★★★★★</span><span class="off"></span></span></p>
+        <p class="work-orig">Peaky Blinders</p>
         <ul class="work-facts"><li>2013</li><li>イギリス</li><li>全6シーズン</li></ul>
+        <p class="work-rating"><span class="work-rating-l">DRAMA RADAR評価</span><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中5"><span class="on">★★★★★</span><span class="off"></span></span></p>
+        <ul class="work-mood" aria-label="MOOD"><li>重厚</li><li>スタイリッシュ</li><li>ダーク</li><li>没入感</li></ul>
+        <ul class="work-theme" aria-label="テーマ"><li>組織犯罪</li><li>裏社会</li></ul>
+        <div class="work-for">
+          <p class="work-label">こんな人に</p>
+          <ul><li>時代劇型のギャングドラマが好き</li><li>20世紀初頭の英国に興味がある</li><li>完結済みの長編クライムドラマを探している</li></ul>
+        </div>
       </div>
       <div class="work-text">
-        <p>1919年のバーミンガム。トミー・シェルビー率いるギャング「ピーキー・ブラインダーズ」が、裏社会で勢力を拡大していきます。</p>
-        <p>第一次世界大戦後の英国を舞台にした時代劇型のクライムドラマ。英国アカデミー賞テレビ部門ドラマシリーズ賞を受賞しています。</p>
+        <div class="work-block">
+          <p class="work-label">あらすじ</p>
+          <p>1919年のバーミンガム。トミー・シェルビー率いるギャング「ピーキー・ブラインダーズ」が、裏社会で勢力を拡大していきます。</p>
+        </div>
+        <div class="work-block work-point">
+          <p class="work-label">DRAMA RADAR注目ポイント</p>
+          <p>第一次世界大戦後の英国を舞台にした時代劇型のクライムドラマ。英国アカデミー賞テレビ部門ドラマシリーズ賞を受賞しています。</p>
+        </div>
+        <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/80002479" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
       </div>
-      <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/80002479" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
     </article>
 
-    <article class="work" id="suburra-blood-on-rome">
+    <article class="work" id="suburra-blood-on-rome" data-mood="重厚|ダーク|緊張感|ヒリヒリ|組織犯罪|裏社会|政治的陰謀">
       <figure class="work-fig"><img class="work-img" src="https://img.youtube.com/vi/_Jh435bix8Q/maxresdefault.jpg" alt="Suburra －暗黒街－の予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
       <div class="work-info">
-        <p class="work-no">7.</p>
+        <p class="work-meta"><span class="work-no">7.</span><span class="work-genre">重厚クライム・裏社会</span></p>
         <h3 class="work-title">Suburra －暗黒街－</h3>
-        <p class="work-rating"><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span></p>
         <ul class="work-facts"><li>2017</li><li>イタリア</li><li>全3シーズン</li></ul>
+        <p class="work-rating"><span class="work-rating-l">DRAMA RADAR評価</span><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span></p>
+        <ul class="work-mood" aria-label="MOOD"><li>重厚</li><li>ダーク</li><li>緊張感</li><li>ヒリヒリ</li></ul>
+        <ul class="work-theme" aria-label="テーマ"><li>組織犯罪</li><li>裏社会</li><li>政治的陰謀</li></ul>
+        <div class="work-for">
+          <p class="work-label">こんな人に</p>
+          <ul><li>犯罪と政治の癒着を描く作品が好き</li><li>イタリアのクライムドラマに興味がある</li><li>利権をめぐる群像劇を観たい</li></ul>
+        </div>
+        <p class="work-record"><span class="work-label-s">視聴記録</span><a href="../archive/2017.html">2017年</a>・<a href="../archive/2019.html">2019年</a></p>
       </div>
       <div class="work-text">
-        <p>ローマ近郊の港町オスティアの開発計画をめぐり、犯罪組織、汚職政治家、バチカンが利権を争います。</p>
-        <p>犯罪だけではなく政治・宗教まで絡み合う構造を描いた、Netflix初のイタリア制作オリジナルシリーズです。</p>
+        <div class="work-block">
+          <p class="work-label">あらすじ</p>
+          <p>ローマ近郊の港町オスティアの開発計画をめぐり、犯罪組織、汚職政治家、バチカンが利権を争います。</p>
+        </div>
+        <div class="work-block work-point">
+          <p class="work-label">DRAMA RADAR注目ポイント</p>
+          <p>犯罪だけではなく政治・宗教まで絡み合う構造を描いた、Netflix初のイタリア制作オリジナルシリーズです。</p>
+        </div>
+        <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/80081537" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
       </div>
-      <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/80081537" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
     </article>
 
-    <article class="work" id="snabba-cash">
+    <article class="work" id="snabba-cash" data-mood="ダーク|スリリング|緊張感|重厚|組織犯罪|裏社会|小説原作">
       <figure class="work-fig"><img class="work-img" src="https://img.youtube.com/vi/GngK-viEcRo/maxresdefault.jpg" alt="イージーマネー: 新たな時代の予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
       <div class="work-info">
-        <p class="work-no">8.</p>
+        <p class="work-meta"><span class="work-no">8.</span><span class="work-genre">重厚クライム・裏社会</span></p>
         <h3 class="work-title">イージーマネー: 新たな時代</h3>
-        <p class="work-rating"><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span></p>
+        <p class="work-orig">Snabba Cash</p>
         <ul class="work-facts"><li>2021</li><li>スウェーデン</li><li>全2シーズン</li></ul>
+        <p class="work-rating"><span class="work-rating-l">DRAMA RADAR評価</span><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span></p>
+        <ul class="work-mood" aria-label="MOOD"><li>ダーク</li><li>スリリング</li><li>緊張感</li><li>重厚</li></ul>
+        <ul class="work-theme" aria-label="テーマ"><li>組織犯罪</li><li>裏社会</li><li>小説原作</li></ul>
+        <div class="work-for">
+          <p class="work-label">こんな人に</p>
+          <ul><li>北欧のクライムドラマが好き</li><li>麻薬ビジネスの内側を描く作品に興味がある</li><li>複数の視点が交差する群像劇を観たい</li></ul>
+        </div>
+        <p class="work-record"><span class="work-label-s">視聴記録</span><a href="../archive/2021.html">2021年</a></p>
       </div>
       <div class="work-text">
-        <p>ストックホルムを舞台に、起業家のシングルマザー、ギャングの用心棒、不良少年の3人が、麻薬資金をめぐって交錯します。</p>
-        <p>イェンス・ラピダスの小説『イージーマネー』の世界観をもとにしたシリーズです。</p>
+        <div class="work-block">
+          <p class="work-label">あらすじ</p>
+          <p>ストックホルムを舞台に、起業家のシングルマザー、ギャングの用心棒、不良少年の3人が、麻薬資金をめぐって交錯します。</p>
+        </div>
+        <div class="work-block work-point">
+          <p class="work-label">DRAMA RADAR注目ポイント</p>
+          <p>イェンス・ラピダスの小説『イージーマネー』の世界観をもとにしたシリーズです。</p>
+        </div>
+        <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/81128450" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
       </div>
-      <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/81128450" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
     </article>
 
-    <article class="work" id="money-heist">
+    <article class="work" id="money-heist" data-mood="ドキドキ|スリリング|緊張感|一気見|組織犯罪">
       <figure class="work-fig"><img class="work-img" src="../images/guides/netflix-35-main-21-money-heist.webp?v=20261013-2" alt="ペーパー・ハウスのイメージイラスト" width="1600" height="900" loading="lazy" decoding="async"></figure>
       <div class="work-info">
-        <p class="work-no">9.</p>
+        <p class="work-meta"><span class="work-no">9.</span><span class="work-genre">重厚クライム・裏社会</span></p>
         <h3 class="work-title">ペーパー・ハウス</h3>
-        <p class="work-rating"><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span></p>
+        <p class="work-orig">La casa de papel</p>
         <ul class="work-facts"><li>2017</li><li>スペイン</li><li>全5シーズン</li></ul>
+        <p class="work-rating"><span class="work-rating-l">DRAMA RADAR評価</span><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span></p>
+        <ul class="work-mood" aria-label="MOOD"><li>ドキドキ</li><li>スリリング</li><li>緊張感</li><li>一気見</li></ul>
+        <ul class="work-theme" aria-label="テーマ"><li>組織犯罪</li></ul>
+        <div class="work-for">
+          <p class="work-label">こんな人に</p>
+          <ul><li>強盗計画ものが好き</li><li>頭脳戦と駆け引きを楽しみたい</li><li>テンポの速いドラマを一気見したい</li></ul>
+        </div>
+        <p class="work-record"><span class="work-label-s">視聴記録</span><a href="../archive/2019.html">2019年</a>・<a href="../archive/2020.html">2020年</a>・<a href="../archive/2021.html">2021年</a></p>
       </div>
       <div class="work-text">
-        <p>「教授」が集めた犯罪者たちがスペインの造幣局を占拠し、大規模な強盗計画を実行します。</p>
-        <p>綿密な計画が少しずつ狂っていく展開と、そのたびに繰り広げられる駆け引きが面白い作品。教授と警察の頭脳戦だけでなく、強盗団内部の人間関係も物語を大きく動かします。</p>
+        <div class="work-block">
+          <p class="work-label">あらすじ</p>
+          <p>「教授」が集めた犯罪者たちがスペインの造幣局を占拠し、大規模な強盗計画を実行します。</p>
+        </div>
+        <div class="work-block work-point">
+          <p class="work-label">DRAMA RADAR注目ポイント</p>
+          <p>綿密な計画が少しずつ狂っていく展開と、そのたびに繰り広げられる駆け引きが面白い作品。教授と警察の頭脳戦だけでなく、強盗団内部の人間関係も物語を大きく動かします。</p>
+        </div>
+        <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/80192098" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
       </div>
-      <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/80192098" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
     </article>
 
-    <article class="work" id="the-gentlemen">
+    <article class="work" id="the-gentlemen" data-mood="スタイリッシュ|スリリング|アクション|奇天烈|組織犯罪|裏社会">
       <figure class="work-fig"><img class="work-img" src="../images/guides/netflix-35-runnerup-03-the-gentlemen.webp?v=20261013-2" alt="ジェントルメンのイメージイラスト" width="1600" height="900" loading="lazy" decoding="async"></figure>
       <div class="work-info">
-        <p class="work-no">10.</p>
+        <p class="work-meta"><span class="work-no">10.</span><span class="work-genre">重厚クライム・裏社会</span></p>
         <h3 class="work-title">ジェントルメン</h3>
-        <p class="work-rating"><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span></p>
+        <p class="work-orig">The Gentlemen</p>
         <ul class="work-facts"><li>2024</li><li>イギリス</li><li>2シーズン配信</li></ul>
+        <p class="work-rating"><span class="work-rating-l">DRAMA RADAR評価</span><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span></p>
+        <ul class="work-mood" aria-label="MOOD"><li>スタイリッシュ</li><li>スリリング</li><li>アクション</li><li>奇天烈</li></ul>
+        <ul class="work-theme" aria-label="テーマ"><li>組織犯罪</li><li>裏社会</li></ul>
+        <div class="work-for">
+          <p class="work-label">こんな人に</p>
+          <ul><li>ガイ・リッチー監督の作品が好き</li><li>英国の貴族社会と裏社会の組み合わせに興味がある</li><li>ユーモアのある犯罪ドラマを観たい</li></ul>
+        </div>
       </div>
       <div class="work-text">
-        <p>父から爵位と広大な領地を相続した青年エディ。しかし、その土地の地下では巨大な大麻ビジネスが営まれていました。</p>
-        <p>ガイ・リッチーらしいスタイリッシュな映像と、クセの強い犯罪者たちの掛け合いが魅力。暴力的な世界なのに、どこかユーモラスで洒落ています。</p>
+        <div class="work-block">
+          <p class="work-label">あらすじ</p>
+          <p>父から爵位と広大な領地を相続した青年エディ。しかし、その土地の地下では巨大な大麻ビジネスが営まれていました。</p>
+        </div>
+        <div class="work-block work-point">
+          <p class="work-label">DRAMA RADAR注目ポイント</p>
+          <p>ガイ・リッチーらしいスタイリッシュな映像と、クセの強い犯罪者たちの掛け合いが魅力。暴力的な世界なのに、どこかユーモラスで洒落ています。</p>
+        </div>
+        <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/81437051" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
       </div>
-      <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/81437051" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
     </article>
 
-    <article class="work" id="el-chapo">
+    <article class="work" id="el-chapo" data-mood="重厚|ダーク|スリリング|アクション|組織犯罪|裏社会|実話ベース">
       <figure class="work-fig"><img class="work-img" src="https://img.youtube.com/vi/zeq1cBzgnzA/maxresdefault.jpg" alt="エル・チャポの予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
       <div class="work-info">
-        <p class="work-no">11.</p>
+        <p class="work-meta"><span class="work-no">11.</span><span class="work-genre">重厚クライム・裏社会</span></p>
         <h3 class="work-title">エル・チャポ</h3>
-        <p class="work-rating"><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span></p>
+        <p class="work-orig">El Chapo</p>
         <ul class="work-facts"><li>2017</li><li>全3シーズン</li></ul>
+        <p class="work-rating"><span class="work-rating-l">DRAMA RADAR評価</span><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span></p>
+        <ul class="work-mood" aria-label="MOOD"><li>重厚</li><li>ダーク</li><li>スリリング</li><li>アクション</li></ul>
+        <ul class="work-theme" aria-label="テーマ"><li>組織犯罪</li><li>裏社会</li><li>実話ベース</li></ul>
+        <div class="work-for">
+          <p class="work-label">こんな人に</p>
+          <ul><li>実在の麻薬王を描く作品に興味がある</li><li>『ナルコス』シリーズが好き</li><li>中南米の麻薬戦争を題材にした作品を探している</li></ul>
+        </div>
       </div>
       <div class="work-text">
-        <p>メキシコの麻薬王ホアキン・“エル・チャポ”・グスマンの台頭、逮捕、刑務所からの脱獄までを史実をもとに描きます。</p>
+        <div class="work-block">
+          <p class="work-label">あらすじ</p>
+          <p>メキシコの麻薬王ホアキン・“エル・チャポ”・グスマンの台頭、逮捕、刑務所からの脱獄までを史実をもとに描きます。</p>
+        </div>
+        <div class="work-block work-point">
+          <p class="work-label">DRAMA RADAR注目ポイント</p>
+          <p>麻薬王本人だけでなく、彼を追う捜査機関や政治家の動きも描かれ、カルテルが拡大していく過程を時系列で追う構成です。</p>
+        </div>
+        <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/80133042" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
       </div>
-      <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/80133042" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
     </article>
    </div>
   </section>
@@ -567,124 +789,244 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
       <h2 class="section-h2" id="investigation-h">本格犯罪捜査・連続殺人<span class="section-count">8作品</span></h2>
       <p class="section-lead">刑事、FBI、犯罪心理学者たちが、連続殺人や難事件の真相を追う作品群です。</p>
     </div>
-    <article class="work" id="mindhunter">
+    <article class="work" id="mindhunter" data-mood="ダーク|知的|心理戦|緊張感|犯罪心理|連続殺人|警察捜査|実話ベース">
       <figure class="work-fig"><img class="work-img" src="../images/guides/netflix-35-main-03-mindhunter.webp?v=20261013-2" alt="マインドハンターのイメージイラスト" width="1600" height="900" loading="lazy" decoding="async"></figure>
       <div class="work-info">
-        <p class="work-no">12.</p>
+        <p class="work-meta"><span class="work-no">12.</span><span class="work-genre">本格犯罪捜査・連続殺人</span></p>
         <h3 class="work-title">マインドハンター</h3>
-        <p class="work-rating"><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中5"><span class="on">★★★★★</span><span class="off"></span></span><span class="best-badge">BEST</span></p>
+        <p class="work-orig">Mindhunter</p>
         <ul class="work-facts"><li>2017</li><li>アメリカ</li><li>2シーズン</li></ul>
+        <p class="work-rating"><span class="work-rating-l">DRAMA RADAR評価</span><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中5"><span class="on">★★★★★</span><span class="off"></span></span><span class="best-badge">BEST</span></p>
+        <ul class="work-mood" aria-label="MOOD"><li>ダーク</li><li>知的</li><li>心理戦</li><li>緊張感</li></ul>
+        <ul class="work-theme" aria-label="テーマ"><li>犯罪心理</li><li>連続殺人</li><li>警察捜査</li><li>実話ベース</li></ul>
+        <div class="work-for">
+          <p class="work-label">こんな人に</p>
+          <ul><li>犯罪心理や実話ベースの作品が好き</li><li>デヴィッド・フィンチャー作品が好き</li><li>会話主体の緊張感を楽しみたい</li></ul>
+        </div>
+        <p class="work-record"><span class="work-label-s">視聴記録</span><a href="../archive/2017.html">2017年</a>（年間BEST）・<a href="../archive/2019.html">2019年</a>（年間BEST）</p>
       </div>
       <div class="work-text">
-        <p>1970年代後半、FBI捜査官たちが服役中の連続殺人犯への聞き取りを始め、のちの犯罪プロファイリングにつながる研究を進めていきます。</p>
-        <p>何よりも圧倒されるのが、連続殺人犯たちへのインタビュー場面。派手なアクションがあるわけではないのに、会話だけでこれほどの緊張感を生み出せるのかと思わされます。</p>
+        <div class="work-block">
+          <p class="work-label">あらすじ</p>
+          <p>1970年代後半、FBI捜査官たちが服役中の連続殺人犯への聞き取りを始め、のちの犯罪プロファイリングにつながる研究を進めていきます。</p>
+        </div>
+        <div class="work-block work-point">
+          <p class="work-label">DRAMA RADAR注目ポイント</p>
+          <p>何よりも圧倒されるのが、連続殺人犯たちへのインタビュー場面。派手なアクションがあるわけではないのに、会話だけでこれほどの緊張感を生み出せるのかと思わされます。</p>
+        </div>
+        <div class="work-block work-memo">
+          <p class="work-label">管理人の視聴メモ</p>
+          <p>映画『セブン』を生んだデヴィッド・フィンチャーらしい冷徹な映像と、人物の心理を掘り下げる脚本も素晴らしいです。なぜか、シーズン3が制作されなかったのは残念ですが、公開された2シーズンだけでも十分に観る価値のある傑作です。</p>
+          <p class="work-src">出典：Netflix 35選「DRAMA RADAR注目ポイント」より抜粋</p>
+        </div>
+        <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/80114855" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
       </div>
-      <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/80114855" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
     </article>
 
-    <article class="work" id="the-alienist">
+    <article class="work" id="the-alienist" data-mood="ダーク|スタイリッシュ|ゾクゾク|没入感|連続殺人|犯罪心理|小説原作">
       <figure class="work-fig"><img class="work-img" src="../images/guides/netflix-35-main-15-the-alienist.webp?v=20261013-2" alt="エイリアニストのイメージイラスト" width="1600" height="900" loading="lazy" decoding="async"></figure>
       <div class="work-info">
-        <p class="work-no">13.</p>
+        <p class="work-meta"><span class="work-no">13.</span><span class="work-genre">本格犯罪捜査・連続殺人</span></p>
         <h3 class="work-title">エイリアニスト</h3>
-        <p class="work-rating"><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中5"><span class="on">★★★★★</span><span class="off"></span></span></p>
+        <p class="work-orig">The Alienist</p>
         <ul class="work-facts"><li>2018</li><li>アメリカ</li><li>全2シーズン</li></ul>
+        <p class="work-rating"><span class="work-rating-l">DRAMA RADAR評価</span><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中5"><span class="on">★★★★★</span><span class="off"></span></span></p>
+        <ul class="work-mood" aria-label="MOOD"><li>ダーク</li><li>スタイリッシュ</li><li>ゾクゾク</li><li>没入感</li></ul>
+        <ul class="work-theme" aria-label="テーマ"><li>連続殺人</li><li>犯罪心理</li><li>小説原作</li></ul>
+        <div class="work-for">
+          <p class="work-label">こんな人に</p>
+          <ul><li>猟奇犯罪ミステリーが好き</li><li>19世紀のニューヨークに興味がある</li><li>映像美のある重厚な作品を観たい</li></ul>
+        </div>
+        <p class="work-record"><span class="work-label-s">視聴記録</span><a href="../archive/2018.html">2018年</a>（年間BEST）・<a href="../archive/2020.html">2020年</a></p>
       </div>
       <div class="work-text">
-        <p>1896年のニューヨーク。精神科医、新聞の挿絵画家、警察初の女性職員らが、少年を狙う連続殺人事件を追います。</p>
-        <p>19世紀末のニューヨークを再現した美術と世界観、当時の社会や科学の限界まで描き込んだ作品です。</p>
+        <div class="work-block">
+          <p class="work-label">あらすじ</p>
+          <p>1896年のニューヨーク。精神科医、新聞の挿絵画家、警察初の女性職員らが、少年を狙う連続殺人事件を追います。</p>
+        </div>
+        <div class="work-block work-point">
+          <p class="work-label">DRAMA RADAR注目ポイント</p>
+          <p>19世紀末のニューヨークを再現した美術と世界観、当時の社会や科学の限界まで描き込んだ作品です。</p>
+        </div>
+        <div class="work-block work-memo">
+          <p class="work-label">管理人の視聴メモ</p>
+          <p>丁寧かつ緻密な作り込み。それでいて各話の緩急がしっかりしていて、分かりやすさもあります。登場人物それぞれに筋があり、描写にも重みがある。引きと寄りのショットの使い分けには必然性があり、画面は見やすく美しい。やや強めのコントラストながら、過度に色を付けすぎない画作りも素晴らしい。</p>
+          <p class="work-src">出典：2018年 視聴記録「見どころ」（年間BEST）より抜粋</p>
+        </div>
+        <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/80149395" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
       </div>
-      <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/80149395" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
     </article>
 
-    <article class="work" id="marcella">
+    <article class="work" id="marcella" data-mood="ダーク|不穏|先が気になる|一気見|連続殺人|警察捜査">
       <figure class="work-fig"><img class="work-img" src="../images/guides/netflix-35-main-13-marcella.webp?v=20261013-2" alt="女刑事マーチェラのイメージイラスト" width="1600" height="900" loading="lazy" decoding="async"></figure>
       <div class="work-info">
-        <p class="work-no">14.</p>
+        <p class="work-meta"><span class="work-no">14.</span><span class="work-genre">本格犯罪捜査・連続殺人</span></p>
         <h3 class="work-title">女刑事マーチェラ</h3>
-        <p class="work-rating"><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span></p>
+        <p class="work-orig">Marcella</p>
         <ul class="work-facts"><li>2016</li><li>イギリス</li><li>全3シーズン</li></ul>
+        <p class="work-rating"><span class="work-rating-l">DRAMA RADAR評価</span><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span></p>
+        <ul class="work-mood" aria-label="MOOD"><li>ダーク</li><li>不穏</li><li>先が気になる</li><li>一気見</li></ul>
+        <ul class="work-theme" aria-label="テーマ"><li>連続殺人</li><li>警察捜査</li></ul>
+        <div class="work-for">
+          <p class="work-label">こんな人に</p>
+          <ul><li>英国の刑事ドラマが好き</li><li>不安定な主人公の心理描写を楽しみたい</li><li>先の読めないミステリーが好き</li></ul>
+        </div>
+        <p class="work-record"><span class="work-label-s">視聴記録</span><a href="../archive/2018.html">2018年</a>・<a href="../archive/2020.html">2020年</a></p>
       </div>
       <div class="work-text">
-        <p>記憶の欠落を抱える刑事マーチェラが、かつて担当した未解決の連続殺人と手口の似た事件をきっかけに捜査へ復帰します。</p>
-        <p>主人公自身が謎と闇を抱えているため、事件を追うだけでは終わらない独特の不安感があります。</p>
+        <div class="work-block">
+          <p class="work-label">あらすじ</p>
+          <p>記憶の欠落を抱える刑事マーチェラが、かつて担当した未解決の連続殺人と手口の似た事件をきっかけに捜査へ復帰します。</p>
+        </div>
+        <div class="work-block work-point">
+          <p class="work-label">DRAMA RADAR注目ポイント</p>
+          <p>主人公自身が謎と闇を抱えているため、事件を追うだけでは終わらない独特の不安感があります。</p>
+        </div>
+        <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/80094728" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
       </div>
-      <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/80094728" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
     </article>
 
-    <article class="work" id="criminal">
+    <article class="work" id="criminal" data-mood="心理戦|緊張感|知的|没入感|犯罪心理|警察捜査">
       <figure class="work-fig"><img class="work-img" src="https://img.youtube.com/vi/aAZac21Y9D8/maxresdefault.jpg" alt="クリミナルの予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
       <div class="work-info">
-        <p class="work-no">15.</p>
+        <p class="work-meta"><span class="work-no">15.</span><span class="work-genre">本格犯罪捜査・連続殺人</span></p>
         <h3 class="work-title">クリミナル</h3>
-        <p class="work-rating"><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span></p>
+        <p class="work-orig">Criminal: UK / Criminal: France / Criminal: Germany / Criminal: Spain</p>
         <ul class="work-facts"><li>2019</li><li>イギリス／フランス／ドイツ／スペイン</li></ul>
+        <p class="work-rating"><span class="work-rating-l">DRAMA RADAR評価</span><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span></p>
+        <ul class="work-mood" aria-label="MOOD"><li>心理戦</li><li>緊張感</li><li>知的</li><li>没入感</li></ul>
+        <ul class="work-theme" aria-label="テーマ"><li>犯罪心理</li><li>警察捜査</li></ul>
+        <div class="work-for">
+          <p class="work-label">こんな人に</p>
+          <ul><li>取調室での心理戦が好き</li><li>1話完結の短い事件ものを探している</li><li>国ごとの刑事ドラマの違いを観比べたい</li></ul>
+        </div>
       </div>
       <div class="work-text">
-        <p>取調室を中心に、刑事と容疑者が自白をめぐる心理戦を繰り広げる尋問劇。</p>
-        <p>共通のフォーマットで、イギリス、フランス、ドイツ、スペインの4か国版が制作されています。</p>
+        <div class="work-block">
+          <p class="work-label">あらすじ</p>
+          <p>取調室を中心に、刑事と容疑者が自白をめぐる心理戦を繰り広げる尋問劇。</p>
+        </div>
+        <div class="work-block work-point">
+          <p class="work-label">DRAMA RADAR注目ポイント</p>
+          <p>共通のフォーマットで、イギリス、フランス、ドイツ、スペインの4か国版が制作されています。</p>
+        </div>
+        <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/80216172" target="_blank" rel="noopener noreferrer">イギリス編をNetflixで見る →</a><a class="netflix-btn" href="https://www.netflix.com/jp/title/81020513" target="_blank" rel="noopener noreferrer">（S2）／フランス編をNetflixで見る →</a><a class="netflix-btn" href="https://www.netflix.com/jp/title/81020518" target="_blank" rel="noopener noreferrer">／ドイツ編をNetflixで見る →</a><a class="netflix-btn" href="https://www.netflix.com/jp/title/81020523" target="_blank" rel="noopener noreferrer">／スペイン編をNetflixで見る →</a></div>
       </div>
-      <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/80216172" target="_blank" rel="noopener noreferrer">イギリス編をNetflixで見る →</a><a class="netflix-btn" href="https://www.netflix.com/jp/title/81020513" target="_blank" rel="noopener noreferrer">（S2）／フランス編をNetflixで見る →</a><a class="netflix-btn" href="https://www.netflix.com/jp/title/81020518" target="_blank" rel="noopener noreferrer">／ドイツ編をNetflixで見る →</a><a class="netflix-btn" href="https://www.netflix.com/jp/title/81020523" target="_blank" rel="noopener noreferrer">／スペイン編をNetflixで見る →</a></div>
     </article>
 
-    <article class="work" id="bodies">
+    <article class="work" id="bodies" data-mood="先が気になる|知的|ゾクゾク|一気見|警察捜査|連続殺人|小説原作">
       <figure class="work-fig"><img class="work-img" src="../images/guides/netflix-35-main-32-bodies.webp?v=20261013-2" alt="Bodies/ボディーズのイメージイラスト" width="1600" height="900" loading="lazy" decoding="async"></figure>
       <div class="work-info">
-        <p class="work-no">16.</p>
+        <p class="work-meta"><span class="work-no">16.</span><span class="work-genre">本格犯罪捜査・連続殺人</span></p>
         <h3 class="work-title">Bodies/ボディーズ</h3>
-        <p class="work-rating"><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span></p>
+        <p class="work-orig">Bodies</p>
         <ul class="work-facts"><li>2023</li><li>イギリス</li><li>全8話</li></ul>
+        <p class="work-rating"><span class="work-rating-l">DRAMA RADAR評価</span><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span></p>
+        <ul class="work-mood" aria-label="MOOD"><li>先が気になる</li><li>知的</li><li>ゾクゾク</li><li>一気見</li></ul>
+        <ul class="work-theme" aria-label="テーマ"><li>警察捜査</li><li>連続殺人</li><li>小説原作</li></ul>
+        <div class="work-for">
+          <p class="work-label">こんな人に</p>
+          <ul><li>タイムトラベルものが好き</li><li>複雑な構成の謎解きを楽しみたい</li><li>短いSFミステリーを探している</li></ul>
+        </div>
       </div>
       <div class="work-text">
-        <p>1890年、1941年、2023年、2053年。4つの時代のロンドンで、同じ場所に同じ遺体が発見されます。</p>
-        <p>それぞれの時代を生きる刑事が事件を追う、サイ・スペンサーのグラフィックノベル原作のSFミステリーです。</p>
+        <div class="work-block">
+          <p class="work-label">あらすじ</p>
+          <p>1890年、1941年、2023年、2053年。4つの時代のロンドンで、同じ場所に同じ遺体が発見されます。</p>
+        </div>
+        <div class="work-block work-point">
+          <p class="work-label">DRAMA RADAR注目ポイント</p>
+          <p>それぞれの時代を生きる刑事が事件を追う、サイ・スペンサーのグラフィックノベル原作のSFミステリーです。</p>
+        </div>
+        <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/81252916" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
       </div>
-      <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/81252916" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
     </article>
 
-    <article class="work" id="good-morning-ver-nica">
+    <article class="work" id="good-morning-ver-nica" data-mood="ダーク|不穏|緊張感|ヒリヒリ|連続殺人|警察捜査|小説原作">
       <figure class="work-fig"><img class="work-img" src="https://img.youtube.com/vi/yd_x_sVqp94/maxresdefault.jpg" alt="グッドモーニング、ヴェロニカの予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
       <div class="work-info">
-        <p class="work-no">17.</p>
+        <p class="work-meta"><span class="work-no">17.</span><span class="work-genre">本格犯罪捜査・連続殺人</span></p>
         <h3 class="work-title">グッドモーニング、ヴェロニカ</h3>
-        <p class="work-rating"><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span></p>
+        <p class="work-orig">Bom Dia, Verônica</p>
         <ul class="work-facts"><li>2020</li><li>ブラジル</li><li>全3シーズン</li></ul>
+        <p class="work-rating"><span class="work-rating-l">DRAMA RADAR評価</span><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span></p>
+        <ul class="work-mood" aria-label="MOOD"><li>ダーク</li><li>不穏</li><li>緊張感</li><li>ヒリヒリ</li></ul>
+        <ul class="work-theme" aria-label="テーマ"><li>連続殺人</li><li>警察捜査</li><li>小説原作</li></ul>
+        <div class="work-for">
+          <p class="work-label">こんな人に</p>
+          <ul><li>南米のサスペンスドラマに興味がある</li><li>女性が主人公の捜査ものが好き</li><li>組織の陰謀を追う物語を観たい</li></ul>
+        </div>
+        <p class="work-record"><span class="work-label-s">視聴記録</span><a href="../archive/2021.html">2021年</a></p>
       </div>
       <div class="work-text">
-        <p>サンパウロ警察の職員が女性を狙う事件を調べるうち、ある夫婦の秘密と組織的な陰謀に気づきます。</p>
+        <div class="work-block">
+          <p class="work-label">あらすじ</p>
+          <p>サンパウロ警察の職員が女性を狙う事件を調べるうち、ある夫婦の秘密と組織的な陰謀に気づきます。</p>
+        </div>
+        <div class="work-block work-point">
+          <p class="work-label">DRAMA RADAR注目ポイント</p>
+          <p>ラファエル・モントスとイラナ・カゾイが共同で執筆した小説が原作。主人公が警察組織の外で単独の調査を続ける展開が軸になります。</p>
+        </div>
         <p class="work-note">※性暴力・DVなど強い描写を含みます。</p>
+        <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/80221223" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
       </div>
-      <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/80221223" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
     </article>
 
-    <article class="work" id="mr-mercedes">
+    <article class="work" id="mr-mercedes" data-mood="ゾクゾク|緊張感|心理戦|ダーク|連続殺人|犯罪心理|警察捜査|小説原作">
       <figure class="work-fig"><img class="work-img" src="https://img.youtube.com/vi/YVN3wpkNk9s/maxresdefault.jpg" alt="ミスター・メルセデスの予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
       <div class="work-info">
-        <p class="work-no">18.</p>
+        <p class="work-meta"><span class="work-no">18.</span><span class="work-genre">本格犯罪捜査・連続殺人</span></p>
         <h3 class="work-title">ミスター・メルセデス</h3>
-        <p class="work-rating"><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span></p>
+        <p class="work-orig">Mr. Mercedes</p>
         <ul class="work-facts"><li>2017</li><li>アメリカ</li><li>全3シーズン</li></ul>
+        <p class="work-rating"><span class="work-rating-l">DRAMA RADAR評価</span><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span></p>
+        <ul class="work-mood" aria-label="MOOD"><li>ゾクゾク</li><li>緊張感</li><li>心理戦</li><li>ダーク</li></ul>
+        <ul class="work-theme" aria-label="テーマ"><li>連続殺人</li><li>犯罪心理</li><li>警察捜査</li><li>小説原作</li></ul>
+        <div class="work-for">
+          <p class="work-label">こんな人に</p>
+          <ul><li>スティーヴン・キング原作の作品が好き</li><li>犯人と刑事の対決ものが好き</li><li>退職した刑事が主人公の物語に興味がある</li></ul>
+        </div>
+        <p class="work-record"><span class="work-label-s">視聴記録</span><a href="../archive/2020.html">2020年</a></p>
       </div>
       <div class="work-text">
-        <p>群衆に車で突っ込んだ未解決の大量殺人事件の犯人と、その事件を解決できないまま退職した元刑事の対決を描きます。</p>
-        <p>スティーヴン・キングの小説が原作。</p>
+        <div class="work-block">
+          <p class="work-label">あらすじ</p>
+          <p>群衆に車で突っ込んだ未解決の大量殺人事件の犯人と、その事件を解決できないまま退職した元刑事の対決を描きます。</p>
+        </div>
+        <div class="work-block work-point">
+          <p class="work-label">DRAMA RADAR注目ポイント</p>
+          <p>スティーヴン・キングの小説が原作。</p>
+        </div>
+        <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/80172955" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
       </div>
-      <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/80172955" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
     </article>
 
-    <article class="work" id="dept-q">
+    <article class="work" id="dept-q" data-mood="重厚|知的|先が気になる|ダーク|未解決事件|警察捜査|小説原作">
       <figure class="work-fig"><img class="work-img" src="https://img.youtube.com/vi/f-434sHSCLE/maxresdefault.jpg" alt="特別捜査部Qの予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
       <div class="work-info">
-        <p class="work-no">19.</p>
+        <p class="work-meta"><span class="work-no">19.</span><span class="work-genre">本格犯罪捜査・連続殺人</span></p>
         <h3 class="work-title">特別捜査部Q</h3>
-        <p class="work-rating"><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span></p>
+        <p class="work-orig">Dept. Q</p>
         <ul class="work-facts"><li>2025</li><li>イギリス</li><li>1シーズン配信</li></ul>
+        <p class="work-rating"><span class="work-rating-l">DRAMA RADAR評価</span><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span></p>
+        <ul class="work-mood" aria-label="MOOD"><li>重厚</li><li>知的</li><li>先が気になる</li><li>ダーク</li></ul>
+        <ul class="work-theme" aria-label="テーマ"><li>未解決事件</li><li>警察捜査</li><li>小説原作</li></ul>
+        <div class="work-for">
+          <p class="work-label">こんな人に</p>
+          <ul><li>未解決事件を扱う捜査ものが好き</li><li>北欧ミステリーの原作小説に興味がある</li><li>はみ出し者のチームものが好き</li></ul>
+        </div>
       </div>
       <div class="work-text">
-        <p>エディンバラ警察に新設された未解決事件専門部署を舞台に、はみ出し者の刑事たちが過去の事件を掘り起こします。</p>
-        <p>ユッシ・エーズラ・オールスンの小説の舞台をスコットランドに移してドラマ化しています。</p>
+        <div class="work-block">
+          <p class="work-label">あらすじ</p>
+          <p>エディンバラ警察に新設された未解決事件専門部署を舞台に、はみ出し者の刑事たちが過去の事件を掘り起こします。</p>
+        </div>
+        <div class="work-block work-point">
+          <p class="work-label">DRAMA RADAR注目ポイント</p>
+          <p>ユッシ・エーズラ・オールスンの小説の舞台をスコットランドに移してドラマ化しています。</p>
+        </div>
+        <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/81487660" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
       </div>
-      <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/81487660" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
     </article>
    </div>
   </section>
@@ -696,108 +1038,207 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
       <h2 class="section-h2" id="noir-h">北欧・欧州ノワール<span class="section-count">7作品</span></h2>
       <p class="section-lead">冷たい土地、閉鎖的な町、長く隠されてきた秘密。北欧を中心とした犯罪ドラマを選びました。</p>
     </div>
-    <article class="work" id="the-chestnut-man">
+    <article class="work" id="the-chestnut-man" data-mood="北欧ノワール|ダーク|緊張感|先が気になる|連続殺人|警察捜査|小説原作">
       <figure class="work-fig"><img class="work-img" src="../images/guides/netflix-35-main-34-the-chestnut-man.webp?v=20261013-2" alt="チェスナットマンのイメージイラスト" width="1600" height="900" loading="lazy" decoding="async"></figure>
       <div class="work-info">
-        <p class="work-no">20.</p>
+        <p class="work-meta"><span class="work-no">20.</span><span class="work-genre">北欧・欧州ノワール</span></p>
         <h3 class="work-title">チェスナットマン</h3>
-        <p class="work-rating"><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span></p>
+        <p class="work-orig">Kastanjemanden</p>
         <ul class="work-facts"><li>2021</li><li>デンマーク</li><li>2シーズン配信</li></ul>
+        <p class="work-rating"><span class="work-rating-l">DRAMA RADAR評価</span><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span></p>
+        <ul class="work-mood" aria-label="MOOD"><li>北欧ノワール</li><li>ダーク</li><li>緊張感</li><li>先が気になる</li></ul>
+        <ul class="work-theme" aria-label="テーマ"><li>連続殺人</li><li>警察捜査</li><li>小説原作</li></ul>
+        <div class="work-for">
+          <p class="work-label">こんな人に</p>
+          <ul><li>北欧ノワールが好き</li><li>連続殺人事件の謎解きを楽しみたい</li><li>重厚で不穏なサスペンスが好き</li></ul>
+        </div>
+        <p class="work-record"><span class="work-label-s">視聴記録</span><a href="../archive/2021.html">2021年</a></p>
       </div>
       <div class="work-text">
-        <p>秋のコペンハーゲンで、女性の遺体のそばに栗で作られた人形が残される事件が発生。2人の刑事が捜査を進めます。</p>
-        <p>北欧ミステリーらしい冷たく張り詰めた映像と、じわじわと迫る不気味な世界観が魅力。事件現場に残された栗の人形というモチーフも印象的です。</p>
+        <div class="work-block">
+          <p class="work-label">あらすじ</p>
+          <p>秋のコペンハーゲンで、女性の遺体のそばに栗で作られた人形が残される事件が発生。2人の刑事が捜査を進めます。</p>
+        </div>
+        <div class="work-block work-point">
+          <p class="work-label">DRAMA RADAR注目ポイント</p>
+          <p>北欧ミステリーらしい冷たく張り詰めた映像と、じわじわと迫る不気味な世界観が魅力。事件現場に残された栗の人形というモチーフも印象的です。</p>
+        </div>
+        <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/81039388" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
       </div>
-      <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/81039388" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
     </article>
 
-    <article class="work" id="blood-sacrifice">
+    <article class="work" id="blood-sacrifice" data-mood="北欧ノワール|ダーク|重厚|緊張感|連続殺人|警察捜査">
       <figure class="work-fig"><img class="work-img" src="../img/blood-sacrifice.jpg" alt="ブラッド・サクリファイスの作品画像" width="1653" height="952" loading="lazy" decoding="async"></figure>
       <div class="work-info">
-        <p class="work-no">21.</p>
+        <p class="work-meta"><span class="work-no">21.</span><span class="work-genre">北欧・欧州ノワール</span></p>
         <h3 class="work-title">ブラッド・サクリファイス</h3>
-        <p class="work-rating"><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中5"><span class="on">★★★★★</span><span class="off"></span></span></p>
         <ul class="work-facts"><li>2026</li><li>スウェーデン</li><li>全5話</li></ul>
+        <p class="work-rating"><span class="work-rating-l">DRAMA RADAR評価</span><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中5"><span class="on">★★★★★</span><span class="off"></span></span></p>
+        <ul class="work-mood" aria-label="MOOD"><li>北欧ノワール</li><li>ダーク</li><li>重厚</li><li>緊張感</li></ul>
+        <ul class="work-theme" aria-label="テーマ"><li>連続殺人</li><li>警察捜査</li></ul>
+        <div class="work-for">
+          <p class="work-label">こんな人に</p>
+          <ul><li>北欧ノワールが好き</li><li>親子の関係を軸にした捜査ものに興味がある</li><li>全5話の短いシリーズを探している</li></ul>
+        </div>
       </div>
       <div class="work-text">
-        <p>警察官2人が殺害される事件を、刑事が疎遠になっていた元刑事の父親とともに追います。</p>
-        <p>無駄がなく最後まで先の気になる展開が着実に訪れる、丁寧なストーリー。親子の軋轢、社会へのフラストレーションなど事件を通して考えさせられる重厚さもある。</p>
+        <div class="work-block">
+          <p class="work-label">あらすじ</p>
+          <p>警察官2人が殺害される事件を、刑事が疎遠になっていた元刑事の父親とともに追います。</p>
+        </div>
+        <div class="work-block work-point">
+          <p class="work-label">DRAMA RADAR注目ポイント</p>
+          <p>無駄がなく最後まで先の気になる展開が着実に訪れる、丁寧なストーリー。親子の軋轢、社会へのフラストレーションなど事件を通して考えさせられる重厚さもある。</p>
+        </div>
+        <div class="work-block work-memo">
+          <p class="work-label">管理人の視聴メモ</p>
+          <p>事件に絡め取られていく主人公たちなど、上質なサスペンスに必須の要素をしっかりまとめている。きれいで質の高いカメラワークや音楽も見やすく説得力があった。</p>
+          <p class="work-src">出典：2026年8〜9月配信｜気になる海外ドラマ7選「管理人レビュー」より抜粋</p>
+        </div>
+        <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/81768820" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
       </div>
-      <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/81768820" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
     </article>
 
-    <article class="work" id="bitter-daisies">
+    <article class="work" id="bitter-daisies" data-mood="北欧ノワール|不穏|ダーク|先が気になる|警察捜査|閉鎖的な地域社会">
       <figure class="work-fig"><img class="work-img" src="https://img.youtube.com/vi/HbrnRO4IOSQ/maxresdefault.jpg" alt="ビター・デイジーの予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
       <div class="work-info">
-        <p class="work-no">22.</p>
+        <p class="work-meta"><span class="work-no">22.</span><span class="work-genre">北欧・欧州ノワール</span></p>
         <h3 class="work-title">ビター・デイジー</h3>
-        <p class="work-rating"><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span></p>
+        <p class="work-orig">O sabor das margaridas</p>
         <ul class="work-facts"><li>2018</li><li>スペイン</li><li>全2シーズン</li></ul>
+        <p class="work-rating"><span class="work-rating-l">DRAMA RADAR評価</span><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span></p>
+        <ul class="work-mood" aria-label="MOOD"><li>北欧ノワール</li><li>不穏</li><li>ダーク</li><li>先が気になる</li></ul>
+        <ul class="work-theme" aria-label="テーマ"><li>警察捜査</li><li>閉鎖的な地域社会</li></ul>
+        <div class="work-for">
+          <p class="work-label">こんな人に</p>
+          <ul><li>小さな町を舞台にした失踪ミステリーが好き</li><li>スペイン・ガリシア地方の作品に興味がある</li><li>よそ者の捜査官が主人公の物語を観たい</li></ul>
+        </div>
+        <p class="work-record"><span class="work-label-s">視聴記録</span><a href="../archive/2019.html">2019年</a>・<a href="../archive/2021.html">2021年</a></p>
       </div>
       <div class="work-text">
-        <p>スペイン北西部ガリシア地方の小さな町で少女が失踪。外からやってきた女性捜査官が町に潜む秘密を探ります。</p>
+        <div class="work-block">
+          <p class="work-label">あらすじ</p>
+          <p>スペイン北西部ガリシア地方の小さな町で少女が失踪。外からやってきた女性捜査官が町に潜む秘密を探ります。</p>
+        </div>
+        <div class="work-block work-point">
+          <p class="work-label">DRAMA RADAR注目ポイント</p>
+          <p>ガリシア語で制作されたスペインのシリーズ。閉鎖的な町の人間関係と、外から来た捜査官との距離が物語の軸になります。</p>
+        </div>
+        <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/80992232" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
       </div>
-      <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/80992232" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
     </article>
 
-    <article class="work" id="detective-hole">
+    <article class="work" id="detective-hole" data-mood="北欧ノワール|ダーク|重厚|緊張感|連続殺人|警察捜査|小説原作">
       <figure class="work-fig"><img class="work-img" src="https://img.youtube.com/vi/QozBsgrEjnE/maxresdefault.jpg" alt="刑事ハリー・ホーレの予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
       <div class="work-info">
-        <p class="work-no">23.</p>
+        <p class="work-meta"><span class="work-no">23.</span><span class="work-genre">北欧・欧州ノワール</span></p>
         <h3 class="work-title">刑事ハリー・ホーレ</h3>
-        <p class="work-rating"><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span></p>
+        <p class="work-orig">Jo Nesbøs Harry Hole</p>
         <ul class="work-facts"><li>2026</li><li>ノルウェー</li><li>1シーズン配信</li></ul>
+        <p class="work-rating"><span class="work-rating-l">DRAMA RADAR評価</span><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span></p>
+        <ul class="work-mood" aria-label="MOOD"><li>北欧ノワール</li><li>ダーク</li><li>重厚</li><li>緊張感</li></ul>
+        <ul class="work-theme" aria-label="テーマ"><li>連続殺人</li><li>警察捜査</li><li>小説原作</li></ul>
+        <div class="work-for">
+          <p class="work-label">こんな人に</p>
+          <ul><li>ジョー・ネスボの小説が好き</li><li>北欧の警察小説のドラマ化に興味がある</li><li>連続殺人と警察内部の腐敗を描く作品を観たい</li></ul>
+        </div>
       </div>
       <div class="work-text">
-        <p>オスロで起きる儀式めいた連続殺人と警察内部の腐敗を、刑事ハリー・ホーレが追います。</p>
-        <p>ジョー・ネスボの人気小説シリーズをノルウェーでドラマ化した作品です。</p>
+        <div class="work-block">
+          <p class="work-label">あらすじ</p>
+          <p>オスロで起きる儀式めいた連続殺人と警察内部の腐敗を、刑事ハリー・ホーレが追います。</p>
+        </div>
+        <div class="work-block work-point">
+          <p class="work-label">DRAMA RADAR注目ポイント</p>
+          <p>ジョー・ネスボの人気小説シリーズをノルウェーでドラマ化した作品です。</p>
+        </div>
+        <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/81610327" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
       </div>
-      <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/81610327" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
     </article>
 
-    <article class="work" id="bordertown">
+    <article class="work" id="bordertown" data-mood="北欧ノワール|ダーク|不穏|先が気になる|警察捜査|閉鎖的な地域社会">
       <figure class="work-fig"><img class="work-img" src="https://img.youtube.com/vi/eqe8qOn7PPU/maxresdefault.jpg" alt="ボーダータウン 犯罪が眠る街の予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
       <div class="work-info">
-        <p class="work-no">24.</p>
+        <p class="work-meta"><span class="work-no">24.</span><span class="work-genre">北欧・欧州ノワール</span></p>
         <h3 class="work-title">ボーダータウン 犯罪が眠る街</h3>
-        <p class="work-rating"><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span></p>
+        <p class="work-orig">Sorjonen</p>
         <ul class="work-facts"><li>2016</li><li>フィンランド</li><li>全3シーズン</li></ul>
+        <p class="work-rating"><span class="work-rating-l">DRAMA RADAR評価</span><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span></p>
+        <ul class="work-mood" aria-label="MOOD"><li>北欧ノワール</li><li>ダーク</li><li>不穏</li><li>先が気になる</li></ul>
+        <ul class="work-theme" aria-label="テーマ"><li>警察捜査</li><li>閉鎖的な地域社会</li></ul>
+        <div class="work-for">
+          <p class="work-label">こんな人に</p>
+          <ul><li>北欧の刑事ドラマが好き</li><li>地方都市を舞台にした事件ものに興味がある</li><li>静かなトーンのサスペンスを探している</li></ul>
+        </div>
+        <p class="work-record"><span class="work-label-s">視聴記録</span><a href="../archive/2018.html">2018年</a>・<a href="../archive/2019.html">2019年</a>・<a href="../archive/2020.html">2020年</a></p>
       </div>
       <div class="work-text">
-        <p>家族との時間を求めてロシア国境近くの地方都市へ移った刑事ソリヨネンが、町で起きる事件を追います。</p>
-        <p>終始落ち着いた雰囲気で進む北欧サスペンス。彩度を落とした映像や美しい街並みのカットも印象的です。</p>
+        <div class="work-block">
+          <p class="work-label">あらすじ</p>
+          <p>家族との時間を求めてロシア国境近くの地方都市へ移った刑事ソリヨネンが、町で起きる事件を追います。</p>
+        </div>
+        <div class="work-block work-point">
+          <p class="work-label">DRAMA RADAR注目ポイント</p>
+          <p>終始落ち着いた雰囲気で進む北欧サスペンス。彩度を落とした映像や美しい街並みのカットも印象的です。</p>
+        </div>
+        <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/80145143" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
       </div>
-      <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/80145143" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
     </article>
 
-    <article class="work" id="the-glass-dome">
+    <article class="work" id="the-glass-dome" data-mood="北欧ノワール|不穏|緊張感|心理戦|犯罪心理|閉鎖的な地域社会">
       <figure class="work-fig"><img class="work-img" src="https://img.youtube.com/vi/dcc5kj9jp3c/maxresdefault.jpg" alt="ガラスドームの予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
       <div class="work-info">
-        <p class="work-no">25.</p>
+        <p class="work-meta"><span class="work-no">25.</span><span class="work-genre">北欧・欧州ノワール</span></p>
         <h3 class="work-title">ガラスドーム</h3>
-        <p class="work-rating"><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span></p>
+        <p class="work-orig">Glaskupan</p>
         <ul class="work-facts"><li>2025</li><li>スウェーデン</li><li>リミテッドシリーズ</li></ul>
+        <p class="work-rating"><span class="work-rating-l">DRAMA RADAR評価</span><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span></p>
+        <ul class="work-mood" aria-label="MOOD"><li>北欧ノワール</li><li>不穏</li><li>緊張感</li><li>心理戦</li></ul>
+        <ul class="work-theme" aria-label="テーマ"><li>犯罪心理</li><li>閉鎖的な地域社会</li></ul>
+        <div class="work-for">
+          <p class="work-label">こんな人に</p>
+          <ul><li>カミラ・レックバリの作品に興味がある</li><li>失踪事件を扱う北欧ミステリーが好き</li><li>主人公の過去が絡む物語を観たい</li></ul>
+        </div>
       </div>
       <div class="work-text">
-        <p>友人の娘の失踪をきっかけに、自身も幼いころ誘拐された経験を持つ犯罪心理学者が故郷の町で捜索に加わります。</p>
-        <p>カミラ・レックバリが原案を手がけています。</p>
+        <div class="work-block">
+          <p class="work-label">あらすじ</p>
+          <p>友人の娘の失踪をきっかけに、自身も幼いころ誘拐された経験を持つ犯罪心理学者が故郷の町で捜索に加わります。</p>
+        </div>
+        <div class="work-block work-point">
+          <p class="work-label">DRAMA RADAR注目ポイント</p>
+          <p>カミラ・レックバリが原案を手がけています。</p>
+        </div>
+        <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/81622643" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
       </div>
-      <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/81622643" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
     </article>
 
-    <article class="work" id="copenhagen-cowboy">
+    <article class="work" id="copenhagen-cowboy" data-mood="スタイリッシュ|ダーク|奇天烈|不穏|組織犯罪|裏社会|復讐">
       <figure class="work-fig"><img class="work-img" src="https://img.youtube.com/vi/3KBA_8tyI7U/maxresdefault.jpg" alt="コペンハーゲン・カウボーイの予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
       <div class="work-info">
-        <p class="work-no">26.</p>
+        <p class="work-meta"><span class="work-no">26.</span><span class="work-genre">北欧・欧州ノワール</span></p>
         <h3 class="work-title">コペンハーゲン・カウボーイ</h3>
-        <p class="work-rating"><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span></p>
+        <p class="work-orig">Copenhagen Cowboy</p>
         <ul class="work-facts"><li>2023</li><li>デンマーク</li><li>リミテッドシリーズ</li></ul>
+        <p class="work-rating"><span class="work-rating-l">DRAMA RADAR評価</span><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span></p>
+        <ul class="work-mood" aria-label="MOOD"><li>スタイリッシュ</li><li>ダーク</li><li>奇天烈</li><li>不穏</li></ul>
+        <ul class="work-theme" aria-label="テーマ"><li>組織犯罪</li><li>裏社会</li><li>復讐</li></ul>
+        <div class="work-for">
+          <p class="work-label">こんな人に</p>
+          <ul><li>ニコラス・ウィンディング・レフン監督の作品が好き</li><li>ネオンを多用した映像の作品に興味がある</li><li>超常的な要素を含む犯罪ドラマを観たい</li></ul>
+        </div>
       </div>
       <div class="work-text">
-        <p>特殊な力を持つとされ、人々に利用されてきた女性ミウが、コペンハーゲンの裏社会を渡り歩きながら復讐へ向かいます。</p>
-        <p>『ドライヴ』のニコラス・ウィンディング・レフンが監督。ネオンを多用した映像と、超常的な要素を含む作品です。</p>
+        <div class="work-block">
+          <p class="work-label">あらすじ</p>
+          <p>特殊な力を持つとされ、人々に利用されてきた女性ミウが、コペンハーゲンの裏社会を渡り歩きながら復讐へ向かいます。</p>
+        </div>
+        <div class="work-block work-point">
+          <p class="work-label">DRAMA RADAR注目ポイント</p>
+          <p>『ドライヴ』のニコラス・ウィンディング・レフンが監督。ネオンを多用した映像と、超常的な要素を含む作品です。</p>
+        </div>
+        <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/81402987" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
       </div>
-      <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/81402987" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
     </article>
    </div>
   </section>
@@ -809,141 +1250,268 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
       <h2 class="section-h2" id="psychological-h">心理サスペンス・ミステリー<span class="section-count">9作品</span></h2>
       <p class="section-lead">事件の「犯人」だけではなく、動機、記憶、秘密、人間関係をたどっていく作品を中心に選びました。</p>
     </div>
-    <article class="work" id="13-reasons-why">
+    <article class="work" id="13-reasons-why" data-mood="ダーク|青春|社会派|先が気になる|犯罪心理|小説原作">
       <figure class="work-fig"><img class="work-img" src="../images/guides/netflix-35-main-07-13-reasons-why.webp?v=20261013-2" alt="13の理由のイメージイラスト" width="1600" height="900" loading="lazy" decoding="async"></figure>
       <div class="work-info">
-        <p class="work-no">27.</p>
+        <p class="work-meta"><span class="work-no">27.</span><span class="work-genre">心理サスペンス・ミステリー</span></p>
         <h3 class="work-title">13の理由</h3>
-        <p class="work-rating"><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中5"><span class="on">★★★★★</span><span class="off"></span></span></p>
+        <p class="work-orig">13 Reasons Why</p>
         <ul class="work-facts"><li>2017</li><li>アメリカ</li><li>全4シーズン</li></ul>
+        <p class="work-rating"><span class="work-rating-l">DRAMA RADAR評価</span><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中5"><span class="on">★★★★★</span><span class="off"></span></span></p>
+        <ul class="work-mood" aria-label="MOOD"><li>ダーク</li><li>青春</li><li>社会派</li><li>先が気になる</li></ul>
+        <ul class="work-theme" aria-label="テーマ"><li>犯罪心理</li><li>小説原作</li></ul>
+        <div class="work-for">
+          <p class="work-label">こんな人に</p>
+          <ul><li>重いテーマの青春ドラマを観たい</li><li>登場人物の心理を深く考えたい</li><li>社会問題を扱う作品が好き</li></ul>
+        </div>
+        <p class="work-record"><span class="work-label-s">視聴記録</span><a href="../archive/2017.html">2017年</a>（年間BEST）</p>
       </div>
       <div class="work-text">
-        <p>高校生ハンナが死後に残した13本のカセットテープ。そこには、自ら命を絶つまでに何があったのかが録音されていました。</p>
-        <p>一人の少女の死をめぐって、周囲の人間が何を知り、何を見過ごしていたのかが少しずつ明らかになる構成。特にシーズン1は、テープを軸に過去と現在を行き来する物語の組み立てが印象的です。</p>
+        <div class="work-block">
+          <p class="work-label">あらすじ</p>
+          <p>高校生ハンナが死後に残した13本のカセットテープ。そこには、自ら命を絶つまでに何があったのかが録音されていました。</p>
+        </div>
+        <div class="work-block work-point">
+          <p class="work-label">DRAMA RADAR注目ポイント</p>
+          <p>一人の少女の死をめぐって、周囲の人間が何を知り、何を見過ごしていたのかが少しずつ明らかになる構成。特にシーズン1は、テープを軸に過去と現在を行き来する物語の組み立てが印象的です。</p>
+        </div>
+        <div class="work-block work-memo">
+          <p class="work-label">管理人の視聴メモ</p>
+          <p>扱う題材は非常に重く、気軽におすすめできる作品ではありませんが、学校という閉じた社会で起こる問題を正面から描いています。脚本・演出担当が現役学生かと思えるぐらい、学生生活のあの独特の空気感を見事に表現しています。構図やルックも綺麗です。</p>
+          <p class="work-src">出典：Netflix 35選「DRAMA RADAR注目ポイント」より抜粋</p>
+        </div>
         <p class="work-note">※自殺・性暴力など重い描写を含みます。</p>
+        <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/80117470" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
       </div>
-      <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/80117470" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
     </article>
 
-    <article class="work" id="the-sinner">
+    <article class="work" id="the-sinner" data-mood="ダーク|ドキドキ|先が気になる|ゾクゾク|犯罪心理">
       <figure class="work-fig"><img class="work-img" src="../images/guides/netflix-35-main-17-the-sinner.webp?v=20261013-2" alt="The Sinner －隠された理由－のイメージイラスト" width="1600" height="900" loading="lazy" decoding="async"></figure>
       <div class="work-info">
-        <p class="work-no">28.</p>
+        <p class="work-meta"><span class="work-no">28.</span><span class="work-genre">心理サスペンス・ミステリー</span></p>
         <h3 class="work-title">The Sinner －隠された理由－</h3>
-        <p class="work-rating"><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span></p>
+        <p class="work-orig">The Sinner</p>
         <ul class="work-facts"><li>2017</li><li>アメリカ</li><li>全4シーズン</li></ul>
+        <p class="work-rating"><span class="work-rating-l">DRAMA RADAR評価</span><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span></p>
+        <ul class="work-mood" aria-label="MOOD"><li>ダーク</li><li>ドキドキ</li><li>先が気になる</li><li>ゾクゾク</li></ul>
+        <ul class="work-theme" aria-label="テーマ"><li>犯罪心理</li></ul>
+        <div class="work-for">
+          <p class="work-label">こんな人に</p>
+          <ul><li>動機を追う心理ミステリーが好き</li><li>過去の秘密が明らかになる展開が好き</li><li>1シーズンで区切りのつく作品を観たい</li></ul>
+        </div>
+        <p class="work-record"><span class="work-label-s">視聴記録</span><a href="../archive/2017.html">2017年</a>・<a href="../archive/2018.html">2018年</a>・<a href="../archive/2020.html">2020年</a>・<a href="../archive/2022.html">2022年</a></p>
       </div>
       <div class="work-text">
-        <p>「誰が犯人なのか」ではなく、「なぜその罪を犯したのか」を刑事アンブローズが探っていくアンソロジー。</p>
-        <p>主人公自身にも分からない過去の出来事が少しずつ明らかになり、観る側の印象も変わっていく構成が面白い作品です。</p>
+        <div class="work-block">
+          <p class="work-label">あらすじ</p>
+          <p>「誰が犯人なのか」ではなく、「なぜその罪を犯したのか」を刑事アンブローズが探っていくアンソロジー。</p>
+        </div>
+        <div class="work-block work-point">
+          <p class="work-label">DRAMA RADAR注目ポイント</p>
+          <p>主人公自身にも分からない過去の出来事が少しずつ明らかになり、観る側の印象も変わっていく構成が面白い作品です。</p>
+        </div>
+        <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/80175802" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
       </div>
-      <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/80175802" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
     </article>
 
-    <article class="work" id="ripley">
+    <article class="work" id="ripley" data-mood="スタイリッシュ|心理戦|不穏|没入感|犯罪心理|小説原作">
       <figure class="work-fig"><img class="work-img" src="https://img.youtube.com/vi/0ri2biYLeaI/maxresdefault.jpg" alt="リプリーの予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
       <div class="work-info">
-        <p class="work-no">29.</p>
+        <p class="work-meta"><span class="work-no">29.</span><span class="work-genre">心理サスペンス・ミステリー</span></p>
         <h3 class="work-title">リプリー</h3>
-        <p class="work-rating"><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span></p>
+        <p class="work-orig">Ripley</p>
         <ul class="work-facts"><li>2024</li><li>アメリカ</li><li>リミテッドシリーズ</li></ul>
+        <p class="work-rating"><span class="work-rating-l">DRAMA RADAR評価</span><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span></p>
+        <ul class="work-mood" aria-label="MOOD"><li>スタイリッシュ</li><li>心理戦</li><li>不穏</li><li>没入感</li></ul>
+        <ul class="work-theme" aria-label="テーマ"><li>犯罪心理</li><li>小説原作</li></ul>
+        <div class="work-for">
+          <p class="work-label">こんな人に</p>
+          <ul><li>パトリシア・ハイスミスの小説が好き</li><li>モノクロ映像の作品に興味がある</li><li>詐欺師が主人公の心理サスペンスを観たい</li></ul>
+        </div>
       </div>
       <div class="work-text">
-        <p>1960年代のイタリアを舞台に、詐欺師トム・リプリーが富豪の息子に近づき、富と特権を得るため嘘を重ねていきます。</p>
-        <p>パトリシア・ハイスミスの小説『太陽がいっぱい』が原作。全編モノクロで撮影され、スティーヴン・ザイリアンが監督・脚本を務めます。</p>
+        <div class="work-block">
+          <p class="work-label">あらすじ</p>
+          <p>1960年代のイタリアを舞台に、詐欺師トム・リプリーが富豪の息子に近づき、富と特権を得るため嘘を重ねていきます。</p>
+        </div>
+        <div class="work-block work-point">
+          <p class="work-label">DRAMA RADAR注目ポイント</p>
+          <p>パトリシア・ハイスミスの小説『太陽がいっぱい』が原作。全編モノクロで撮影され、スティーヴン・ザイリアンが監督・脚本を務めます。</p>
+        </div>
+        <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/81678765" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
       </div>
-      <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/81678765" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
     </article>
 
-    <article class="work" id="the-innocent">
+    <article class="work" id="the-innocent" data-mood="先が気になる|不穏|心理戦|犯罪心理|小説原作">
       <figure class="work-fig"><img class="work-img" src="https://img.youtube.com/vi/FoYWQ3hC5jo/maxresdefault.jpg" alt="イノセントの予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
       <div class="work-info">
-        <p class="work-no">30.</p>
+        <p class="work-meta"><span class="work-no">30.</span><span class="work-genre">心理サスペンス・ミステリー</span></p>
         <h3 class="work-title">イノセント</h3>
-        <p class="work-rating"><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span></p>
+        <p class="work-orig">El inocente</p>
         <ul class="work-facts"><li>2021</li><li>スペイン</li><li>リミテッドシリーズ</li></ul>
+        <p class="work-rating"><span class="work-rating-l">DRAMA RADAR評価</span><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span></p>
+        <ul class="work-mood" aria-label="MOOD"><li>先が気になる</li><li>不穏</li><li>心理戦</li></ul>
+        <ul class="work-theme" aria-label="テーマ"><li>犯罪心理</li><li>小説原作</li></ul>
+        <div class="work-for">
+          <p class="work-label">こんな人に</p>
+          <ul><li>ハーラン・コーベン原作の作品が好き</li><li>時間軸が入れ替わる構成のミステリーに興味がある</li><li>スペインのサスペンスを観たい</li></ul>
+        </div>
+        <p class="work-record"><span class="work-label-s">視聴記録</span><a href="../archive/2021.html">2021年</a></p>
       </div>
       <div class="work-text">
-        <p>過失で人を死なせ服役した男が、出所後に築いた生活を一本の電話によって再び揺さぶられます。</p>
-        <p>ハーラン・コーベンの小説をスペインでドラマ化。視点人物や時間軸を切り替えながら物語が進みます。</p>
+        <div class="work-block">
+          <p class="work-label">あらすじ</p>
+          <p>過失で人を死なせ服役した男が、出所後に築いた生活を一本の電話によって再び揺さぶられます。</p>
+        </div>
+        <div class="work-block work-point">
+          <p class="work-label">DRAMA RADAR注目ポイント</p>
+          <p>ハーラン・コーベンの小説をスペインでドラマ化。視点人物や時間軸を切り替えながら物語が進みます。</p>
+        </div>
+        <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/81036936" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
       </div>
-      <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/81036936" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
     </article>
 
-    <article class="work" id="safe">
+    <article class="work" id="safe" data-mood="先が気になる|一気見|不穏|心理戦|小説原作">
       <figure class="work-fig"><img class="work-img" src="../images/guides/netflix-35-main-25-safe.webp?v=20261013-2" alt="SAFE 埋もれた秘密のイメージイラスト" width="1600" height="900" loading="lazy" decoding="async"></figure>
       <div class="work-info">
-        <p class="work-no">31.</p>
+        <p class="work-meta"><span class="work-no">31.</span><span class="work-genre">心理サスペンス・ミステリー</span></p>
         <h3 class="work-title">SAFE 埋もれた秘密</h3>
-        <p class="work-rating"><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span></p>
+        <p class="work-orig">Safe</p>
         <ul class="work-facts"><li>2018</li><li>イギリス</li><li>リミテッドシリーズ</li></ul>
+        <p class="work-rating"><span class="work-rating-l">DRAMA RADAR評価</span><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span></p>
+        <ul class="work-mood" aria-label="MOOD"><li>先が気になる</li><li>一気見</li><li>不穏</li><li>心理戦</li></ul>
+        <ul class="work-theme" aria-label="テーマ"><li>小説原作</li></ul>
+        <div class="work-for">
+          <p class="work-label">こんな人に</p>
+          <ul><li>失踪事件を扱うミステリーが好き</li><li>秘密が次々に明らかになる展開が好き</li><li>短いシリーズを一気見したい</li></ul>
+        </div>
+        <p class="work-record"><span class="work-label-s">視聴記録</span><a href="../archive/2018.html">2018年</a></p>
       </div>
       <div class="work-text">
-        <p>高級住宅街で暮らす外科医の16歳の娘が失踪。娘を捜す父親が、隣人や友人の秘密に行き当たります。</p>
-        <p>ハーラン・コーベンが原案を手がけたミステリーです。</p>
+        <div class="work-block">
+          <p class="work-label">あらすじ</p>
+          <p>高級住宅街で暮らす外科医の16歳の娘が失踪。娘を捜す父親が、隣人や友人の秘密に行き当たります。</p>
+        </div>
+        <div class="work-block work-point">
+          <p class="work-label">DRAMA RADAR注目ポイント</p>
+          <p>ハーラン・コーベンが原案を手がけたミステリーです。</p>
+        </div>
+        <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/80201500" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
       </div>
-      <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/80201500" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
     </article>
 
-    <article class="work" id="clickbait">
+    <article class="work" id="clickbait" data-mood="先が気になる|ドキドキ|心理戦|犯罪心理">
       <figure class="work-fig"><img class="work-img" src="https://img.youtube.com/vi/JZJo0BFZDQ8/maxresdefault.jpg" alt="クリックベイトの予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
       <div class="work-info">
-        <p class="work-no">32.</p>
+        <p class="work-meta"><span class="work-no">32.</span><span class="work-genre">心理サスペンス・ミステリー</span></p>
         <h3 class="work-title">クリックベイト</h3>
-        <p class="work-rating"><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span></p>
+        <p class="work-orig">Clickbait</p>
         <ul class="work-facts"><li>2021</li><li>アメリカ</li><li>全8話</li></ul>
+        <p class="work-rating"><span class="work-rating-l">DRAMA RADAR評価</span><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span></p>
+        <ul class="work-mood" aria-label="MOOD"><li>先が気になる</li><li>ドキドキ</li><li>心理戦</li></ul>
+        <ul class="work-theme" aria-label="テーマ"><li>犯罪心理</li></ul>
+        <div class="work-for">
+          <p class="work-label">こんな人に</p>
+          <ul><li>ネット社会を題材にしたサスペンスが好き</li><li>視点が切り替わる構成のミステリーに興味がある</li><li>全8話で完結する作品を探している</li></ul>
+        </div>
+        <p class="work-record"><span class="work-label-s">視聴記録</span><a href="../archive/2021.html">2021年</a></p>
       </div>
       <div class="work-text">
-        <p>誘拐された男性の映像がネットへ投稿され、家族が事件の真相を追います。</p>
-        <p>妹、妻、刑事、記者など、各話で視点人物を替えながら別の角度から事件を描く構成です。</p>
+        <div class="work-block">
+          <p class="work-label">あらすじ</p>
+          <p>誘拐された男性の映像がネットへ投稿され、家族が事件の真相を追います。</p>
+        </div>
+        <div class="work-block work-point">
+          <p class="work-label">DRAMA RADAR注目ポイント</p>
+          <p>妹、妻、刑事、記者など、各話で視点人物を替えながら別の角度から事件を描く構成です。</p>
+        </div>
+        <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/80991754" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
       </div>
-      <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/80991754" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
     </article>
 
-    <article class="work" id="the-watcher">
+    <article class="work" id="the-watcher" data-mood="不穏|ゾクゾク|心理戦|先が気になる|実話ベース">
       <figure class="work-fig"><img class="work-img" src="https://img.youtube.com/vi/3DRZZCVzx4U/maxresdefault.jpg" alt="ザ・ウォッチャーの予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
       <div class="work-info">
-        <p class="work-no">33.</p>
+        <p class="work-meta"><span class="work-no">33.</span><span class="work-genre">心理サスペンス・ミステリー</span></p>
         <h3 class="work-title">ザ・ウォッチャー</h3>
-        <p class="work-rating"><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span></p>
+        <p class="work-orig">The Watcher</p>
         <ul class="work-facts"><li>2022</li><li>アメリカ</li><li>1シーズン配信</li></ul>
+        <p class="work-rating"><span class="work-rating-l">DRAMA RADAR評価</span><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span></p>
+        <ul class="work-mood" aria-label="MOOD"><li>不穏</li><li>ゾクゾク</li><li>心理戦</li><li>先が気になる</li></ul>
+        <ul class="work-theme" aria-label="テーマ"><li>実話ベース</li></ul>
+        <div class="work-for">
+          <p class="work-label">こんな人に</p>
+          <ul><li>実話をもとにしたサスペンスに興味がある</li><li>家や隣人をめぐる不穏な物語が好き</li><li>ライアン・マーフィー制作の作品を観たい</li></ul>
+        </div>
       </div>
       <div class="work-text">
-        <p>郊外に家を購入した一家に、「ウォッチャー」を名乗る人物から脅迫の手紙が届きます。</p>
-        <p>ニュージャージー州で実際に起きた事件をもとに、ライアン・マーフィーらが制作しました。</p>
+        <div class="work-block">
+          <p class="work-label">あらすじ</p>
+          <p>郊外に家を購入した一家に、「ウォッチャー」を名乗る人物から脅迫の手紙が届きます。</p>
+        </div>
+        <div class="work-block work-point">
+          <p class="work-label">DRAMA RADAR注目ポイント</p>
+          <p>ニュージャージー州で実際に起きた事件をもとに、ライアン・マーフィーらが制作しました。</p>
+        </div>
+        <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/81380441" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
       </div>
-      <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/81380441" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
     </article>
 
-    <article class="work" id="baby-reindeer">
+    <article class="work" id="baby-reindeer" data-mood="奇天烈|ヒリヒリ|ダーク|不穏|犯罪心理|実話ベース">
       <figure class="work-fig"><img class="work-img" src="../images/guides/netflix-35-main-29-baby-reindeer.webp?v=20261013-2" alt="私のトナカイちゃんのイメージイラスト" width="1600" height="900" loading="lazy" decoding="async"></figure>
       <div class="work-info">
-        <p class="work-no">34.</p>
+        <p class="work-meta"><span class="work-no">34.</span><span class="work-genre">心理サスペンス・ミステリー</span></p>
         <h3 class="work-title">私のトナカイちゃん</h3>
-        <p class="work-rating"><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span></p>
+        <p class="work-orig">Baby Reindeer</p>
         <ul class="work-facts"><li>2024</li><li>イギリス</li><li>リミテッドシリーズ</li></ul>
+        <p class="work-rating"><span class="work-rating-l">DRAMA RADAR評価</span><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span></p>
+        <ul class="work-mood" aria-label="MOOD"><li>奇天烈</li><li>ヒリヒリ</li><li>ダーク</li><li>不穏</li></ul>
+        <ul class="work-theme" aria-label="テーマ"><li>犯罪心理</li><li>実話ベース</li></ul>
+        <div class="work-for">
+          <p class="work-label">こんな人に</p>
+          <ul><li>複雑な心理ドラマが好き</li><li>実体験をもとにした作品に興味がある</li><li>重く独特な作品を観たい</li></ul>
+        </div>
       </div>
       <div class="work-text">
-        <p>売れないコメディアンが、ちょっとした親切をきっかけに女性からストーカー被害を受けます。</p>
-        <p>作者・主演のリチャード・ガッド自身の体験をもとにした作品。被害者である主人公自身の弱さや矛盾にも踏み込み、人間の心理を簡単には割り切れない形で描いています。</p>
+        <div class="work-block">
+          <p class="work-label">あらすじ</p>
+          <p>売れないコメディアンが、ちょっとした親切をきっかけに女性からストーカー被害を受けます。</p>
+        </div>
+        <div class="work-block work-point">
+          <p class="work-label">DRAMA RADAR注目ポイント</p>
+          <p>作者・主演のリチャード・ガッド自身の体験をもとにした作品。被害者である主人公自身の弱さや矛盾にも踏み込み、人間の心理を簡単には割り切れない形で描いています。</p>
+        </div>
         <p class="work-note">※性暴力など重い描写を含みます。</p>
+        <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/81219887" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
       </div>
-      <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/81219887" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
     </article>
 
-    <article class="work" id="i-will-find-you">
+    <article class="work" id="i-will-find-you" data-mood="スリリング|先が気になる|緊張感|小説原作">
       <figure class="work-fig"><img class="work-img" src="https://img.youtube.com/vi/S-1Sl0noYMo/maxresdefault.jpg" alt="捜索者の血の予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
       <div class="work-info">
-        <p class="work-no">35.</p>
+        <p class="work-meta"><span class="work-no">35.</span><span class="work-genre">心理サスペンス・ミステリー</span></p>
         <h3 class="work-title">捜索者の血</h3>
-        <p class="work-rating"><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span></p>
+        <p class="work-orig">I Will Find You</p>
         <ul class="work-facts"><li>2026</li><li>アメリカ</li><li>1シーズン配信</li></ul>
+        <p class="work-rating"><span class="work-rating-l">DRAMA RADAR評価</span><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span></p>
+        <ul class="work-mood" aria-label="MOOD"><li>スリリング</li><li>先が気になる</li><li>緊張感</li></ul>
+        <ul class="work-theme" aria-label="テーマ"><li>小説原作</li></ul>
+        <div class="work-for">
+          <p class="work-label">こんな人に</p>
+          <ul><li>ハーラン・コーベン原作の作品が好き</li><li>冤罪や家族の謎を追う物語に興味がある</li><li>父親が主人公の捜索ものを観たい</li></ul>
+        </div>
       </div>
       <div class="work-text">
-        <p>息子殺しの罪で服役中の父親が、息子が生きているかもしれないと知り、捜索に乗り出します。</p>
-        <p>ハーラン・コーベンの小説が原作です。</p>
+        <div class="work-block">
+          <p class="work-label">あらすじ</p>
+          <p>息子殺しの罪で服役中の父親が、息子が生きているかもしれないと知り、捜索に乗り出します。</p>
+        </div>
+        <div class="work-block work-point">
+          <p class="work-label">DRAMA RADAR注目ポイント</p>
+          <p>ハーラン・コーベンの小説が原作です。</p>
+        </div>
+        <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/81509368" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
       </div>
-      <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/81509368" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
     </article>
    </div>
   </section>
@@ -955,109 +1523,203 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
       <h2 class="section-h2" id="spy-h">諜報・政治スリラー<span class="section-count">7作品</span></h2>
       <p class="section-lead">スパイ、外交、テロ、政府内部の陰謀。国家や組織の思惑が動く作品をまとめました。</p>
     </div>
-    <article class="work" id="the-diplomat">
+    <article class="work" id="the-diplomat" data-mood="ヒリヒリ|知的|心理戦|一気見|政治的陰謀|諜報活動">
       <figure class="work-fig"><img class="work-img" src="../images/guides/netflix-35-main-26-the-diplomat.webp?v=20261013-2" alt="ザ・ディプロマットのイメージイラスト" width="1600" height="900" loading="lazy" decoding="async"></figure>
       <div class="work-info">
-        <p class="work-no">36.</p>
+        <p class="work-meta"><span class="work-no">36.</span><span class="work-genre">諜報・政治スリラー</span></p>
         <h3 class="work-title">ザ・ディプロマット</h3>
-        <p class="work-rating"><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span></p>
+        <p class="work-orig">The Diplomat</p>
         <ul class="work-facts"><li>2023</li><li>アメリカ</li><li>4シーズン配信</li></ul>
+        <p class="work-rating"><span class="work-rating-l">DRAMA RADAR評価</span><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span></p>
+        <ul class="work-mood" aria-label="MOOD"><li>ヒリヒリ</li><li>知的</li><li>心理戦</li><li>一気見</li></ul>
+        <ul class="work-theme" aria-label="テーマ"><li>政治的陰謀</li><li>諜報活動</li></ul>
+        <div class="work-for">
+          <p class="work-label">こんな人に</p>
+          <ul><li>政治・外交を題材にした作品が好き</li><li>知的な会話劇を楽しみたい</li><li>テンポのいいサスペンスが好き</li></ul>
+        </div>
       </div>
       <div class="work-text">
-        <p>駐英米国大使に任命された外交官ケイトが、国際危機への対応と、元外交官である夫との関係に向き合います。</p>
-        <p>外交という堅い題材を扱いながら、実際には非常にテンポのいい政治サスペンス。国際問題をめぐる駆け引きだけでなく、ケイトと夫ハルの関係も物語を動かします。</p>
+        <div class="work-block">
+          <p class="work-label">あらすじ</p>
+          <p>駐英米国大使に任命された外交官ケイトが、国際危機への対応と、元外交官である夫との関係に向き合います。</p>
+        </div>
+        <div class="work-block work-point">
+          <p class="work-label">DRAMA RADAR注目ポイント</p>
+          <p>外交という堅い題材を扱いながら、実際には非常にテンポのいい政治サスペンス。国際問題をめぐる駆け引きだけでなく、ケイトと夫ハルの関係も物語を動かします。</p>
+        </div>
+        <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/81288983" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
       </div>
-      <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/81288983" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
     </article>
 
-    <article class="work" id="kleo">
+    <article class="work" id="kleo" data-mood="スタイリッシュ|ヒリヒリ|アクション|奇天烈|諜報活動|復讐|政治的陰謀">
       <figure class="work-fig"><img class="work-img" src="https://img.youtube.com/vi/Zd3k7BOlJpE/maxresdefault.jpg" alt="KLEO/クレオの予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
       <div class="work-info">
-        <p class="work-no">37.</p>
+        <p class="work-meta"><span class="work-no">37.</span><span class="work-genre">諜報・政治スリラー</span></p>
         <h3 class="work-title">KLEO/クレオ</h3>
-        <p class="work-rating"><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span></p>
+        <p class="work-orig">Kleo</p>
         <ul class="work-facts"><li>2022</li><li>ドイツ</li><li>全2シーズン</li></ul>
+        <p class="work-rating"><span class="work-rating-l">DRAMA RADAR評価</span><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span></p>
+        <ul class="work-mood" aria-label="MOOD"><li>スタイリッシュ</li><li>ヒリヒリ</li><li>アクション</li><li>奇天烈</li></ul>
+        <ul class="work-theme" aria-label="テーマ"><li>諜報活動</li><li>復讐</li><li>政治的陰謀</li></ul>
+        <div class="work-for">
+          <p class="work-label">こんな人に</p>
+          <ul><li>復讐劇が好き</li><li>冷戦終結期のドイツを舞台にした作品に興味がある</li><li>元スパイが主人公の物語を観たい</li></ul>
+        </div>
       </div>
       <div class="work-text">
-        <p>旧東ドイツの秘密警察シュタージの元工作員クレオが、ベルリンの壁崩壊後、自分を陥れた者たちへの復讐を始めます。</p>
-        <p>冷戦終結期を背景にした復讐劇で、全2シーズンで完結しています。</p>
+        <div class="work-block">
+          <p class="work-label">あらすじ</p>
+          <p>旧東ドイツの秘密警察シュタージの元工作員クレオが、ベルリンの壁崩壊後、自分を陥れた者たちへの復讐を始めます。</p>
+        </div>
+        <div class="work-block work-point">
+          <p class="work-label">DRAMA RADAR注目ポイント</p>
+          <p>冷戦終結期を背景にした復讐劇で、全2シーズンで完結しています。</p>
+        </div>
+        <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/81216677" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
       </div>
-      <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/81216677" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
     </article>
 
-    <article class="work" id="killing-eve">
+    <article class="work" id="killing-eve" data-mood="スタイリッシュ|心理戦|スリリング|奇天烈|諜報活動|犯罪心理|小説原作">
       <figure class="work-fig"><img class="work-img" src="https://img.youtube.com/vi/axerfm56Ty8/maxresdefault.jpg" alt="キリング・イヴ／Killing Eveの予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
       <div class="work-info">
-        <p class="work-no">38.</p>
+        <p class="work-meta"><span class="work-no">38.</span><span class="work-genre">諜報・政治スリラー</span></p>
         <h3 class="work-title">キリング・イヴ／Killing Eve</h3>
-        <p class="work-rating"><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span></p>
+        <p class="work-orig">Killing Eve</p>
         <ul class="work-facts"><li>2018</li><li>イギリス</li><li>全4シーズン</li></ul>
+        <p class="work-rating"><span class="work-rating-l">DRAMA RADAR評価</span><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span></p>
+        <ul class="work-mood" aria-label="MOOD"><li>スタイリッシュ</li><li>心理戦</li><li>スリリング</li><li>奇天烈</li></ul>
+        <ul class="work-theme" aria-label="テーマ"><li>諜報活動</li><li>犯罪心理</li><li>小説原作</li></ul>
+        <div class="work-for">
+          <p class="work-label">こんな人に</p>
+          <ul><li>暗殺者と捜査官の追跡劇が好き</li><li>女性同士の対決ものに興味がある</li><li>英国のスパイドラマを観たい</li></ul>
+        </div>
+        <p class="work-record"><span class="work-label-s">視聴記録</span><a href="../archive/2021.html">2021年</a></p>
       </div>
       <div class="work-text">
-        <p>国際的な暗殺者ヴィラネルと、彼女を追う英国諜報機関の捜査官イヴ。追う者と追われる者の関係が、次第に互いへの執着へ変化していきます。</p>
-        <p>ジョディ・カマーは本作でエミー賞ドラマ部門主演女優賞を受賞。ルーク・ジェニングスの小説が原作です。</p>
+        <div class="work-block">
+          <p class="work-label">あらすじ</p>
+          <p>国際的な暗殺者ヴィラネルと、彼女を追う英国諜報機関の捜査官イヴ。追う者と追われる者の関係が、次第に互いへの執着へ変化していきます。</p>
+        </div>
+        <div class="work-block work-point">
+          <p class="work-label">DRAMA RADAR注目ポイント</p>
+          <p>ジョディ・カマーは本作でエミー賞ドラマ部門主演女優賞を受賞。ルーク・ジェニングスの小説が原作です。</p>
+        </div>
+        <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/80177090" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
       </div>
-      <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/80177090" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
     </article>
 
-    <article class="work" id="black-doves">
+    <article class="work" id="black-doves" data-mood="スリリング|スタイリッシュ|緊張感|アクション|諜報活動|政治的陰謀">
       <figure class="work-fig"><img class="work-img" src="../images/guides/black-doves-s2.webp" alt="ブラック・ダヴの作品画像" width="1280" height="720" loading="lazy" decoding="async"></figure>
       <div class="work-info">
-        <p class="work-no">39.</p>
+        <p class="work-meta"><span class="work-no">39.</span><span class="work-genre">諜報・政治スリラー</span></p>
         <h3 class="work-title">ブラック・ダヴ</h3>
-        <p class="work-rating"><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span></p>
+        <p class="work-orig">Black Doves</p>
         <ul class="work-facts"><li>2024</li><li>イギリス</li><li>2シーズン配信</li></ul>
+        <p class="work-rating"><span class="work-rating-l">DRAMA RADAR評価</span><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span></p>
+        <ul class="work-mood" aria-label="MOOD"><li>スリリング</li><li>スタイリッシュ</li><li>緊張感</li><li>アクション</li></ul>
+        <ul class="work-theme" aria-label="テーマ"><li>諜報活動</li><li>政治的陰謀</li></ul>
+        <div class="work-for">
+          <p class="work-label">こんな人に</p>
+          <ul><li>スパイものが好き</li><li>キーラ・ナイトレイ、ベン・ウィショーの出演作を観たい</li><li>政治の世界を舞台にしたスリラーに興味がある</li></ul>
+        </div>
       </div>
       <div class="work-text">
-        <p>政治家の妻として暮らす一方、裏では潜入スパイとして活動する女性が、旧友の暗殺者とともに任務にあたります。</p>
-        <p>キーラ・ナイトレイ、ベン・ウィショーが共演しています。</p>
+        <div class="work-block">
+          <p class="work-label">あらすじ</p>
+          <p>政治家の妻として暮らす一方、裏では潜入スパイとして活動する女性が、旧友の暗殺者とともに任務にあたります。</p>
+        </div>
+        <div class="work-block work-point">
+          <p class="work-label">DRAMA RADAR注目ポイント</p>
+          <p>キーラ・ナイトレイ、ベン・ウィショーが共演しています。</p>
+        </div>
+        <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/81682935" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
       </div>
-      <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/81682935" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
     </article>
 
-    <article class="work" id="bodyguard">
+    <article class="work" id="bodyguard" data-mood="緊張感|ドキドキ|スリリング|政治的陰謀|警察捜査">
       <figure class="work-fig"><img class="work-img" src="https://img.youtube.com/vi/YV77RRpD0kg/maxresdefault.jpg" alt="ボディガード －守るべきもの－の予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
       <div class="work-info">
-        <p class="work-no">40.</p>
+        <p class="work-meta"><span class="work-no">40.</span><span class="work-genre">諜報・政治スリラー</span></p>
         <h3 class="work-title">ボディガード －守るべきもの－</h3>
-        <p class="work-rating"><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span></p>
+        <p class="work-orig">Bodyguard</p>
         <ul class="work-facts"><li>2018</li><li>イギリス</li><li>全6話</li></ul>
+        <p class="work-rating"><span class="work-rating-l">DRAMA RADAR評価</span><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span></p>
+        <ul class="work-mood" aria-label="MOOD"><li>緊張感</li><li>ドキドキ</li><li>スリリング</li></ul>
+        <ul class="work-theme" aria-label="テーマ"><li>政治的陰謀</li><li>警察捜査</li></ul>
+        <div class="work-for">
+          <p class="work-label">こんな人に</p>
+          <ul><li>政治とテロを題材にしたスリラーが好き</li><li>ジェド・マーキュリオ脚本の作品に興味がある</li><li>全6話の短いシリーズを探している</li></ul>
+        </div>
+        <p class="work-record"><span class="work-label-s">視聴記録</span><a href="../archive/2018.html">2018年</a></p>
       </div>
       <div class="work-text">
-        <p>テロを阻止した元軍人の警察官が、自分が反対する政策を進める内務大臣の警護を任されます。</p>
-        <p>脚本はジェド・マーキュリオ。主演のリチャード・マッデンはゴールデングローブ賞主演男優賞を受賞しています。</p>
+        <div class="work-block">
+          <p class="work-label">あらすじ</p>
+          <p>テロを阻止した元軍人の警察官が、自分が反対する政策を進める内務大臣の警護を任されます。</p>
+        </div>
+        <div class="work-block work-point">
+          <p class="work-label">DRAMA RADAR注目ポイント</p>
+          <p>脚本はジェド・マーキュリオ。主演のリチャード・マッデンはゴールデングローブ賞主演男優賞を受賞しています。</p>
+        </div>
+        <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/80235864" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
       </div>
-      <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/80235864" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
     </article>
 
-    <article class="work" id="the-night-agent">
+    <article class="work" id="the-night-agent" data-mood="ドキドキ|スリリング|アクション|諜報活動|政治的陰謀|小説原作">
       <figure class="work-fig"><img class="work-img" src="https://img.youtube.com/vi/GMe2Rjn74kA/maxresdefault.jpg" alt="ナイト・エージェントの予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
       <div class="work-info">
-        <p class="work-no">41.</p>
+        <p class="work-meta"><span class="work-no">41.</span><span class="work-genre">諜報・政治スリラー</span></p>
         <h3 class="work-title">ナイト・エージェント</h3>
-        <p class="work-rating"><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span></p>
+        <p class="work-orig">The Night Agent</p>
         <ul class="work-facts"><li>2023</li><li>アメリカ</li><li>3シーズン配信</li></ul>
+        <p class="work-rating"><span class="work-rating-l">DRAMA RADAR評価</span><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span></p>
+        <ul class="work-mood" aria-label="MOOD"><li>ドキドキ</li><li>スリリング</li><li>アクション</li></ul>
+        <ul class="work-theme" aria-label="テーマ"><li>諜報活動</li><li>政治的陰謀</li><li>小説原作</li></ul>
+        <div class="work-for">
+          <p class="work-label">こんな人に</p>
+          <ul><li>政府内の陰謀を追うスリラーが好き</li><li>ホワイトハウスを舞台にした作品に興味がある</li><li>若手捜査官が主人公の物語を観たい</li></ul>
+        </div>
       </div>
       <div class="work-text">
-        <p>ホワイトハウス地下の緊急回線を担当していたFBI捜査官が、一本の電話から政府内部の陰謀に巻き込まれます。</p>
-        <p>マシュー・クワークの小説が原作です。</p>
+        <div class="work-block">
+          <p class="work-label">あらすじ</p>
+          <p>ホワイトハウス地下の緊急回線を担当していたFBI捜査官が、一本の電話から政府内部の陰謀に巻き込まれます。</p>
+        </div>
+        <div class="work-block work-point">
+          <p class="work-label">DRAMA RADAR注目ポイント</p>
+          <p>マシュー・クワークの小説が原作です。</p>
+        </div>
+        <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/81450827" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
       </div>
-      <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/81450827" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
     </article>
 
-    <article class="work" id="homeland">
+    <article class="work" id="homeland" data-mood="緊張感|心理戦|重厚|ヒリヒリ|諜報活動|政治的陰謀">
       <figure class="work-fig"><img class="work-img" src="https://img.youtube.com/vi/Q2ufzCwyGGE/maxresdefault.jpg" alt="ホームランドの予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
       <div class="work-info">
-        <p class="work-no">42.</p>
+        <p class="work-meta"><span class="work-no">42.</span><span class="work-genre">諜報・政治スリラー</span></p>
         <h3 class="work-title">ホームランド</h3>
-        <p class="work-rating"><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span></p>
+        <p class="work-orig">Homeland</p>
         <ul class="work-facts"><li>2011</li><li>アメリカ</li><li>全8シーズン</li></ul>
+        <p class="work-rating"><span class="work-rating-l">DRAMA RADAR評価</span><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span></p>
+        <ul class="work-mood" aria-label="MOOD"><li>緊張感</li><li>心理戦</li><li>重厚</li><li>ヒリヒリ</li></ul>
+        <ul class="work-theme" aria-label="テーマ"><li>諜報活動</li><li>政治的陰謀</li></ul>
+        <div class="work-for">
+          <p class="work-label">こんな人に</p>
+          <ul><li>CIAを舞台にした諜報ドラマが好き</li><li>テロ対策を題材にした作品に興味がある</li><li>完結済みの長編シリーズを探している</li></ul>
+        </div>
+        <p class="work-record"><span class="work-label-s">視聴記録</span><a href="../archive/2020.html">2020年</a></p>
       </div>
       <div class="work-text">
-        <p>8年間の捕虜生活から帰還した米兵がテロ組織に寝返っているのではないかと疑うCIA分析官キャリーを中心に、国家安全保障と諜報活動を描きます。</p>
-        <p>イスラエルのドラマ『Prisoners of War』を原作とし、エミー賞ドラマシリーズ作品賞を受賞しています。</p>
+        <div class="work-block">
+          <p class="work-label">あらすじ</p>
+          <p>8年間の捕虜生活から帰還した米兵がテロ組織に寝返っているのではないかと疑うCIA分析官キャリーを中心に、国家安全保障と諜報活動を描きます。</p>
+        </div>
+        <div class="work-block work-point">
+          <p class="work-label">DRAMA RADAR注目ポイント</p>
+          <p>イスラエルのドラマ『Prisoners of War』を原作とし、エミー賞ドラマシリーズ作品賞を受賞しています。</p>
+        </div>
+        <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/70180387" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
       </div>
-      <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/70180387" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
     </article>
    </div>
   </section>
@@ -1069,96 +1731,188 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
       <h2 class="section-h2" id="true-crime-h">社会派・実録犯罪・法廷<span class="section-count">6作品</span></h2>
       <p class="section-lead">実際の事件や社会問題を題材に、捜査、司法、報道、社会制度まで視野を広げた作品を集めました。</p>
     </div>
-    <article class="work" id="unbelievable">
+    <article class="work" id="unbelievable" data-mood="重厚|社会派|心理戦|没入感|実話ベース|警察捜査">
       <figure class="work-fig"><img class="work-img" src="../images/guides/netflix-35-runnerup-10-unbelievable.webp?v=20261013-2" alt="アンビリーバブル たった1つの真実のイメージイラスト" width="1600" height="900" loading="lazy" decoding="async"></figure>
       <div class="work-info">
-        <p class="work-no">43.</p>
+        <p class="work-meta"><span class="work-no">43.</span><span class="work-genre">社会派・実録犯罪・法廷</span></p>
         <h3 class="work-title">アンビリーバブル たった1つの真実</h3>
-        <p class="work-rating"><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span></p>
+        <p class="work-orig">Unbelievable</p>
         <ul class="work-facts"><li>2019</li><li>アメリカ</li><li>全8話</li></ul>
+        <p class="work-rating"><span class="work-rating-l">DRAMA RADAR評価</span><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span></p>
+        <ul class="work-mood" aria-label="MOOD"><li>重厚</li><li>社会派</li><li>心理戦</li><li>没入感</li></ul>
+        <ul class="work-theme" aria-label="テーマ"><li>実話ベース</li><li>警察捜査</li></ul>
+        <div class="work-for">
+          <p class="work-label">こんな人に</p>
+          <ul><li>実際の事件をもとにした作品に興味がある</li><li>捜査の過程を丁寧に追う刑事ドラマが好き</li><li>性暴力と司法の問題を扱う作品を観たい</li></ul>
+        </div>
+        <p class="work-record"><span class="work-label-s">視聴記録</span><a href="../archive/2019.html">2019年</a>（年間BEST）</p>
       </div>
       <div class="work-text">
-        <p>性暴力被害を訴えた少女が警察や周囲から疑われ、訴えを撤回。一方、別の地域では2人の女性刑事が似た手口の事件を追います。</p>
-        <p>ピュリツァー賞を受賞した調査報道をもとにしたシリーズ。2019年の年間BESTに選んだ作品です。</p>
+        <div class="work-block">
+          <p class="work-label">あらすじ</p>
+          <p>性暴力被害を訴えた少女が警察や周囲から疑われ、訴えを撤回。一方、別の地域では2人の女性刑事が似た手口の事件を追います。</p>
+        </div>
+        <div class="work-block work-point">
+          <p class="work-label">DRAMA RADAR注目ポイント</p>
+          <p>ピュリツァー賞を受賞した調査報道をもとにしたシリーズ。2019年の年間BESTに選んだ作品です。</p>
+        </div>
         <p class="work-note">※性暴力を扱います。</p>
+        <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/80153467" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
       </div>
-      <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/80153467" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
     </article>
 
-    <article class="work" id="when-they-see-us">
+    <article class="work" id="when-they-see-us" data-mood="重厚|社会派|ヒリヒリ|没入感|実話ベース|法廷">
       <figure class="work-fig"><img class="work-img" src="https://img.youtube.com/vi/YyoSErErnCE/maxresdefault.jpg" alt="ボクらを見る目の予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
       <div class="work-info">
-        <p class="work-no">44.</p>
+        <p class="work-meta"><span class="work-no">44.</span><span class="work-genre">社会派・実録犯罪・法廷</span></p>
         <h3 class="work-title">ボクらを見る目</h3>
-        <p class="work-rating"><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中5"><span class="on">★★★★★</span><span class="off"></span></span></p>
+        <p class="work-orig">When They See Us</p>
         <ul class="work-facts"><li>2019</li><li>アメリカ</li><li>全4話</li></ul>
+        <p class="work-rating"><span class="work-rating-l">DRAMA RADAR評価</span><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中5"><span class="on">★★★★★</span><span class="off"></span></span></p>
+        <ul class="work-mood" aria-label="MOOD"><li>重厚</li><li>社会派</li><li>ヒリヒリ</li><li>没入感</li></ul>
+        <ul class="work-theme" aria-label="テーマ"><li>実話ベース</li><li>法廷</li></ul>
+        <div class="work-for">
+          <p class="work-label">こんな人に</p>
+          <ul><li>冤罪事件を扱う作品に興味がある</li><li>実話をもとにした社会派ドラマが好き</li><li>全4話の短いシリーズを探している</li></ul>
+        </div>
+        <p class="work-record"><span class="work-label-s">視聴記録</span><a href="../archive/2019.html">2019年</a></p>
       </div>
       <div class="work-text">
-        <p>1989年のセントラルパーク暴行事件で、不当に有罪とされた5人の少年の長い年月を描きます。</p>
-        <p>エイヴァ・デュヴァーネイ監督。実際の事件をもとに、逮捕からその後の人生までを追います。</p>
+        <div class="work-block">
+          <p class="work-label">あらすじ</p>
+          <p>1989年のセントラルパーク暴行事件で、不当に有罪とされた5人の少年の長い年月を描きます。</p>
+        </div>
+        <div class="work-block work-point">
+          <p class="work-label">DRAMA RADAR注目ポイント</p>
+          <p>エイヴァ・デュヴァーネイ監督。実際の事件をもとに、逮捕からその後の人生までを追います。</p>
+        </div>
+        <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/80200549" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
       </div>
-      <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/80200549" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
     </article>
 
-    <article class="work" id="stranger">
+    <article class="work" id="stranger" data-mood="知的|緊張感|重厚|心理戦|政治的陰謀|警察捜査">
       <figure class="work-fig"><img class="work-img" src="../images/archive/2017-best-stranger.webp" alt="秘密の森の作品画像" width="1600" height="900" loading="lazy" decoding="async"></figure>
       <div class="work-info">
-        <p class="work-no">45.</p>
+        <p class="work-meta"><span class="work-no">45.</span><span class="work-genre">社会派・実録犯罪・法廷</span></p>
         <h3 class="work-title">秘密の森</h3>
-        <p class="work-rating"><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中5"><span class="on">★★★★★</span><span class="off"></span></span></p>
+        <p class="work-orig">비밀의 숲</p>
         <ul class="work-facts"><li>2017</li><li>韓国</li><li>全2シーズン</li></ul>
+        <p class="work-rating"><span class="work-rating-l">DRAMA RADAR評価</span><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中5"><span class="on">★★★★★</span><span class="off"></span></span></p>
+        <ul class="work-mood" aria-label="MOOD"><li>知的</li><li>緊張感</li><li>重厚</li><li>心理戦</li></ul>
+        <ul class="work-theme" aria-label="テーマ"><li>政治的陰謀</li><li>警察捜査</li></ul>
+        <div class="work-for">
+          <p class="work-label">こんな人に</p>
+          <ul><li>検察や警察の内部を描く捜査ものが好き</li><li>韓国のサスペンスドラマに興味がある</li><li>組織の腐敗を追う物語を観たい</li></ul>
+        </div>
+        <p class="work-record"><span class="work-label-s">視聴記録</span><a href="../archive/2017.html">2017年</a>（年間BEST）・<a href="../archive/2020.html">2020年</a></p>
       </div>
       <div class="work-text">
-        <p>感情をほとんど表に出さない検事と女性刑事が、殺人事件の背後にある検察や財閥の腐敗を追います。</p>
-        <p>2017年の年間BESTに選んだ作品です。</p>
+        <div class="work-block">
+          <p class="work-label">あらすじ</p>
+          <p>感情をほとんど表に出さない検事と女性刑事が、殺人事件の背後にある検察や財閥の腐敗を追います。</p>
+        </div>
+        <div class="work-block work-point">
+          <p class="work-label">DRAMA RADAR注目ポイント</p>
+          <p>2017年の年間BESTに選んだ作品です。</p>
+        </div>
+        <div class="work-block work-memo">
+          <p class="work-label">管理人の視聴メモ</p>
+          <p>一つの事件から組織の内部へと謎が広がっていく緻密な脚本。感情に流されず論理を積み重ねる検事と、対照的な刑事のコンビも魅力です。誰が何を隠しているのか、人物の立場や発言を追うだけでも面白い。権力と組織の問題に踏み込む、重厚で知的な捜査ドラマ。</p>
+          <p class="work-src">出典：2017年 視聴記録「見どころ」（年間BEST）</p>
+        </div>
+        <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/80187302" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
       </div>
-      <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/80187302" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
     </article>
 
-    <article class="work" id="inventing-anna">
+    <article class="work" id="inventing-anna" data-mood="社会派|知的|先が気になる|奇天烈|実話ベース">
       <figure class="work-fig"><img class="work-img" src="../images/archive/2022-inventing-anna.webp" alt="令嬢アンナの真実の作品画像" width="1600" height="900" loading="lazy" decoding="async"></figure>
       <div class="work-info">
-        <p class="work-no">46.</p>
+        <p class="work-meta"><span class="work-no">46.</span><span class="work-genre">社会派・実録犯罪・法廷</span></p>
         <h3 class="work-title">令嬢アンナの真実</h3>
-        <p class="work-rating"><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中5"><span class="on">★★★★★</span><span class="off"></span></span></p>
+        <p class="work-orig">Inventing Anna</p>
         <ul class="work-facts"><li>2022</li><li>アメリカ</li><li>全9話</li></ul>
+        <p class="work-rating"><span class="work-rating-l">DRAMA RADAR評価</span><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中5"><span class="on">★★★★★</span><span class="off"></span></span></p>
+        <ul class="work-mood" aria-label="MOOD"><li>社会派</li><li>知的</li><li>先が気になる</li><li>奇天烈</li></ul>
+        <ul class="work-theme" aria-label="テーマ"><li>実話ベース</li></ul>
+        <div class="work-for">
+          <p class="work-label">こんな人に</p>
+          <ul><li>実在の詐欺事件に興味がある</li><li>記者が真相を追う物語が好き</li><li>ニューヨークの上流社会を舞台にした作品を観たい</li></ul>
+        </div>
+        <p class="work-record"><span class="work-label-s">視聴記録</span><a href="../archive/2022.html">2022年</a></p>
       </div>
       <div class="work-text">
-        <p>ドイツの富豪令嬢を名乗ってニューヨークの上流社会へ入り込んだアンナ・デルヴィーを、一人の記者が取材していきます。</p>
-        <p>実在の事件と雑誌記事をもとに、ションダ・ライムズが制作しました。</p>
+        <div class="work-block">
+          <p class="work-label">あらすじ</p>
+          <p>ドイツの富豪令嬢を名乗ってニューヨークの上流社会へ入り込んだアンナ・デルヴィーを、一人の記者が取材していきます。</p>
+        </div>
+        <div class="work-block work-point">
+          <p class="work-label">DRAMA RADAR注目ポイント</p>
+          <p>実在の事件と雑誌記事をもとに、ションダ・ライムズが制作しました。</p>
+        </div>
+        <div class="work-block work-memo">
+          <p class="work-label">管理人の視聴メモ</p>
+          <p>証言を重ねるたびに主人公の印象が変わる構成が面白い。ジュリア・ガーナーの独特な話し方や振る舞いも見どころで、華やかな上流社会の描写を通じて、富や肩書、他人からの評価が持つ力を浮かび上がらせる。</p>
+          <p class="work-src">出典：2022年 視聴記録「見どころ」</p>
+        </div>
+        <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/81008305" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
       </div>
-      <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/81008305" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
     </article>
 
-    <article class="work" id="adolescence">
+    <article class="work" id="adolescence" data-mood="ヒリヒリ|重厚|緊張感|社会派|犯罪心理|警察捜査">
       <figure class="work-fig"><img class="work-img" src="../images/guides/netflix-35-main-27-adolescence.webp?v=20261013-2" alt="アドレセンスのイメージイラスト" width="1600" height="900" loading="lazy" decoding="async"></figure>
       <div class="work-info">
-        <p class="work-no">47.</p>
+        <p class="work-meta"><span class="work-no">47.</span><span class="work-genre">社会派・実録犯罪・法廷</span></p>
         <h3 class="work-title">アドレセンス</h3>
-        <p class="work-rating"><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span></p>
+        <p class="work-orig">Adolescence</p>
         <ul class="work-facts"><li>2025</li><li>イギリス</li><li>全4話</li></ul>
+        <p class="work-rating"><span class="work-rating-l">DRAMA RADAR評価</span><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span></p>
+        <ul class="work-mood" aria-label="MOOD"><li>ヒリヒリ</li><li>重厚</li><li>緊張感</li><li>社会派</li></ul>
+        <ul class="work-theme" aria-label="テーマ"><li>犯罪心理</li><li>警察捜査</li></ul>
+        <div class="work-for">
+          <p class="work-label">こんな人に</p>
+          <ul><li>社会問題を扱う作品が好き</li><li>心理描写の深いドラマを観たい</li><li>映像表現にもこだわる作品が好き</li></ul>
+        </div>
       </div>
       <div class="work-text">
-        <p>13歳の少年が同級生殺害の容疑で逮捕され、家族、刑事、心理療法士らが事件の背景に迫ります。</p>
-        <p>全4話をそれぞれワンショットで撮影。エミー賞リミテッド／アンソロジーシリーズ作品賞を受賞しています。</p>
+        <div class="work-block">
+          <p class="work-label">あらすじ</p>
+          <p>13歳の少年が同級生殺害の容疑で逮捕され、家族、刑事、心理療法士らが事件の背景に迫ります。</p>
+        </div>
+        <div class="work-block work-point">
+          <p class="work-label">DRAMA RADAR注目ポイント</p>
+          <p>全4話をそれぞれワンショットで撮影。エミー賞リミテッド／アンソロジーシリーズ作品賞を受賞しています。</p>
+        </div>
+        <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/81756069" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
       </div>
-      <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/81756069" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
     </article>
 
-    <article class="work" id="dahmer">
+    <article class="work" id="dahmer" data-mood="ダーク|不穏|心理戦|社会派|連続殺人|実話ベース">
       <figure class="work-fig"><img class="work-img" src="../images/guides/netflix-35-main-12-dahmer.webp?v=20261013-2" alt="ダーマーのイメージイラスト" width="1600" height="900" loading="lazy" decoding="async"></figure>
       <div class="work-info">
-        <p class="work-no">48.</p>
+        <p class="work-meta"><span class="work-no">48.</span><span class="work-genre">社会派・実録犯罪・法廷</span></p>
         <h3 class="work-title">ダーマー</h3>
-        <p class="work-rating"><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span></p>
+        <p class="work-orig">DAHMER – Monster: The Jeffrey Dahmer Story</p>
         <ul class="work-facts"><li>2022</li><li>アメリカ</li><li>リミテッドシリーズ</li></ul>
+        <p class="work-rating"><span class="work-rating-l">DRAMA RADAR評価</span><span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span></p>
+        <ul class="work-mood" aria-label="MOOD"><li>ダーク</li><li>不穏</li><li>心理戦</li><li>社会派</li></ul>
+        <ul class="work-theme" aria-label="テーマ"><li>連続殺人</li><li>実話ベース</li></ul>
+        <div class="work-for">
+          <p class="work-label">こんな人に</p>
+          <ul><li>実録犯罪ドラマが好き</li><li>犯罪の社会的背景に関心がある</li><li>心理的に重い作品を観たい</li></ul>
+        </div>
       </div>
       <div class="work-text">
-        <p>17人を殺害した連続殺人犯ジェフリー・ダーマーが、長期間逮捕されなかった背景を、被害者や周囲の人々の視点も交えて描きます。</p>
-        <p>ライアン・マーフィーによる実録犯罪アンソロジー『モンスター』の第1作です。</p>
+        <div class="work-block">
+          <p class="work-label">あらすじ</p>
+          <p>17人を殺害した連続殺人犯ジェフリー・ダーマーが、長期間逮捕されなかった背景を、被害者や周囲の人々の視点も交えて描きます。</p>
+        </div>
+        <div class="work-block work-point">
+          <p class="work-label">DRAMA RADAR注目ポイント</p>
+          <p>ライアン・マーフィーによる実録犯罪アンソロジー『モンスター』の第1作です。</p>
+        </div>
         <p class="work-note">※強い暴力表現などを含みます。</p>
+        <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/81287562" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
       </div>
-      <div class="work-cta"><a class="netflix-btn" href="https://www.netflix.com/jp/title/81287562" target="_blank" rel="noopener noreferrer">Netflixで見る →</a></div>
     </article>
    </div>
   </section>
@@ -1174,42 +1928,42 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
     <div class="more-group">
       <h3 class="more-h3">重厚クライム・裏社会</h3>
       <ul class="more-list">
-        <li class="more-item" id="narcos-mexico">
+        <li class="more-item" id="narcos-mexico" data-mood="重厚|ダーク|スリリング|緊張感|組織犯罪|裏社会|実話ベース">
           <figure class="more-fig"><img class="more-img" src="https://img.youtube.com/vi/1nannle9DaE/maxresdefault.jpg" alt="ナルコス: メキシコ編の予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
           <h4 class="more-head"><span class="more-no">49.</span><span class="more-title">ナルコス: メキシコ編</span></h4>
           <span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span>
           <p>1980年代メキシコのグアダラハラ・カルテルの成立と、DEA捜査官との攻防を描く『ナルコス』の姉妹作。全3シーズン。</p>
           <a class="netflix-btn is-small" href="https://www.netflix.com/jp/title/80997085" target="_blank" rel="noopener noreferrer">Netflixで見る →</a>
         </li>
-        <li class="more-item" id="my-name">
+        <li class="more-item" id="my-name" data-mood="ダーク|アクション|ヒリヒリ|緊張感|組織犯罪|警察捜査|復讐">
           <figure class="more-fig"><img class="more-img" src="https://img.youtube.com/vi/Sx4BkFqYdu4/maxresdefault.jpg" alt="マイネーム: 偽りと復讐の予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
           <h4 class="more-head"><span class="more-no">50.</span><span class="more-title">マイネーム: 偽りと復讐</span></h4>
           <span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span>
           <p>父を殺された女性が犯罪組織の後ろ盾を得て、警察の麻薬捜査隊へ潜入する韓国ノワール。全8話。</p>
           <a class="netflix-btn is-small" href="https://www.netflix.com/jp/title/81011211" target="_blank" rel="noopener noreferrer">Netflixで見る →</a>
         </li>
-        <li class="more-item" id="griselda">
+        <li class="more-item" id="griselda" data-mood="重厚|ダーク|緊張感|社会派|組織犯罪|実話ベース">
           <figure class="more-fig"><img class="more-img" src="https://img.youtube.com/vi/XH2HoiRHxyk/maxresdefault.jpg" alt="グリセルダの予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
           <h4 class="more-head"><span class="more-no">51.</span><span class="more-title">グリセルダ</span></h4>
           <span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span>
           <p>グリセルダ・ブランコがマイアミで麻薬帝国を築いていくまでを描く、史実に着想を得た全6話。</p>
           <a class="netflix-btn is-small" href="https://www.netflix.com/jp/title/81133447" target="_blank" rel="noopener noreferrer">Netflixで見る →</a>
         </li>
-        <li class="more-item" id="undercover">
+        <li class="more-item" id="undercover" data-mood="緊張感|スリリング|先が気になる|重厚|組織犯罪|警察捜査">
           <figure class="more-fig"><img class="more-img" src="https://img.youtube.com/vi/MEySN9HEVP0/maxresdefault.jpg" alt="アンダーカバー: 秘密捜査官の予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
           <h4 class="more-head"><span class="more-no">52.</span><span class="more-title">アンダーカバー: 秘密捜査官</span></h4>
           <span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span>
           <p>麻薬組織への潜入捜査を描くベルギー・オランダ合作。全3シーズン。</p>
           <a class="netflix-btn is-small" href="https://www.netflix.com/jp/title/80225312" target="_blank" rel="noopener noreferrer">Netflixで見る →</a>
         </li>
-        <li class="more-item" id="blood-coast">
+        <li class="more-item" id="blood-coast" data-mood="ダーク|アクション|スリリング|重厚|組織犯罪|警察捜査">
           <figure class="more-fig"><img class="more-img" src="https://img.youtube.com/vi/PTlE7oDIxNs/maxresdefault.jpg" alt="パックス・マッシリア: 抗争の街の予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
           <h4 class="more-head"><span class="more-no">53.</span><span class="more-title">パックス・マッシリア: 抗争の街</span></h4>
           <span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中3"><span class="on">★★★</span><span class="off">☆☆</span></span>
           <p>マルセイユを舞台に、犯罪組織と警察の衝突を描くフランス作品。</p>
           <a class="netflix-btn is-small" href="https://www.netflix.com/jp/title/81462496" target="_blank" rel="noopener noreferrer">Netflixで見る →</a>
         </li>
-        <li class="more-item" id="nemesis">
+        <li class="more-item" id="nemesis" data-mood="スタイリッシュ|ダーク|緊張感|スリリング|組織犯罪|警察捜査">
           <figure class="more-fig"><img class="more-img" src="https://img.youtube.com/vi/M9nc3simqAE/maxresdefault.jpg" alt="NEMESIS －宿敵－の予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
           <h4 class="more-head"><span class="more-no">54.</span><span class="more-title">NEMESIS －宿敵－</span></h4>
           <span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中3"><span class="on">★★★</span><span class="off">☆☆</span></span>
@@ -1221,56 +1975,56 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
     <div class="more-group">
       <h3 class="more-h3">本格犯罪捜査・連続殺人</h3>
       <ul class="more-list">
-        <li class="more-item" id="black-space">
+        <li class="more-item" id="black-space" data-mood="緊張感|不穏|先が気になる|重厚|警察捜査">
           <figure class="more-fig"><img class="more-img" src="https://img.youtube.com/vi/Sv1IpNuszgo/maxresdefault.jpg" alt="Black Spaceの予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
           <h4 class="more-head"><span class="more-no">55.</span><span class="more-title">Black Space</span></h4>
           <span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span>
           <p>イスラエルの高校で起きた銃乱射事件を、捜査官が追うミステリー。</p>
           <a class="netflix-btn is-small" href="https://www.netflix.com/jp/title/81423620" target="_blank" rel="noopener noreferrer">Netflixで見る →</a>
         </li>
-        <li class="more-item" id="absentia">
+        <li class="more-item" id="absentia" data-mood="スリリング|先が気になる|不穏|緊張感|連続殺人|警察捜査">
           <figure class="more-fig"><img class="more-img" src="https://img.youtube.com/vi/ebZleBP_ab4/maxresdefault.jpg" alt="アブセンシア～FBIの疑心～の予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
           <h4 class="more-head"><span class="more-no">56.</span><span class="more-title">アブセンシア～FBIの疑心～</span></h4>
           <span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span>
           <p>数年間行方不明だったFBI捜査官が救出されるものの、新たな事件の容疑を向けられます。全3シーズン。</p>
           <a class="netflix-btn is-small" href="https://www.netflix.com/jp/title/80192909" target="_blank" rel="noopener noreferrer">Netflixで見る →</a>
         </li>
-        <li class="more-item" id="criminal-code">
+        <li class="more-item" id="criminal-code" data-mood="ドキドキ|アクション|スリリング|緊張感|組織犯罪|警察捜査|実話ベース">
           <figure class="more-fig"><img class="more-img" src="https://img.youtube.com/vi/ywJbxd-m_Do/maxresdefault.jpg" alt="クリミナルコード: 犯罪のDNAの予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
           <h4 class="more-head"><span class="more-no">57.</span><span class="more-title">クリミナルコード: 犯罪のDNA</span></h4>
           <span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中3"><span class="on">★★★</span><span class="off">☆☆</span></span>
           <p>国境地帯で発生した大規模強盗を、ブラジル連邦警察がDNAの痕跡から追います。</p>
           <a class="netflix-btn is-small" href="https://www.netflix.com/jp/title/81442394" target="_blank" rel="noopener noreferrer">Netflixで見る →</a>
         </li>
-        <li class="more-item" id="the-blacklist">
+        <li class="more-item" id="the-blacklist" data-mood="スリリング|先が気になる|心理戦|組織犯罪|警察捜査|政治的陰謀">
           <figure class="more-fig"><img class="more-img" src="https://img.youtube.com/vi/smJjMJeTErY/hqdefault.jpg" alt="ブラックリストの予告編サムネイル" width="480" height="360" loading="lazy" decoding="async"></figure>
           <h4 class="more-head"><span class="more-no">58.</span><span class="more-title">ブラックリスト</span></h4>
           <span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中3"><span class="on">★★★</span><span class="off">☆☆</span></span>
           <p>FBIへ自首した大物犯罪者が、自ら持つ犯罪者リストを使って捜査へ協力。全10シーズン。</p>
           <a class="netflix-btn is-small" href="https://www.netflix.com/jp/title/70281312" target="_blank" rel="noopener noreferrer">Netflixで見る →</a>
         </li>
-        <li class="more-item" id="the-mentalist">
+        <li class="more-item" id="the-mentalist" data-mood="知的|心理戦|先が気になる|ゾクゾク|連続殺人|警察捜査|犯罪心理">
           <figure class="more-fig"><img class="more-img" src="https://img.youtube.com/vi/V7hDuOHoqa8/maxresdefault.jpg" alt="メンタリストの予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
           <h4 class="more-head"><span class="more-no">59.</span><span class="more-title">メンタリスト</span></h4>
           <span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中3"><span class="on">★★★</span><span class="off">☆☆</span></span>
           <p>元ニセ霊能者パトリック・ジェーンが、観察力と心理術を使って警察捜査に協力します。全7シーズン。</p>
           <a class="netflix-btn is-small" href="https://www.netflix.com/jp/title/70155590" target="_blank" rel="noopener noreferrer">Netflixで見る →</a>
         </li>
-        <li class="more-item" id="the-closer">
+        <li class="more-item" id="the-closer" data-mood="知的|心理戦|先が気になる|緊張感|警察捜査|犯罪心理">
           <figure class="more-fig"><img class="more-img" src="https://img.youtube.com/vi/qrXMx62SWYc/hqdefault.jpg" alt="クローザーの予告編サムネイル" width="480" height="360" loading="lazy" decoding="async"></figure>
           <h4 class="more-head"><span class="more-no">60.</span><span class="more-title">クローザー</span></h4>
           <span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中3"><span class="on">★★★</span><span class="off">☆☆</span></span>
           <p>CIA仕込みの尋問術を持つ女性捜査官と殺人特捜班を描く全7シーズン。</p>
           <a class="netflix-btn is-small" href="https://www.netflix.com/jp/title/70155602" target="_blank" rel="noopener noreferrer">Netflixで見る →</a>
         </li>
-        <li class="more-item" id="connection">
+        <li class="more-item" id="connection" data-mood="緊張感|ダーク|先が気になる|スリリング|組織犯罪|警察捜査">
           <figure class="more-fig"><img class="more-img" src="https://img.youtube.com/vi/GMMokG9qV2Y/maxresdefault.jpg" alt="コネクションの予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
           <h4 class="more-head"><span class="more-no">61.</span><span class="more-title">コネクション</span></h4>
           <span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中3"><span class="on">★★★</span><span class="off">☆☆</span></span>
           <p>麻薬捜査班の刑事が、旧友をめぐる事件をきっかけに麻薬と嘘が絡む事件へ巻き込まれます。</p>
           <a class="netflix-btn is-small" href="https://www.netflix.com/jp/title/82007212" target="_blank" rel="noopener noreferrer">Netflixで見る →</a>
         </li>
-        <li class="more-item" id="the-blue-road">
+        <li class="more-item" id="the-blue-road" data-mood="ダーク|アクション|緊張感|ゾクゾク|連続殺人|警察捜査">
           <figure class="more-fig"><img class="more-img" src="https://img.youtube.com/vi/jJIR4jJ8ix8/maxresdefault.jpg" alt="プルンギル －青の道－の予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
           <h4 class="more-head"><span class="more-no">62.</span><span class="more-title">プルンギル －青の道－</span></h4>
           <span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中3"><span class="on">★★★</span><span class="off">☆☆</span></span>
@@ -1282,21 +2036,21 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
     <div class="more-group">
       <h3 class="more-h3">北欧・欧州ノワール</h3>
       <ul class="more-list">
-        <li class="more-item" id="land-of-sin">
+        <li class="more-item" id="land-of-sin" data-mood="北欧ノワール|ダーク|不穏|重厚|警察捜査|閉鎖的な地域社会">
           <figure class="more-fig"><img class="more-img" src="https://img.youtube.com/vi/0pspuoCV3Ss/maxresdefault.jpg" alt="罪過の地の予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
           <h4 class="more-head"><span class="more-no">63.</span><span class="more-title">罪過の地</span></h4>
           <span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span>
           <p>若者の失踪事件を追う刑事が、地域に残る家族同士の古い確執へたどり着くスウェーデン作品。</p>
           <a class="netflix-btn is-small" href="https://www.netflix.com/jp/title/81666695" target="_blank" rel="noopener noreferrer">Netflixで見る →</a>
         </li>
-        <li class="more-item" id="entrapped">
+        <li class="more-item" id="entrapped" data-mood="北欧ノワール|スタイリッシュ|緊張感|重厚|警察捜査|閉鎖的な地域社会">
           <figure class="more-fig"><img class="more-img" src="../images/guides/netflix-35-runnerup-01-entrapped.webp?v=20261013-2" alt="トラップ 流血の聖地のイメージイラスト" width="1600" height="900" loading="lazy" decoding="async"></figure>
           <h4 class="more-head"><span class="more-no">64.</span><span class="more-title">トラップ 流血の聖地</span></h4>
           <span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span>
           <p>アイスランド北部で起きた殺人事件を描く『トラップ 凍える死体』の続編。</p>
           <a class="netflix-btn is-small" href="https://www.netflix.com/jp/title/81304572" target="_blank" rel="noopener noreferrer">Netflixで見る →</a>
         </li>
-        <li class="more-item" id="detective-forst">
+        <li class="more-item" id="detective-forst" data-mood="ダーク|不穏|スリリング|先が気になる|連続殺人|警察捜査|小説原作">
           <figure class="more-fig"><img class="more-img" src="https://img.youtube.com/vi/_u6ab3jM3B0/maxresdefault.jpg" alt="刑事フォルストの予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
           <h4 class="more-head"><span class="more-no">65.</span><span class="more-title">刑事フォルスト</span></h4>
           <span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中3"><span class="on">★★★</span><span class="off">☆☆</span></span>
@@ -1308,49 +2062,49 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
     <div class="more-group">
       <h3 class="more-h3">心理サスペンス・ミステリー</h3>
       <ul class="more-list">
-        <li class="more-item" id="behind-her-eyes">
+        <li class="more-item" id="behind-her-eyes" data-mood="不穏|心理戦|先が気になる|奇天烈|犯罪心理|小説原作">
           <figure class="more-fig"><img class="more-img" src="https://img.youtube.com/vi/c4LtoWQaLxk/maxresdefault.jpg" alt="瞳の奥にの予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
           <h4 class="more-head"><span class="more-no">66.</span><span class="more-title">瞳の奥に</span></h4>
           <span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span>
           <p>精神科医の上司、その妻、シングルマザーの三角関係から始まる心理サスペンス。サラ・ピンバラの小説が原作。</p>
           <a class="netflix-btn is-small" href="https://www.netflix.com/jp/title/80244630" target="_blank" rel="noopener noreferrer">Netflixで見る →</a>
         </li>
-        <li class="more-item" id="run-away">
+        <li class="more-item" id="run-away" data-mood="先が気になる|不穏|心理戦|小説原作">
           <figure class="more-fig"><img class="more-img" src="https://img.youtube.com/vi/dGRwdN8ZgRo/maxresdefault.jpg" alt="ランナウェイの予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
           <h4 class="more-head"><span class="more-no">67.</span><span class="more-title">ランナウェイ</span></h4>
           <span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中3"><span class="on">★★★</span><span class="off">☆☆</span></span>
           <p>失踪した娘を捜す父親が殺人事件に巻き込まれ、家族の秘密に行き当たります。</p>
           <a class="netflix-btn is-small" href="https://www.netflix.com/jp/title/81744420" target="_blank" rel="noopener noreferrer">Netflixで見る →</a>
         </li>
-        <li class="more-item" id="gone-for-good">
+        <li class="more-item" id="gone-for-good" data-mood="先が気になる|不穏|心理戦|未解決事件|小説原作">
           <figure class="more-fig"><img class="more-img" src="https://img.youtube.com/vi/-DUc1otr9XE/maxresdefault.jpg" alt="忽然との予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
           <h4 class="more-head"><span class="more-no">68.</span><span class="more-title">忽然と</span></h4>
           <span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中3"><span class="on">★★★</span><span class="off">☆☆</span></span>
           <p>恋人の失踪をきっかけに、10年前の悲劇へ向き合う青年を描くハーラン・コーベン原作作。</p>
           <a class="netflix-btn is-small" href="https://www.netflix.com/jp/title/81150793" target="_blank" rel="noopener noreferrer">Netflixで見る →</a>
         </li>
-        <li class="more-item" id="fool-me-once">
+        <li class="more-item" id="fool-me-once" data-mood="先が気になる|スリリング|心理戦|政治的陰謀|小説原作">
           <figure class="more-fig"><img class="more-img" src="https://img.youtube.com/vi/58_AhkFDSb8/maxresdefault.jpg" alt="偽りの銃弾の予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
           <h4 class="more-head"><span class="more-no">69.</span><span class="more-title">偽りの銃弾</span></h4>
           <span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中3"><span class="on">★★★</span><span class="off">☆☆</span></span>
           <p>殺されたはずの夫が自宅の隠しカメラに映り、元軍人の妻が過去の事件につながる陰謀を追います。</p>
           <a class="netflix-btn is-small" href="https://www.netflix.com/jp/title/81588093" target="_blank" rel="noopener noreferrer">Netflixで見る →</a>
         </li>
-        <li class="more-item" id="karma">
+        <li class="more-item" id="karma" data-mood="ダーク|先が気になる|心理戦|不穏|犯罪心理">
           <figure class="more-fig"><img class="more-img" src="https://img.youtube.com/vi/t5xN7YTq1B8/maxresdefault.jpg" alt="悪縁の予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
           <h4 class="more-head"><span class="more-no">70.</span><span class="more-title">悪縁</span></h4>
           <span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中3"><span class="on">★★★</span><span class="off">☆☆</span></span>
           <p>一件の事故を起点に、秘密を抱えた6人の運命が絡み合っていく韓国犯罪サスペンス。</p>
           <a class="netflix-btn is-small" href="https://www.netflix.com/jp/title/81703410" target="_blank" rel="noopener noreferrer">Netflixで見る →</a>
         </li>
-        <li class="more-item" id="the-price-of-confession">
+        <li class="more-item" id="the-price-of-confession" data-mood="心理戦|不穏|緊張感|ダーク|犯罪心理">
           <figure class="more-fig"><img class="more-img" src="https://img.youtube.com/vi/NsbwyZEATcE/maxresdefault.jpg" alt="告白の代価の予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
           <h4 class="more-head"><span class="more-no">71.</span><span class="more-title">告白の代価</span></h4>
           <span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中3"><span class="on">★★★</span><span class="off">☆☆</span></span>
           <p>夫殺しの容疑をかけられた女性に、「罪をかぶる代わりにある人物を殺してほしい」という取引が持ちかけられます。</p>
           <a class="netflix-btn is-small" href="https://www.netflix.com/jp/title/81757813" target="_blank" rel="noopener noreferrer">Netflixで見る →</a>
         </li>
-        <li class="more-item" id="the-art-of-sarah">
+        <li class="more-item" id="the-art-of-sarah" data-mood="知的|心理戦|先が気になる|ダーク|犯罪心理">
           <figure class="more-fig"><img class="more-img" src="https://img.youtube.com/vi/Klz_mJfD-Q4/maxresdefault.jpg" alt="サラ・キムという女の予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
           <h4 class="more-head"><span class="more-no">72.</span><span class="more-title">サラ・キムという女</span></h4>
           <span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中3"><span class="on">★★★</span><span class="off">☆☆</span></span>
@@ -1362,28 +2116,28 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
     <div class="more-group">
       <h3 class="more-h3">諜報・政治スリラー</h3>
       <ul class="more-list">
-        <li class="more-item" id="caliphate">
+        <li class="more-item" id="caliphate" data-mood="緊張感|重厚|社会派|ヒリヒリ|諜報活動|政治的陰謀">
           <figure class="more-fig"><img class="more-img" src="https://img.youtube.com/vi/d11U7VTDFn0/maxresdefault.jpg" alt="カリフェイトの予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
           <h4 class="more-head"><span class="more-no">73.</span><span class="more-title">カリフェイト</span></h4>
           <span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span>
           <p>スウェーデンを標的にしたISISのテロ計画を、複数の女性の視点から描きます。</p>
           <a class="netflix-btn is-small" href="https://www.netflix.com/jp/title/80240005" target="_blank" rel="noopener noreferrer">Netflixで見る →</a>
         </li>
-        <li class="more-item" id="zero-day">
+        <li class="more-item" id="zero-day" data-mood="緊張感|重厚|心理戦|社会派|政治的陰謀">
           <figure class="more-fig"><img class="more-img" src="https://img.youtube.com/vi/kVQeL4YQlKA/maxresdefault.jpg" alt="ゼロデイの予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
           <h4 class="more-head"><span class="more-no">74.</span><span class="more-title">ゼロデイ</span></h4>
           <span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span>
           <p>大規模サイバー攻撃の調査委員会を、ロバート・デ・ニーロ演じる元米国大統領が率います。</p>
           <a class="netflix-btn is-small" href="https://www.netflix.com/jp/title/81598435" target="_blank" rel="noopener noreferrer">Netflixで見る →</a>
         </li>
-        <li class="more-item" id="borgen-power-glory">
+        <li class="more-item" id="borgen-power-glory" data-mood="知的|重厚|社会派|緊張感|政治的陰謀">
           <figure class="more-fig"><img class="more-img" src="https://img.youtube.com/vi/wWh9XOgJMEM/maxresdefault.jpg" alt="コペンハーゲン: 権力と栄光の予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
           <h4 class="more-head"><span class="more-no">75.</span><span class="more-title">コペンハーゲン: 権力と栄光</span></h4>
           <span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span>
           <p>デンマーク外相が、グリーンランドの石油をめぐる国際的な対立へ直面します。犯罪ものではなく政治ドラマとしての掲載です。</p>
           <a class="netflix-btn is-small" href="https://www.netflix.com/jp/title/81282868" target="_blank" rel="noopener noreferrer">Netflixで見る →</a>
         </li>
-        <li class="more-item" id="hit-run">
+        <li class="more-item" id="hit-run" data-mood="スリリング|アクション|先が気になる|ドキドキ|諜報活動|政治的陰謀">
           <figure class="more-fig"><img class="more-img" src="https://img.youtube.com/vi/87f1k078gjg/maxresdefault.jpg" alt="ヒット&amp;ラン －追跡－の予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
           <h4 class="more-head"><span class="more-no">76.</span><span class="more-title">ヒット&amp;ラン －追跡－</span></h4>
           <span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中3"><span class="on">★★★</span><span class="off">☆☆</span></span>
@@ -1395,28 +2149,28 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
     <div class="more-group">
       <h3 class="more-h3">社会派・実録犯罪・法廷</h3>
       <ul class="more-list">
-        <li class="more-item" id="the-lincoln-lawyer">
+        <li class="more-item" id="the-lincoln-lawyer" data-mood="知的|スリリング|先が気になる|法廷|小説原作">
           <figure class="more-fig"><img class="more-img" src="https://img.youtube.com/vi/a_lEQ7kFaK0/maxresdefault.jpg" alt="リンカーン弁護士の予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
           <h4 class="more-head"><span class="more-no">77.</span><span class="more-title">リンカーン弁護士</span></h4>
           <span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中3"><span class="on">★★★</span><span class="off">☆☆</span></span>
           <p>ロサンゼルスの刑事弁護士ミッキー・ハラーが、さまざまな事件を担当する法廷ドラマ。マイクル・コナリー原作。</p>
           <a class="netflix-btn is-small" href="https://www.netflix.com/jp/title/81303831" target="_blank" rel="noopener noreferrer">Netflixで見る →</a>
         </li>
-        <li class="more-item" id="the-breakthrough">
+        <li class="more-item" id="the-breakthrough" data-mood="知的|重厚|社会派|先が気になる|未解決事件|実話ベース">
           <figure class="more-fig"><img class="more-img" src="https://img.youtube.com/vi/zfR-h3Bna54/maxresdefault.jpg" alt="ブレイクスルーの予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
           <h4 class="more-head"><span class="more-no">78.</span><span class="more-title">ブレイクスルー</span></h4>
           <span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中3"><span class="on">★★★</span><span class="off">☆☆</span></span>
           <p>16年間未解決だった二重殺人事件を、捜査官と系譜学者がDNA捜査で追う実話ベースの作品。</p>
           <a class="netflix-btn is-small" href="https://www.netflix.com/jp/title/81566970" target="_blank" rel="noopener noreferrer">Netflixで見る →</a>
         </li>
-        <li class="more-item" id="murder-in-galicia">
+        <li class="more-item" id="murder-in-galicia" data-mood="重厚|社会派|不穏|先が気になる|実話ベース|警察捜査">
           <figure class="more-fig"><img class="more-img" src="https://img.youtube.com/vi/V7qdKH-USL8/maxresdefault.jpg" alt="ガリシアの殺人の予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
           <h4 class="more-head"><span class="more-no">79.</span><span class="more-title">ガリシアの殺人</span></h4>
           <span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中3"><span class="on">★★★</span><span class="off">☆☆</span></span>
           <p>女性が襲われた事件を捜査する治安警察の軍曹が、被害者の夫に疑いを抱くスペイン作品。</p>
           <a class="netflix-btn is-small" href="https://www.netflix.com/jp/title/82023389" target="_blank" rel="noopener noreferrer">Netflixで見る →</a>
         </li>
-        <li class="more-item" id="the-asunta-case">
+        <li class="more-item" id="the-asunta-case" data-mood="重厚|社会派|心理戦|不穏|実話ベース|警察捜査">
           <figure class="more-fig"><img class="more-img" src="https://img.youtube.com/vi/AKKS39qhGs0/maxresdefault.jpg" alt="アスンタ・バステラ事件の予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
           <h4 class="more-head"><span class="more-no">80.</span><span class="more-title">アスンタ・バステラ事件</span></h4>
           <span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中3"><span class="on">★★★</span><span class="off">☆☆</span></span>
@@ -1464,6 +2218,7 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
   <div class="side-toc__head"><p class="side-toc__title">CONTENTS</p><button type="button" class="side-toc__close" id="toc-dock-close" aria-label="目次を閉じる">閉じる<span aria-hidden="true"> ✕</span></button></div>
   <ol>
     <li><a href="#top10">まず観てほしい10本</a></li>
+    <li><a href="#mood">今の気分から探す</a></li>
     <li><a href="#crime">重厚クライム・裏社会</a></li>
     <li><a href="#investigation">本格犯罪捜査・連続殺人</a></li>
     <li><a href="#noir">北欧・欧州ノワール</a></li>
@@ -1546,5 +2301,36 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
   <a href="../about.html">About / Contact</a> · <a href="../review-policy.html">レビュー方針・評価について</a>
 </footer>
 
+<script>
+/* 今の気分から探す：タグを選ぶと該当する作品へのリンク一覧を表示（作品本文はすべて最初からページ内にある） */
+(function () {
+  var btns = document.querySelectorAll('.mood-btn');
+  var box = document.getElementById('mood-result');
+  var head = document.getElementById('mood-result-head');
+  var list = document.getElementById('mood-result-list');
+  var works = document.querySelectorAll('[data-mood]:not(.mood-btn)');
+  btns.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var on = btn.getAttribute('aria-pressed') !== 'true';
+      btns.forEach(function (b) { b.setAttribute('aria-pressed', 'false'); });
+      list.innerHTML = '';
+      if (!on) { box.hidden = true; return; }
+      btn.setAttribute('aria-pressed', 'true');
+      var tag = btn.getAttribute('data-mood'), n = 0;
+      works.forEach(function (a) {
+        if (a.getAttribute('data-mood').split('|').indexOf(tag) < 0) return;
+        var li = document.createElement('li'), link = document.createElement('a');
+        link.href = '#' + a.id;
+        link.textContent = a.querySelector('.work-title, .more-title').textContent;
+        li.appendChild(link);
+        if (a.classList.contains('more-item')) { var s = document.createElement('span'); s.className = 'sec'; s.textContent = 'こちらもおすすめ'; li.appendChild(s); }
+        list.appendChild(li); n++;
+      });
+      head.textContent = '「' + tag + '」の作品（' + n + '作品）';
+      box.hidden = false;
+    });
+  });
+})();
+</script>
 </body>
 </html>
