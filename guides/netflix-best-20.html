@@ -58,9 +58,9 @@
 :root{--ink:#1a1d23;--muted:#6b7280;--soft:#9aa1ab;--line:#e2e6ea;--paper:#fff;--accent:#e63946;--accent-d:#c0303c;--dark:#0c0c10;
 --latin:"Avenir Next","Helvetica Neue",Helvetica,Arial,sans-serif;
 --jp:-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",Meiryo,sans-serif;
---w:1120px;--snav-h:52px}
+--w:1120px}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:calc(var(--snav-h) + 12px)}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
 body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--jp);font-size:16px;line-height:1.9;letter-spacing:.02em;-webkit-font-smoothing:antialiased}
 a{color:inherit}img{max-width:100%;display:block}
 h1,h2,h3,h4,p,ul,ol,figure{margin:0}
@@ -109,16 +109,6 @@ h1,h2,h3,h4,p,ul,ol,figure{margin:0}
 .nh-jump a::after{content:"↓";font-family:var(--latin);opacity:.8}
 .nh-jump a:hover{background:var(--accent)}
 .nh a:focus-visible{outline:2px solid #fff;outline-offset:3px}
-
-/* ===== 固定ナビ（年間アーカイブのツールバーと同じ見せ方） ===== */
-.snav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
-.snav ul{list-style:none;margin:0 auto;padding:0 20px;max-width:var(--w);display:flex;justify-content:center;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
-.snav ul::-webkit-scrollbar{display:none}
-.snav li{flex:0 0 auto;display:flex;align-items:center}
-.snav li+li::before{content:"";width:1px;height:14px;background:var(--line)}
-.snav a{display:block;height:var(--snav-h);line-height:var(--snav-h);padding:0 18px;font-size:14px;color:var(--muted);text-decoration:none;white-space:nowrap;box-shadow:inset 0 -2px 0 transparent}
-.snav a:hover{color:var(--ink)}
-.snav a.is-active{color:var(--ink);font-weight:700;box-shadow:inset 0 -3px 0 var(--accent)}
 
 /* ===== 目次 ===== */
 .toc-box{margin:64px auto 0;border-top:2px solid var(--ink);padding-top:22px}
@@ -184,7 +174,7 @@ h1,h2,h3,h4,p,ul,ol,figure{margin:0}
 .genre-nav-sub a:hover{border-color:var(--accent)}
 
 /* ===== ジャンル別セクション（背景はセクション単位・全幅） ===== */
-.gsec{background:var(--sec-bg,#fff);padding:96px 0 32px;scroll-margin-top:var(--snav-h)}
+.gsec{background:var(--sec-bg,#fff);padding:96px 0 32px;scroll-margin-top:0}
 .gsec-head{margin-bottom:40px}
 .section-eyebrow{font-family:var(--jp);font-size:12px;letter-spacing:.14em;font-weight:600;color:#596170;margin-bottom:10px;display:flex;align-items:center;gap:12px}
 .section-eyebrow::before{content:"";width:32px;height:2px;background:var(--accent)}
@@ -194,7 +184,7 @@ h1,h2,h3,h4,p,ul,ol,figure{margin:0}
 /* ===== 作品（画像 16:9 全幅 → 左：作品情報／右：編集テキスト） ===== */
 .work{display:grid;grid-template-columns:minmax(0,36fr) minmax(0,64fr);column-gap:56px;
   grid-template-areas:"fig fig" "info text" "cta text";grid-template-rows:auto auto 1fr;align-items:start;
-  padding:72px 0;border-top:1px solid rgba(26,29,35,.14);scroll-margin-top:calc(var(--snav-h) + 8px)}
+  padding:72px 0;border-top:1px solid rgba(26,29,35,.14)}
 .gsec-head+.work,.preview-note+.work{border-top:0;padding-top:0}
 .work-fig{grid-area:fig;margin-bottom:40px;background:#dfe2e6}
 .work-img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
@@ -265,9 +255,6 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
   .wrap{padding:0 20px}
   .site-h nav{display:none}
   .site-h .wrap{height:52px}
-  :root{--snav-h:46px}
-  .snav ul{justify-content:flex-start;padding:0 8px}
-  .snav a{font-size:13px;padding:0 13px}
   .toc-box{margin-top:44px}
   .toc-list{grid-template-columns:1fr}
   .toc-list>li>a{padding:12px 2px;font-size:14px}
@@ -321,6 +308,61 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
   .nh-jump a{min-height:44px;padding:0 10px}
   .nh-jump a:last-child{grid-column:1/-1}
 }
+
+/* ===== 追従目次＋TOP（FICTION RADAR と同じ方式。共通部品 _dev/scripts/guides/float_toc.py で生成） =====
+   幅1492px以上：本文カラムの右外に固定（本文・作品画像には重ねない）。それ未満：下部の「目次」ボタン（現在のセクション名つき）とボトムシート */
+.side-toc{display:none}
+@media (min-width:1492px){
+  .side-toc{display:block;position:fixed;z-index:30;top:88px;left:calc(50% + 528px + 28px);width:min(210px,calc(50% - 528px - 28px - 20px));
+    max-height:calc(100vh - 88px - 84px);overflow-y:auto;overscroll-behavior:contain;padding:2px 4px 2px 0;transition:opacity .2s,visibility .2s}
+  .side-toc.is-hidden{opacity:0;visibility:hidden;pointer-events:none}
+}
+.side-toc__title{font-family:var(--latin);font-size:11px;letter-spacing:.24em;font-weight:700;color:var(--ink);margin:0 0 10px}
+.side-toc ol{list-style:none;margin:0;padding:0;border-left:1px solid var(--line)}
+.side-toc a{display:block;padding:6px 0 6px 12px;margin-left:-1px;border-left:2px solid transparent;font-size:12.5px;line-height:1.5;color:var(--muted);text-decoration:none}
+.side-toc a:hover{color:var(--ink)}
+.side-toc a:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+.side-toc ol ol{border-left:0;margin:0 0 4px}
+.side-toc ol ol a{padding:4px 0 4px 24px;font-size:12px}
+.side-toc a[aria-current="location"]{color:var(--accent-d);border-left-color:var(--accent);font-weight:700}
+.side-toc__head{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.side-toc__close{display:none}
+.toc-dock{display:none}
+.page-top{pointer-events:auto;flex-shrink:0;display:inline-flex;flex-direction:column;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;
+  border:1px solid var(--line);background:rgba(255,255,255,.97);box-shadow:0 6px 18px rgba(12,12,16,.16);font-family:var(--latin);font-weight:700;color:var(--accent-d);line-height:1;text-decoration:none}
+.page-top span{font-size:15px}
+.page-top small{font-size:8.5px;letter-spacing:.08em;margin-top:2px}
+.page-top:hover{border-color:var(--accent)}
+.page-top:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+@media (min-width:1492px){
+  .toc-dock{display:flex;position:fixed;z-index:45;right:24px;bottom:calc(16px + env(safe-area-inset-bottom,0px));pointer-events:none;transition:opacity .2s,visibility 0s}
+  .toc-dock.is-hidden{opacity:0;visibility:hidden;transition:opacity .2s,visibility 0s .2s}
+  .toc-dock__btn{display:none}
+}
+@media (max-width:1491px){
+  .toc-dock{display:flex;align-items:center;gap:8px;justify-content:center;position:fixed;z-index:45;left:50%;transform:translateX(-50%);
+    width:min(440px,calc(100% - 24px));bottom:calc(12px + env(safe-area-inset-bottom,0px));pointer-events:none;transition:opacity .2s,visibility 0s}
+  .toc-dock.is-hidden{opacity:0;visibility:hidden;transition:opacity .2s,visibility 0s .2s}
+  .toc-dock__btn{pointer-events:auto;display:inline-flex;align-items:center;gap:8px;max-width:100%;min-height:44px;padding:0 18px;border-radius:999px;
+    border:1px solid var(--line);background:rgba(255,255,255,.97);box-shadow:0 6px 18px rgba(12,12,16,.16);font:inherit;font-weight:700;font-size:14px;color:var(--ink);cursor:pointer}
+  .toc-dock__label{color:var(--accent-d);flex-shrink:0}
+  .toc-dock__cur{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:#4b5563;font-weight:500}
+  .toc-dock__cur:empty{display:none}
+  .toc-dock__cur::before{content:"｜";color:var(--line);margin-right:2px}
+  .toc-dock__icon{flex-shrink:0;width:8px;height:8px;border-right:2px solid var(--accent);border-bottom:2px solid var(--accent);transform:translateY(2px) rotate(-135deg);transition:transform .2s}
+  .toc-dock.is-open .toc-dock__icon{transform:translateY(-2px) rotate(45deg)}
+  .toc-dock__btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+  .side-toc.is-open{display:block;position:fixed;z-index:46;left:50%;transform:translateX(-50%);width:min(440px,calc(100% - 24px));
+    bottom:calc(66px + env(safe-area-inset-bottom,0px));max-height:min(62vh,480px);overflow-y:auto;overscroll-behavior:contain;
+    padding:14px 18px 10px;background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:0 14px 36px rgba(12,12,16,.22)}
+  .side-toc.is-open .side-toc__close{display:inline-flex;align-items:center;min-height:36px;padding:0 12px;border-radius:999px;border:1px solid var(--line);background:#fff;font:inherit;font-weight:700;font-size:12px;color:#4b5563;cursor:pointer}
+  .side-toc.is-open .side-toc__close:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+  .side-toc.is-open a{font-size:15px;padding:9px 0 9px 12px;color:#2b2f36}
+  .side-toc.is-open ol ol a{font-size:14px;padding:7px 0 7px 26px}
+  .side-toc.is-open a[aria-current="location"]{color:var(--accent-d)}
+}
+@media (prefers-reduced-motion:reduce){.side-toc,.toc-dock,.toc-dock__icon{transition:none}}
+
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.pick-fig img{transition:none}}
 </style>
 <!-- Google tag (gtag.js) -->
@@ -335,7 +377,7 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
 <body>
 
 <!-- ===== HEADER ===== -->
-<header class="site-h">
+<header class="site-h" id="top">
   <div class="wrap">
     <a class="brand" href="../index.html"><i></i>DRAMA RADAR</a>
     <nav aria-label="サイト"><a href="../index.html#feature" aria-current="page">FEATURE</a><a href="../archive/">ARCHIVE</a><a href="../about.html">ABOUT</a></nav>
@@ -358,20 +400,6 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
    </div>
   </div>
 </header>
-
-<!-- ===== 固定ナビ ===== -->
-<nav class="snav" aria-label="記事内ナビゲーション">
-  <ul>
-    <li><a href="#first5">まずこの5本</a></li>
-    <li><a href="#genre-mystery">ミステリー</a></li>
-    <li><a href="#genre-crime">クライム</a></li>
-    <li><a href="#genre-sf">SF・ファンタジー</a></li>
-    <li><a href="#genre-horror">ホラー</a></li>
-    <li><a href="#genre-human">ヒューマン</a></li>
-    <li><a href="#runnerup">次点</a></li>
-    <li><a href="#japan">番外編</a></li>
-  </ul>
-</nav>
 
 <main>
  <div class="wrap">
@@ -1787,6 +1815,89 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
  </div>
 </main>
 
+<!-- 追従目次：「まずこの5本」から表示。幅1492px以上は本文右側、それ未満は下部ボタンで目次を表示（共通部品 float_toc.py） -->
+<nav class="side-toc is-hidden" id="side-toc" aria-label="目次（固定）" aria-hidden="true">
+  <div class="side-toc__head"><p class="side-toc__title">CONTENTS</p><button type="button" class="side-toc__close" id="toc-dock-close" aria-label="目次を閉じる">閉じる<span aria-hidden="true"> ✕</span></button></div>
+  <ol>
+    <li><a href="#first5">まずこの5本</a></li>
+    <li><a href="#mood">今の気分から探す</a></li>
+    <li><a href="#genres">ジャンルから探す</a></li>
+    <li><a href="#genre-mystery">ミステリー・サスペンス</a></li>
+    <li><a href="#genre-crime">クライム・犯罪</a></li>
+    <li><a href="#genre-sf">SF・ファンタジー</a></li>
+    <li><a href="#genre-horror">ホラー・ダーク</a></li>
+    <li><a href="#genre-human">ヒューマン・社会派</a></li>
+    <li><a href="#runnerup">次点おすすめ10作品</a></li>
+    <li><a href="#japan">番外編・日本ドラマ5作品</a></li>
+    <li><a href="#related">関連記事</a></li>
+  </ol>
+</nav>
+<div class="toc-dock is-hidden" id="toc-dock">
+  <button type="button" class="toc-dock__btn" id="toc-dock-btn" aria-expanded="false" aria-controls="side-toc">
+    <span class="toc-dock__label">目次</span><span class="toc-dock__cur" id="toc-dock-cur"></span><span class="toc-dock__icon" aria-hidden="true"></span>
+  </button>
+  <a class="page-top" id="page-top" href="#top" aria-label="ページ上部へ戻る"><span aria-hidden="true">↑</span><small>TOP</small></a>
+</div>
+<script>
+(function () {
+  var side = document.getElementById('side-toc'), dock = document.getElementById('toc-dock'), btn = document.getElementById('toc-dock-btn');
+  var cur = document.getElementById('toc-dock-cur'), closeBtn = document.getElementById('toc-dock-close'), topBtn = document.getElementById('page-top');
+  var start = document.getElementById('first5');
+  if (!side || !dock || !btn || !start) return;
+  var wideMq = window.matchMedia('(min-width: 1492px)');
+  var links = Array.prototype.slice.call(side.querySelectorAll('a'));
+  var targets = links.map(function (a) { return document.getElementById(a.getAttribute('href').slice(1)); });
+  var open = false;
+  function setOpen(v, focusBtn) {
+    open = v;
+    side.classList.toggle('is-open', v); dock.classList.toggle('is-open', v);
+    btn.setAttribute('aria-expanded', v ? 'true' : 'false');
+    btn.setAttribute('aria-label', v ? '目次を閉じる' : '目次を開く');
+    if (!v && focusBtn) btn.focus({ preventScroll: true });
+    update();
+    if (v) (side.querySelector('[aria-current]') || links[0]).focus({ preventScroll: true });
+  }
+  // 表示：最初のセクション（first5）の見出しが画面上部を過ぎたら。現在地：見出しが上から120pxを過ぎた最後のセクション
+  function update() {
+    var wide = wideMq.matches;
+    if (wide && open) { open = false; side.classList.remove('is-open'); dock.classList.remove('is-open'); btn.setAttribute('aria-expanded', 'false'); }
+    var passed = start.getBoundingClientRect().top < 80;
+    var visible = wide ? passed : open;
+    side.classList.toggle('is-hidden', !visible);
+    side.setAttribute('aria-hidden', visible ? 'false' : 'true');
+    links.forEach(function (a) { if (visible) a.removeAttribute('tabindex'); else a.setAttribute('tabindex', '-1'); });
+    var line = 120, current = -1;
+    targets.forEach(function (t, i) { if (t && t.getBoundingClientRect().top <= line) current = i; });
+    links.forEach(function (a, i) { if (i === current) a.setAttribute('aria-current', 'location'); else a.removeAttribute('aria-current'); });
+    cur.textContent = current >= 0 ? links[current].textContent : '';
+    if (visible && current >= 0 && side.scrollHeight > side.clientHeight) {
+      var a = links[current], r = a.getBoundingClientRect(), s = side.getBoundingClientRect();
+      if (r.top < s.top || r.bottom > s.bottom) side.scrollTop += r.top - s.top - side.clientHeight / 2;
+    }
+    var footer = document.querySelector('footer');
+    var nearFooter = footer && footer.getBoundingClientRect().top < window.innerHeight;
+    var showDock = open || (passed && !nearFooter);
+    dock.classList.toggle('is-hidden', !showDock);
+    btn.tabIndex = (showDock && !wide) ? 0 : -1;
+    if (topBtn) topBtn.tabIndex = showDock ? 0 : -1;
+  }
+  btn.addEventListener('click', function () { setOpen(!open); });
+  if (topBtn) topBtn.addEventListener('click', function (e) {
+    e.preventDefault(); if (open) setOpen(false);
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    window.scrollTo({ top: 0, behavior: reduce ? 'instant' : 'smooth' });
+    if (history.replaceState) history.replaceState(null, '', location.pathname + location.search);
+  });
+  if (closeBtn) closeBtn.addEventListener('click', function () { setOpen(false, true); });
+  links.forEach(function (a) { a.addEventListener('click', function () { if (open) setOpen(false); }); });
+  document.addEventListener('keydown', function (e) { if (open && e.key === 'Escape') setOpen(false, true); });
+  document.addEventListener('click', function (e) { if (open && !side.contains(e.target) && !dock.contains(e.target)) setOpen(false); });
+  window.addEventListener('scroll', update, { passive: true });
+  window.addEventListener('resize', update);
+  update();
+})();
+</script>
+
 <footer>
   配信情報は2026年10月時点のものです。配信ラインナップは予告なく変更される場合があります。<br>
   <a href="../about.html">About / Contact</a> · <a href="../review-policy.html">レビュー方針・評価について</a>
@@ -1831,33 +1942,6 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
 })();
 </script>
 
-<script>
-/* 固定ナビ：表示中のセクションを強調し、項目をナビの中央へ寄せる */
-(function () {
-  var root = document.documentElement, nav = document.querySelector('.snav');
-  function setH() { root.style.setProperty('--snav-h', nav.querySelector('a').offsetHeight + 'px'); }
-  setH(); window.addEventListener('resize', setH);
-  var links = Array.prototype.slice.call(nav.querySelectorAll('a'));
-  var targets = links.map(function (a) { return document.getElementById(a.getAttribute('href').slice(1)); });
-  var current = null, ticking = false;
-  function update() {
-    ticking = false;
-    var line = nav.offsetHeight + 24, idx = -1;
-    for (var i = 0; i < targets.length; i++) { if (targets[i] && targets[i].getBoundingClientRect().top <= line) idx = i; }
-    var a = idx >= 0 ? links[idx] : null;
-    if (a === current) return;
-    links.forEach(function (l) { l.classList.remove('is-active'); l.removeAttribute('aria-current'); });
-    current = a;
-    if (a) {
-      a.classList.add('is-active'); a.setAttribute('aria-current', 'location');
-      var ul = nav.querySelector('ul'), li = a.parentNode;
-      if (ul.scrollWidth > ul.clientWidth) ul.scrollLeft = Math.max(0, li.offsetLeft - ul.offsetLeft - (ul.clientWidth - li.offsetWidth) / 2);
-    }
-  }
-  window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
-  update();
-})();
-</script>
 
 </body>
 </html>
