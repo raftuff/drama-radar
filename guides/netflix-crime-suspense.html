@@ -164,6 +164,9 @@ h1,h2,h3,h4,p,ul,ol,figure,dl,dd{margin:0}
 .mood-result a:hover{text-decoration:underline}
 .mood-result .sec{font-size:11px;color:var(--muted);margin-left:6px}
 
+.mood-more{display:none}
+.nh-lead.nh-lead-sp{display:none} /* スマホだけの短いリード（PC は通常のリード） */
+
 /* ===== ジャンル別セクション（背景はセクション単位・全幅） ===== */
 .gsec{background:var(--sec-bg,#fff);padding:96px 0 40px;scroll-margin-top:0}
 .gsec-head{margin-bottom:24px;max-width:820px}
@@ -291,6 +294,45 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
   .rating-dl{grid-template-columns:1fr;gap:4px}
   .rating-dl dd{margin-bottom:8px}
   .after{padding:44px 0 56px}
+
+  /* ---- 2026-12-10 SP改善（この記事だけ） ---- */
+  /* ヒーロー：画像6枚（3×2）を上に置き、文字は下の黒地へ。SPだけ画像のグラデーションを外す */
+  .nh-tiles{position:static;width:100%;height:auto;grid-template-rows:auto auto;gap:2px}
+  .nh-tiles img{aspect-ratio:4/3;height:auto}
+  .nh-shade{display:none}
+  .nh-inner{padding:16px 20px 24px}
+  .nh-back{display:none} /* ヘッダーのロゴでTOPへ戻れるのでSPでは出さない */
+  .nh-h1{font-size:21px;text-shadow:none}
+  .nh-lead{display:none}
+  .nh-lead.nh-lead-sp{display:block;font-size:14px;line-height:1.8;margin-top:12px}
+  .nh-note{font-size:11px}
+  .nh-jump{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:16px}
+  .nh-jump a{justify-content:center;text-align:center;white-space:normal;line-height:1.35;font-size:12px;letter-spacing:0;padding:8px 4px;min-height:40px}
+  .nh-jump a::after{display:none}
+  /* 目次：閉じた状態で開始、ジャンルのリンクを小さく */
+  .toc-box{margin-top:28px;padding-top:16px}
+  .toc-h{font-size:18px}
+  .toc-list{margin-top:10px}
+  .toc-list>li>a{padding:10px 2px;font-size:14px}
+  .toc-sub{padding:0 0 12px 31px;gap:6px}
+  .toc-sub a{font-size:12px;padding:2px 10px}
+  /* まず観てほしい10本 */
+  .blk{padding:40px 0 44px}
+  .blk-h{font-size:21px}
+  .blk-lead{margin-bottom:16px}
+  .picks{gap:8px}
+  .pick{min-height:0;padding:9px 10px;font-size:13.5px;line-height:1.45;border-top-width:2px}
+  /* 気分・テーマ：上位だけ表示して「すべて見る」 */
+  .mood-blk{padding-bottom:56px}
+  .mood-sub{margin:14px 0 8px}
+  .mood-tags{gap:6px}
+  .mood-btn{font-size:13px;padding:5px 11px;gap:5px}
+  .mood-tags[data-limit="8"]:not(.is-open) .mood-btn:nth-child(n+9),
+  .mood-tags[data-limit="6"]:not(.is-open) .mood-btn:nth-child(n+7){display:none}
+  .mood-more{display:inline-block;margin-top:8px;font:inherit;font-size:13px;color:var(--accent-d);background:none;border:0;padding:6px 0;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+  /* ジャンル見出し周り */
+  .gsec,.more-sec{padding:48px 0 16px}
+  .gsec-head{margin-bottom:16px}
 }
 
 /* ===== 追従目次＋TOP（FICTION RADAR と同じ方式。共通部品 _dev/scripts/guides/float_toc.py で生成） =====
@@ -381,6 +423,7 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
     <p class="nh-updated">2026年12月10日公開</p>
     <p class="nh-lead">重厚なクライムドラマから、犯罪心理を掘り下げる本格捜査もの、北欧ノワール、先の読めない心理サスペンスまで。</p>
     <p class="nh-lead">数百本の海外ドラマを観てきた管理人の視聴経験を軸に、Netflixで楽しめる犯罪・サスペンスドラマ80選を紹介。定番の傑作から知られざる良作まで、ジャンルや気分に合わせて次に観たい作品を探せる専門ガイドです。</p>
+    <p class="nh-lead nh-lead-sp">重厚なクライムドラマから北欧ノワール、心理サスペンスまで。数百本の海外ドラマを観てきた管理人の視聴経験を軸に、Netflixで楽しめる80作品をジャンル・気分別に紹介します。</p>
     <p class="nh-note">※配信状況は2026年12月10日時点。作品によって広告つきプランでは視聴できない場合があります。</p>
     <nav class="nh-jump" aria-label="記事内のジャンプ"><a href="#top10">まずこの10本</a><a href="#toc">ジャンルから探す</a><a href="#mood">今の気分から探す</a></nav>
    </div>
@@ -402,6 +445,8 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
       <li><a href="#related">関連記事</a></li>
     </ol>
   </details>
+  <script>/* スマホは目次を閉じた状態で始める（PC は開いたまま） */
+  if (window.matchMedia('(max-width:760px)').matches) document.getElementById('toc').removeAttribute('open');</script>
 
   <!-- まず観てほしい10本 -->
   <section class="blk" id="top10" aria-labelledby="top10-h">
@@ -427,9 +472,11 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
     <p class="blk-en">MOOD &amp; THEME</p>
     <h2 class="blk-h" id="mood-h">今の気分から探す</h2>
     <p class="mood-sub">気分</p>
-    <div class="mood-tags" role="group" aria-label="気分のタグ"><button type="button" class="mood-btn" data-mood="緊張感" aria-pressed="false">緊張感<span class="mood-count">36</span></button><button type="button" class="mood-btn" data-mood="ダーク" aria-pressed="false">ダーク<span class="mood-count">35</span></button><button type="button" class="mood-btn" data-mood="先が気になる" aria-pressed="false">先が気になる<span class="mood-count">32</span></button><button type="button" class="mood-btn" data-mood="重厚" aria-pressed="false">重厚<span class="mood-count">30</span></button><button type="button" class="mood-btn" data-mood="心理戦" aria-pressed="false">心理戦<span class="mood-count">27</span></button><button type="button" class="mood-btn" data-mood="不穏" aria-pressed="false">不穏<span class="mood-count">23</span></button><button type="button" class="mood-btn" data-mood="スリリング" aria-pressed="false">スリリング<span class="mood-count">22</span></button><button type="button" class="mood-btn" data-mood="ヒリヒリ" aria-pressed="false">ヒリヒリ<span class="mood-count">14</span></button><button type="button" class="mood-btn" data-mood="知的" aria-pressed="false">知的<span class="mood-count">14</span></button><button type="button" class="mood-btn" data-mood="社会派" aria-pressed="false">社会派<span class="mood-count">13</span></button><button type="button" class="mood-btn" data-mood="スタイリッシュ" aria-pressed="false">スタイリッシュ<span class="mood-count">10</span></button><button type="button" class="mood-btn" data-mood="アクション" aria-pressed="false">アクション<span class="mood-count">10</span></button><button type="button" class="mood-btn" data-mood="没入感" aria-pressed="false">没入感<span class="mood-count">8</span></button><button type="button" class="mood-btn" data-mood="北欧ノワール" aria-pressed="false">北欧ノワール<span class="mood-count">8</span></button><button type="button" class="mood-btn" data-mood="ドキドキ" aria-pressed="false">ドキドキ<span class="mood-count">7</span></button><button type="button" class="mood-btn" data-mood="奇天烈" aria-pressed="false">奇天烈<span class="mood-count">7</span></button><button type="button" class="mood-btn" data-mood="ゾクゾク" aria-pressed="false">ゾクゾク<span class="mood-count">7</span></button><button type="button" class="mood-btn" data-mood="一気見" aria-pressed="false">一気見<span class="mood-count">6</span></button><button type="button" class="mood-btn" data-mood="青春" aria-pressed="false">青春<span class="mood-count">1</span></button></div>
+    <div class="mood-tags" data-limit="8" role="group" aria-label="気分のタグ"><button type="button" class="mood-btn" data-mood="緊張感" aria-pressed="false">緊張感<span class="mood-count">36</span></button><button type="button" class="mood-btn" data-mood="ダーク" aria-pressed="false">ダーク<span class="mood-count">35</span></button><button type="button" class="mood-btn" data-mood="先が気になる" aria-pressed="false">先が気になる<span class="mood-count">32</span></button><button type="button" class="mood-btn" data-mood="重厚" aria-pressed="false">重厚<span class="mood-count">30</span></button><button type="button" class="mood-btn" data-mood="心理戦" aria-pressed="false">心理戦<span class="mood-count">27</span></button><button type="button" class="mood-btn" data-mood="不穏" aria-pressed="false">不穏<span class="mood-count">23</span></button><button type="button" class="mood-btn" data-mood="スリリング" aria-pressed="false">スリリング<span class="mood-count">22</span></button><button type="button" class="mood-btn" data-mood="ヒリヒリ" aria-pressed="false">ヒリヒリ<span class="mood-count">14</span></button><button type="button" class="mood-btn" data-mood="知的" aria-pressed="false">知的<span class="mood-count">14</span></button><button type="button" class="mood-btn" data-mood="社会派" aria-pressed="false">社会派<span class="mood-count">13</span></button><button type="button" class="mood-btn" data-mood="スタイリッシュ" aria-pressed="false">スタイリッシュ<span class="mood-count">10</span></button><button type="button" class="mood-btn" data-mood="アクション" aria-pressed="false">アクション<span class="mood-count">10</span></button><button type="button" class="mood-btn" data-mood="没入感" aria-pressed="false">没入感<span class="mood-count">8</span></button><button type="button" class="mood-btn" data-mood="北欧ノワール" aria-pressed="false">北欧ノワール<span class="mood-count">8</span></button><button type="button" class="mood-btn" data-mood="ドキドキ" aria-pressed="false">ドキドキ<span class="mood-count">7</span></button><button type="button" class="mood-btn" data-mood="奇天烈" aria-pressed="false">奇天烈<span class="mood-count">7</span></button><button type="button" class="mood-btn" data-mood="ゾクゾク" aria-pressed="false">ゾクゾク<span class="mood-count">7</span></button><button type="button" class="mood-btn" data-mood="一気見" aria-pressed="false">一気見<span class="mood-count">6</span></button><button type="button" class="mood-btn" data-mood="青春" aria-pressed="false">青春<span class="mood-count">1</span></button></div>
+    <button type="button" class="mood-more" aria-expanded="false">すべて見る（ほか11件）</button>
     <p class="mood-sub">テーマ</p>
-    <div class="mood-tags" role="group" aria-label="テーマのタグ"><button type="button" class="mood-btn" data-mood="警察捜査" aria-pressed="false">警察捜査<span class="mood-count">33</span></button><button type="button" class="mood-btn" data-mood="組織犯罪" aria-pressed="false">組織犯罪<span class="mood-count">21</span></button><button type="button" class="mood-btn" data-mood="小説原作" aria-pressed="false">小説原作<span class="mood-count">21</span></button><button type="button" class="mood-btn" data-mood="犯罪心理" aria-pressed="false">犯罪心理<span class="mood-count">19</span></button><button type="button" class="mood-btn" data-mood="実話ベース" aria-pressed="false">実話ベース<span class="mood-count">15</span></button><button type="button" class="mood-btn" data-mood="政治的陰謀" aria-pressed="false">政治的陰謀<span class="mood-count">14</span></button><button type="button" class="mood-btn" data-mood="連続殺人" aria-pressed="false">連続殺人<span class="mood-count">14</span></button><button type="button" class="mood-btn" data-mood="裏社会" aria-pressed="false">裏社会<span class="mood-count">12</span></button><button type="button" class="mood-btn" data-mood="諜報活動" aria-pressed="false">諜報活動<span class="mood-count">8</span></button><button type="button" class="mood-btn" data-mood="閉鎖的な地域社会" aria-pressed="false">閉鎖的な地域社会<span class="mood-count">5</span></button><button type="button" class="mood-btn" data-mood="法廷" aria-pressed="false">法廷<span class="mood-count">3</span></button><button type="button" class="mood-btn" data-mood="未解決事件" aria-pressed="false">未解決事件<span class="mood-count">3</span></button><button type="button" class="mood-btn" data-mood="復讐" aria-pressed="false">復讐<span class="mood-count">3</span></button></div>
+    <div class="mood-tags" data-limit="6" role="group" aria-label="テーマのタグ"><button type="button" class="mood-btn" data-mood="警察捜査" aria-pressed="false">警察捜査<span class="mood-count">33</span></button><button type="button" class="mood-btn" data-mood="組織犯罪" aria-pressed="false">組織犯罪<span class="mood-count">21</span></button><button type="button" class="mood-btn" data-mood="小説原作" aria-pressed="false">小説原作<span class="mood-count">21</span></button><button type="button" class="mood-btn" data-mood="犯罪心理" aria-pressed="false">犯罪心理<span class="mood-count">19</span></button><button type="button" class="mood-btn" data-mood="実話ベース" aria-pressed="false">実話ベース<span class="mood-count">15</span></button><button type="button" class="mood-btn" data-mood="政治的陰謀" aria-pressed="false">政治的陰謀<span class="mood-count">14</span></button><button type="button" class="mood-btn" data-mood="連続殺人" aria-pressed="false">連続殺人<span class="mood-count">14</span></button><button type="button" class="mood-btn" data-mood="裏社会" aria-pressed="false">裏社会<span class="mood-count">12</span></button><button type="button" class="mood-btn" data-mood="諜報活動" aria-pressed="false">諜報活動<span class="mood-count">8</span></button><button type="button" class="mood-btn" data-mood="閉鎖的な地域社会" aria-pressed="false">閉鎖的な地域社会<span class="mood-count">5</span></button><button type="button" class="mood-btn" data-mood="法廷" aria-pressed="false">法廷<span class="mood-count">3</span></button><button type="button" class="mood-btn" data-mood="未解決事件" aria-pressed="false">未解決事件<span class="mood-count">3</span></button><button type="button" class="mood-btn" data-mood="復讐" aria-pressed="false">復讐<span class="mood-count">3</span></button></div>
+    <button type="button" class="mood-more" aria-expanded="false">すべて見る（ほか7件）</button>
     <div class="mood-result" id="mood-result" hidden aria-live="polite">
       <p class="mood-result-head" id="mood-result-head"></p>
       <ul id="mood-result-list"></ul>
@@ -2302,6 +2349,17 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
 </footer>
 
 <script>
+/* スマホ：気分・テーマのタグを「すべて見る」で展開／たたむ */
+document.querySelectorAll('.mood-more').forEach(function (b) {
+  var g = b.previousElementSibling;
+  var label = b.textContent;
+  b.addEventListener('click', function () {
+    var open = !g.classList.contains('is-open');
+    g.classList.toggle('is-open', open);
+    b.setAttribute('aria-expanded', open ? 'true' : 'false');
+    b.textContent = open ? 'たたむ' : label;
+  });
+});
 /* 今の気分から探す：タグを選ぶと該当する作品へのリンク一覧を表示（作品本文はすべて最初からページ内にある） */
 (function () {
   var btns = document.querySelectorAll('.mood-btn');
