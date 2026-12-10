@@ -73,11 +73,13 @@ h1,h2,h3,h4,p,ul,ol,figure,dl,dd{margin:0}
 .site-h nav a{font-family:var(--latin);font-size:12px;letter-spacing:.14em;text-decoration:none;margin-left:24px;color:rgba(255,255,255,.62)}
 .site-h nav a:hover,.site-h nav a[aria-current]{color:#fff}
 
-/* ===== HERO（全幅・黒地。作品イラストは画像制作後に右側へ追加する） ===== */
+/* ===== HERO（全幅。PC：左＝黒地にタイトル・リード・ボタン／右＝作品イラスト3×2。横グラデーションでつなぐ。Netflix 35選と同じ） ===== */
 .nh{position:relative;isolation:isolate;overflow:hidden;background:var(--dark);color:#fff}
-.nh::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse at 85% 30%,rgba(230,57,70,.18),rgba(12,12,16,0) 55%)}
-.nh-inner{max-width:1280px;margin:0 auto;padding:44px 48px 52px;min-height:520px;display:flex;flex-direction:column;justify-content:center}
-.nh-text{max-width:760px}
+.nh-tiles{position:absolute;top:0;right:0;bottom:0;width:57%;z-index:-2;display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(2,1fr);gap:3px;background:var(--dark)}
+.nh-tiles img{width:100%;height:100%;object-fit:cover}
+.nh-shade{position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,var(--dark) 0%,var(--dark) 43%,rgba(12,12,16,.86) 49%,rgba(12,12,16,.5) 56%,rgba(12,12,16,.14) 64%,rgba(12,12,16,0) 72%)}
+.nh-inner{max-width:1280px;margin:0 auto;padding:36px 48px 40px;min-height:620px;display:flex;flex-direction:column;justify-content:center}
+.nh-text{max-width:560px}
 .nh-back{display:inline-block;font-family:var(--latin);font-size:13px;letter-spacing:.08em;color:rgba(255,255,255,.66);text-decoration:none;margin-bottom:18px}
 .nh-back:hover{color:#fff}
 .nh-eyebrow{font-family:var(--latin);font-size:13px;letter-spacing:.34em;font-weight:600;color:rgba(255,255,255,.9);display:flex;align-items:center;gap:14px;margin-bottom:14px}
@@ -89,7 +91,7 @@ h1,h2,h3,h4,p,ul,ol,figure,dl,dd{margin:0}
 .nh-h1 .h1-2 small{font-family:var(--jp);font-size:.42em;font-weight:800;margin-right:.15em;letter-spacing:.02em}
 .nh-h1 .h1-3{font-size:clamp(17px,1.6vw,22px);margin-top:6px;letter-spacing:.04em}
 .nh-updated{font-size:13px;color:rgba(255,255,255,.62);margin-top:12px;letter-spacing:.06em}
-.nh-lead{font-size:15px;line-height:1.9;color:rgba(255,255,255,.9);margin-top:18px;max-width:640px}
+.nh-lead{font-size:15px;line-height:1.9;color:rgba(255,255,255,.9);margin-top:18px}
 .nh-lead+.nh-lead{margin-top:.6em}
 .nh-note{font-size:12px;color:rgba(255,255,255,.62);margin-top:14px}
 .nh-jump{display:flex;flex-wrap:wrap;gap:14px;margin-top:26px}
@@ -135,10 +137,12 @@ h1,h2,h3,h4,p,ul,ol,figure,dl,dd{margin:0}
 .section-count{font-family:var(--latin);font-weight:300;font-size:22px;color:#596170;margin-left:14px;letter-spacing:0}
 .section-lead{font-size:16px;line-height:1.95;color:#2b2f36;margin-top:14px}
 
-/* ===== 作品（左：作品情報／右：本文。作品画像は後日追加） ===== */
+/* ===== 作品（画像 16:9 全幅 → 左：作品情報／右：本文） ===== */
 .work{display:grid;grid-template-columns:minmax(0,34fr) minmax(0,66fr);column-gap:56px;
-  grid-template-areas:"info text" "cta text";grid-template-rows:auto 1fr;align-items:start;
-  padding:56px 0;border-top:1px solid rgba(26,29,35,.14)}
+  grid-template-areas:"fig fig" "info text" "cta text";grid-template-rows:auto auto 1fr;align-items:start;
+  padding:72px 0;border-top:1px solid rgba(26,29,35,.14)}
+.work-fig{grid-area:fig;margin-bottom:36px;background:#dfe2e6}
+.work-img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
 .gsec-head+.work{margin-top:24px}
 .work-info{grid-area:info}
 .work-text{grid-area:text}
@@ -170,6 +174,8 @@ h1,h2,h3,h4,p,ul,ol,figure,dl,dd{margin:0}
 .more-no{font-family:var(--latin);font-size:13px;color:#596170;letter-spacing:.06em}
 .more-title{font-size:18px;font-weight:700;line-height:1.5}
 .more-item .stars{font-size:15px}
+.more-fig{background:#dfe2e6;margin-bottom:6px}
+.more-img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
 .more-item p{font-size:15px;line-height:1.9;color:#2b2f36}
 .more-item .netflix-btn{align-self:flex-start;margin-top:4px}
 
@@ -198,10 +204,14 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
   .picks{grid-template-columns:repeat(3,minmax(0,1fr))}
   .related-list{grid-template-columns:1fr}
   .toc-list{grid-template-columns:1fr}
-  .nh-inner{min-height:480px;padding:40px 32px 44px}
+  .nh-tiles{width:52%}
+  .nh-shade{background:linear-gradient(90deg,var(--dark) 0%,var(--dark) 50%,rgba(12,12,16,.7) 56%,rgba(12,12,16,.25) 64%,rgba(12,12,16,0) 72%)}
+  .nh-inner{min-height:600px;padding:40px 32px 44px}
+  .nh-text{max-width:min(470px,46vw)}
 }
 @media (max-width:900px){
-  .work{grid-template-columns:1fr;grid-template-areas:"info" "text" "cta";grid-template-rows:auto}
+  .work{grid-template-columns:1fr;grid-template-areas:"fig" "info" "text" "cta";grid-template-rows:auto}
+  .work-fig{margin-bottom:24px}
   .work-info{margin-bottom:22px}
   .more-list{grid-template-columns:1fr}
 }
@@ -210,8 +220,12 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
   .wrap{padding:0 20px}
   .site-h nav{display:none}
   .site-h .wrap{height:52px}
-  .nh-inner{min-height:0;padding:24px 20px 34px;display:block}
-  .nh-back{font-size:11px;margin-bottom:28px}
+  .nh-tiles{width:100%;bottom:auto;height:260px}
+  .nh-shade{background:linear-gradient(180deg,rgba(12,12,16,.25) 0,rgba(12,12,16,.4) 100px,rgba(12,12,16,.88) 190px,var(--dark) 260px)}
+  .nh-inner{min-height:0;padding:20px 20px 30px;display:block}
+  .nh-text{max-width:none}
+  .nh-back{margin-bottom:84px;font-size:11px;color:#fff;background:rgba(12,12,16,.66);padding:3px 12px;border-radius:999px}
+  .nh-h1{text-shadow:0 2px 14px rgba(0,0,0,.5)}
   .nh-eyebrow{font-size:11px;letter-spacing:.26em;margin-bottom:12px}
   .nh-h1 .h1-0,.nh-h1 .h1-1{font-size:23px}
   .nh-h1 .h1-2{font-size:54px}
@@ -231,7 +245,8 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
   .gsec,.more-sec{padding:64px 0 24px}
   .section-h2{font-size:24px}
   .section-lead{font-size:15px}
-  .work{padding:44px 0}
+  .work{padding:48px 0}
+  .work-fig{margin:0 -20px 20px}
   .work-title{font-size:23px}
   .work-text p{font-size:15px;line-height:1.9}
   .netflix-btn{display:flex;justify-content:center;width:100%;padding:11px 20px}
@@ -319,6 +334,8 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
 
 <!-- ===== HERO ===== -->
 <header class="nh">
+  <div class="nh-tiles" aria-hidden="true"><img src="../images/guides/netflix-35-main-11-mobland.webp?v=20261013-2" alt="" width="1600" height="900" decoding="async" fetchpriority="high"><img src="../images/guides/netflix-35-main-03-mindhunter.webp?v=20261013-2" alt="" width="1600" height="900" decoding="async" fetchpriority="high"><img src="../images/guides/netflix-35-main-02-better-call-saul.webp?v=20261013-2" alt="" width="1600" height="900" decoding="async" fetchpriority="high"><img src="../images/guides/netflix-35-main-04-narcos.webp?v=20261013-2" alt="" width="1600" height="900" decoding="async" fetchpriority="high"><img src="../images/guides/netflix-35-main-15-the-alienist.webp?v=20261013-2" alt="" width="1600" height="900" decoding="async" fetchpriority="high"><img src="../images/guides/netflix-35-main-34-the-chestnut-man.webp?v=20261013-2" alt="" width="1600" height="900" decoding="async" fetchpriority="high"></div>
+  <div class="nh-shade" aria-hidden="true"></div>
   <div class="nh-inner">
    <div class="nh-text">
     <a class="nh-back" href="../index.html">← DRAMA RADAR TOP</a>
@@ -378,6 +395,7 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
       <p class="section-lead">犯罪組織、麻薬カルテル、ギャング、裏社会。善悪では割り切れない人物たちの欲望と選択が、巨大な犯罪の構造へとつながっていく作品を集めました。</p>
     </div>
     <article class="work" id="mobland">
+      <figure class="work-fig"><img class="work-img" src="../images/guides/netflix-35-main-11-mobland.webp?v=20261013-2" alt="モブランドのイメージイラスト" width="1600" height="900" loading="lazy" decoding="async"></figure>
       <div class="work-info">
         <p class="work-no">1.</p>
         <h3 class="work-title">モブランド</h3>
@@ -392,6 +410,7 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
     </article>
 
     <article class="work" id="breaking-bad">
+      <figure class="work-fig"><img class="work-img" src="../images/archive/2018-best-breaking-bad-s1.webp" alt="ブレイキング・バッドの作品画像" width="1600" height="900" loading="lazy" decoding="async"></figure>
       <div class="work-info">
         <p class="work-no">2.</p>
         <h3 class="work-title">ブレイキング・バッド</h3>
@@ -406,6 +425,7 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
     </article>
 
     <article class="work" id="better-call-saul">
+      <figure class="work-fig"><img class="work-img" src="../images/guides/netflix-35-main-02-better-call-saul.webp?v=20261013-2" alt="ベター・コール・ソウルのイメージイラスト" width="1600" height="900" loading="lazy" decoding="async"></figure>
       <div class="work-info">
         <p class="work-no">3.</p>
         <h3 class="work-title">ベター・コール・ソウル</h3>
@@ -420,6 +440,7 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
     </article>
 
     <article class="work" id="narcos">
+      <figure class="work-fig"><img class="work-img" src="../images/guides/netflix-35-main-04-narcos.webp?v=20261013-2" alt="ナルコスのイメージイラスト" width="1600" height="900" loading="lazy" decoding="async"></figure>
       <div class="work-info">
         <p class="work-no">4.</p>
         <h3 class="work-title">ナルコス</h3>
@@ -434,6 +455,7 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
     </article>
 
     <article class="work" id="ozark">
+      <figure class="work-fig"><img class="work-img" src="../images/archive/2018-best-ozark-s2.webp" alt="オザークへようこその作品画像" width="1333" height="750" loading="lazy" decoding="async"></figure>
       <div class="work-info">
         <p class="work-no">5.</p>
         <h3 class="work-title">オザークへようこそ</h3>
@@ -448,6 +470,7 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
     </article>
 
     <article class="work" id="peaky-blinders">
+      <figure class="work-fig"><img class="work-img" src="https://img.youtube.com/vi/Lq3qd6gqzYg/maxresdefault.jpg" alt="ピーキー・ブラインダーズの予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
       <div class="work-info">
         <p class="work-no">6.</p>
         <h3 class="work-title">ピーキー・ブラインダーズ</h3>
@@ -462,6 +485,7 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
     </article>
 
     <article class="work" id="suburra-blood-on-rome">
+      <figure class="work-fig"><img class="work-img" src="https://img.youtube.com/vi/_Jh435bix8Q/maxresdefault.jpg" alt="Suburra －暗黒街－の予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
       <div class="work-info">
         <p class="work-no">7.</p>
         <h3 class="work-title">Suburra －暗黒街－</h3>
@@ -476,6 +500,7 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
     </article>
 
     <article class="work" id="snabba-cash">
+      <figure class="work-fig"><img class="work-img" src="https://img.youtube.com/vi/GngK-viEcRo/maxresdefault.jpg" alt="イージーマネー: 新たな時代の予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
       <div class="work-info">
         <p class="work-no">8.</p>
         <h3 class="work-title">イージーマネー: 新たな時代</h3>
@@ -490,6 +515,7 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
     </article>
 
     <article class="work" id="money-heist">
+      <figure class="work-fig"><img class="work-img" src="../images/guides/netflix-35-main-21-money-heist.webp?v=20261013-2" alt="ペーパー・ハウスのイメージイラスト" width="1600" height="900" loading="lazy" decoding="async"></figure>
       <div class="work-info">
         <p class="work-no">9.</p>
         <h3 class="work-title">ペーパー・ハウス</h3>
@@ -504,6 +530,7 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
     </article>
 
     <article class="work" id="the-gentlemen">
+      <figure class="work-fig"><img class="work-img" src="../images/guides/netflix-35-runnerup-03-the-gentlemen.webp?v=20261013-2" alt="ジェントルメンのイメージイラスト" width="1600" height="900" loading="lazy" decoding="async"></figure>
       <div class="work-info">
         <p class="work-no">10.</p>
         <h3 class="work-title">ジェントルメン</h3>
@@ -518,6 +545,7 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
     </article>
 
     <article class="work" id="el-chapo">
+      <figure class="work-fig"><img class="work-img" src="https://img.youtube.com/vi/zeq1cBzgnzA/maxresdefault.jpg" alt="エル・チャポの予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
       <div class="work-info">
         <p class="work-no">11.</p>
         <h3 class="work-title">エル・チャポ</h3>
@@ -540,6 +568,7 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
       <p class="section-lead">刑事、FBI、犯罪心理学者たちが、連続殺人や難事件の真相を追う作品群です。</p>
     </div>
     <article class="work" id="mindhunter">
+      <figure class="work-fig"><img class="work-img" src="../images/guides/netflix-35-main-03-mindhunter.webp?v=20261013-2" alt="マインドハンターのイメージイラスト" width="1600" height="900" loading="lazy" decoding="async"></figure>
       <div class="work-info">
         <p class="work-no">12.</p>
         <h3 class="work-title">マインドハンター</h3>
@@ -554,6 +583,7 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
     </article>
 
     <article class="work" id="the-alienist">
+      <figure class="work-fig"><img class="work-img" src="../images/guides/netflix-35-main-15-the-alienist.webp?v=20261013-2" alt="エイリアニストのイメージイラスト" width="1600" height="900" loading="lazy" decoding="async"></figure>
       <div class="work-info">
         <p class="work-no">13.</p>
         <h3 class="work-title">エイリアニスト</h3>
@@ -568,6 +598,7 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
     </article>
 
     <article class="work" id="marcella">
+      <figure class="work-fig"><img class="work-img" src="../images/guides/netflix-35-main-13-marcella.webp?v=20261013-2" alt="女刑事マーチェラのイメージイラスト" width="1600" height="900" loading="lazy" decoding="async"></figure>
       <div class="work-info">
         <p class="work-no">14.</p>
         <h3 class="work-title">女刑事マーチェラ</h3>
@@ -582,6 +613,7 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
     </article>
 
     <article class="work" id="criminal">
+      <figure class="work-fig"><img class="work-img" src="https://img.youtube.com/vi/aAZac21Y9D8/maxresdefault.jpg" alt="クリミナルの予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
       <div class="work-info">
         <p class="work-no">15.</p>
         <h3 class="work-title">クリミナル</h3>
@@ -596,6 +628,7 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
     </article>
 
     <article class="work" id="bodies">
+      <figure class="work-fig"><img class="work-img" src="../images/guides/netflix-35-main-32-bodies.webp?v=20261013-2" alt="Bodies/ボディーズのイメージイラスト" width="1600" height="900" loading="lazy" decoding="async"></figure>
       <div class="work-info">
         <p class="work-no">16.</p>
         <h3 class="work-title">Bodies/ボディーズ</h3>
@@ -610,6 +643,7 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
     </article>
 
     <article class="work" id="good-morning-ver-nica">
+      <figure class="work-fig"><img class="work-img" src="https://img.youtube.com/vi/yd_x_sVqp94/maxresdefault.jpg" alt="グッドモーニング、ヴェロニカの予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
       <div class="work-info">
         <p class="work-no">17.</p>
         <h3 class="work-title">グッドモーニング、ヴェロニカ</h3>
@@ -624,6 +658,7 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
     </article>
 
     <article class="work" id="mr-mercedes">
+      <figure class="work-fig"><img class="work-img" src="https://img.youtube.com/vi/YVN3wpkNk9s/maxresdefault.jpg" alt="ミスター・メルセデスの予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
       <div class="work-info">
         <p class="work-no">18.</p>
         <h3 class="work-title">ミスター・メルセデス</h3>
@@ -638,6 +673,7 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
     </article>
 
     <article class="work" id="dept-q">
+      <figure class="work-fig"><img class="work-img" src="https://img.youtube.com/vi/f-434sHSCLE/maxresdefault.jpg" alt="特別捜査部Qの予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
       <div class="work-info">
         <p class="work-no">19.</p>
         <h3 class="work-title">特別捜査部Q</h3>
@@ -661,6 +697,7 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
       <p class="section-lead">冷たい土地、閉鎖的な町、長く隠されてきた秘密。北欧を中心とした犯罪ドラマを選びました。</p>
     </div>
     <article class="work" id="the-chestnut-man">
+      <figure class="work-fig"><img class="work-img" src="../images/guides/netflix-35-main-34-the-chestnut-man.webp?v=20261013-2" alt="チェスナットマンのイメージイラスト" width="1600" height="900" loading="lazy" decoding="async"></figure>
       <div class="work-info">
         <p class="work-no">20.</p>
         <h3 class="work-title">チェスナットマン</h3>
@@ -675,6 +712,7 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
     </article>
 
     <article class="work" id="blood-sacrifice">
+      <figure class="work-fig"><img class="work-img" src="../img/blood-sacrifice.jpg" alt="ブラッド・サクリファイスの作品画像" width="1653" height="952" loading="lazy" decoding="async"></figure>
       <div class="work-info">
         <p class="work-no">21.</p>
         <h3 class="work-title">ブラッド・サクリファイス</h3>
@@ -689,6 +727,7 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
     </article>
 
     <article class="work" id="bitter-daisies">
+      <figure class="work-fig"><img class="work-img" src="https://img.youtube.com/vi/HbrnRO4IOSQ/maxresdefault.jpg" alt="ビター・デイジーの予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
       <div class="work-info">
         <p class="work-no">22.</p>
         <h3 class="work-title">ビター・デイジー</h3>
@@ -702,6 +741,7 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
     </article>
 
     <article class="work" id="detective-hole">
+      <figure class="work-fig"><img class="work-img" src="https://img.youtube.com/vi/QozBsgrEjnE/maxresdefault.jpg" alt="刑事ハリー・ホーレの予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
       <div class="work-info">
         <p class="work-no">23.</p>
         <h3 class="work-title">刑事ハリー・ホーレ</h3>
@@ -716,6 +756,7 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
     </article>
 
     <article class="work" id="bordertown">
+      <figure class="work-fig"><img class="work-img" src="https://img.youtube.com/vi/eqe8qOn7PPU/maxresdefault.jpg" alt="ボーダータウン 犯罪が眠る街の予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
       <div class="work-info">
         <p class="work-no">24.</p>
         <h3 class="work-title">ボーダータウン 犯罪が眠る街</h3>
@@ -730,6 +771,7 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
     </article>
 
     <article class="work" id="the-glass-dome">
+      <figure class="work-fig"><img class="work-img" src="https://img.youtube.com/vi/dcc5kj9jp3c/maxresdefault.jpg" alt="ガラスドームの予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
       <div class="work-info">
         <p class="work-no">25.</p>
         <h3 class="work-title">ガラスドーム</h3>
@@ -744,6 +786,7 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
     </article>
 
     <article class="work" id="copenhagen-cowboy">
+      <figure class="work-fig"><img class="work-img" src="https://img.youtube.com/vi/3KBA_8tyI7U/maxresdefault.jpg" alt="コペンハーゲン・カウボーイの予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
       <div class="work-info">
         <p class="work-no">26.</p>
         <h3 class="work-title">コペンハーゲン・カウボーイ</h3>
@@ -767,6 +810,7 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
       <p class="section-lead">事件の「犯人」だけではなく、動機、記憶、秘密、人間関係をたどっていく作品を中心に選びました。</p>
     </div>
     <article class="work" id="13-reasons-why">
+      <figure class="work-fig"><img class="work-img" src="../images/guides/netflix-35-main-07-13-reasons-why.webp?v=20261013-2" alt="13の理由のイメージイラスト" width="1600" height="900" loading="lazy" decoding="async"></figure>
       <div class="work-info">
         <p class="work-no">27.</p>
         <h3 class="work-title">13の理由</h3>
@@ -782,6 +826,7 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
     </article>
 
     <article class="work" id="the-sinner">
+      <figure class="work-fig"><img class="work-img" src="../images/guides/netflix-35-main-17-the-sinner.webp?v=20261013-2" alt="The Sinner －隠された理由－のイメージイラスト" width="1600" height="900" loading="lazy" decoding="async"></figure>
       <div class="work-info">
         <p class="work-no">28.</p>
         <h3 class="work-title">The Sinner －隠された理由－</h3>
@@ -796,6 +841,7 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
     </article>
 
     <article class="work" id="ripley">
+      <figure class="work-fig"><img class="work-img" src="https://img.youtube.com/vi/0ri2biYLeaI/maxresdefault.jpg" alt="リプリーの予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
       <div class="work-info">
         <p class="work-no">29.</p>
         <h3 class="work-title">リプリー</h3>
@@ -810,6 +856,7 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
     </article>
 
     <article class="work" id="the-innocent">
+      <figure class="work-fig"><img class="work-img" src="https://img.youtube.com/vi/FoYWQ3hC5jo/maxresdefault.jpg" alt="イノセントの予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
       <div class="work-info">
         <p class="work-no">30.</p>
         <h3 class="work-title">イノセント</h3>
@@ -824,6 +871,7 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
     </article>
 
     <article class="work" id="safe">
+      <figure class="work-fig"><img class="work-img" src="../images/guides/netflix-35-main-25-safe.webp?v=20261013-2" alt="SAFE 埋もれた秘密のイメージイラスト" width="1600" height="900" loading="lazy" decoding="async"></figure>
       <div class="work-info">
         <p class="work-no">31.</p>
         <h3 class="work-title">SAFE 埋もれた秘密</h3>
@@ -838,6 +886,7 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
     </article>
 
     <article class="work" id="clickbait">
+      <figure class="work-fig"><img class="work-img" src="https://img.youtube.com/vi/JZJo0BFZDQ8/maxresdefault.jpg" alt="クリックベイトの予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
       <div class="work-info">
         <p class="work-no">32.</p>
         <h3 class="work-title">クリックベイト</h3>
@@ -852,6 +901,7 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
     </article>
 
     <article class="work" id="the-watcher">
+      <figure class="work-fig"><img class="work-img" src="https://img.youtube.com/vi/3DRZZCVzx4U/maxresdefault.jpg" alt="ザ・ウォッチャーの予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
       <div class="work-info">
         <p class="work-no">33.</p>
         <h3 class="work-title">ザ・ウォッチャー</h3>
@@ -866,6 +916,7 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
     </article>
 
     <article class="work" id="baby-reindeer">
+      <figure class="work-fig"><img class="work-img" src="../images/guides/netflix-35-main-29-baby-reindeer.webp?v=20261013-2" alt="私のトナカイちゃんのイメージイラスト" width="1600" height="900" loading="lazy" decoding="async"></figure>
       <div class="work-info">
         <p class="work-no">34.</p>
         <h3 class="work-title">私のトナカイちゃん</h3>
@@ -881,6 +932,7 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
     </article>
 
     <article class="work" id="i-will-find-you">
+      <figure class="work-fig"><img class="work-img" src="https://img.youtube.com/vi/S-1Sl0noYMo/maxresdefault.jpg" alt="捜索者の血の予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
       <div class="work-info">
         <p class="work-no">35.</p>
         <h3 class="work-title">捜索者の血</h3>
@@ -904,6 +956,7 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
       <p class="section-lead">スパイ、外交、テロ、政府内部の陰謀。国家や組織の思惑が動く作品をまとめました。</p>
     </div>
     <article class="work" id="the-diplomat">
+      <figure class="work-fig"><img class="work-img" src="../images/guides/netflix-35-main-26-the-diplomat.webp?v=20261013-2" alt="ザ・ディプロマットのイメージイラスト" width="1600" height="900" loading="lazy" decoding="async"></figure>
       <div class="work-info">
         <p class="work-no">36.</p>
         <h3 class="work-title">ザ・ディプロマット</h3>
@@ -918,6 +971,7 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
     </article>
 
     <article class="work" id="kleo">
+      <figure class="work-fig"><img class="work-img" src="https://img.youtube.com/vi/Zd3k7BOlJpE/maxresdefault.jpg" alt="KLEO/クレオの予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
       <div class="work-info">
         <p class="work-no">37.</p>
         <h3 class="work-title">KLEO/クレオ</h3>
@@ -932,6 +986,7 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
     </article>
 
     <article class="work" id="killing-eve">
+      <figure class="work-fig"><img class="work-img" src="https://img.youtube.com/vi/axerfm56Ty8/maxresdefault.jpg" alt="キリング・イヴ／Killing Eveの予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
       <div class="work-info">
         <p class="work-no">38.</p>
         <h3 class="work-title">キリング・イヴ／Killing Eve</h3>
@@ -946,6 +1001,7 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
     </article>
 
     <article class="work" id="black-doves">
+      <figure class="work-fig"><img class="work-img" src="../images/guides/black-doves-s2.webp" alt="ブラック・ダヴの作品画像" width="1280" height="720" loading="lazy" decoding="async"></figure>
       <div class="work-info">
         <p class="work-no">39.</p>
         <h3 class="work-title">ブラック・ダヴ</h3>
@@ -960,6 +1016,7 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
     </article>
 
     <article class="work" id="bodyguard">
+      <figure class="work-fig"><img class="work-img" src="https://img.youtube.com/vi/YV77RRpD0kg/maxresdefault.jpg" alt="ボディガード －守るべきもの－の予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
       <div class="work-info">
         <p class="work-no">40.</p>
         <h3 class="work-title">ボディガード －守るべきもの－</h3>
@@ -974,6 +1031,7 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
     </article>
 
     <article class="work" id="the-night-agent">
+      <figure class="work-fig"><img class="work-img" src="https://img.youtube.com/vi/GMe2Rjn74kA/maxresdefault.jpg" alt="ナイト・エージェントの予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
       <div class="work-info">
         <p class="work-no">41.</p>
         <h3 class="work-title">ナイト・エージェント</h3>
@@ -988,6 +1046,7 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
     </article>
 
     <article class="work" id="homeland">
+      <figure class="work-fig"><img class="work-img" src="https://img.youtube.com/vi/Q2ufzCwyGGE/maxresdefault.jpg" alt="ホームランドの予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
       <div class="work-info">
         <p class="work-no">42.</p>
         <h3 class="work-title">ホームランド</h3>
@@ -1011,6 +1070,7 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
       <p class="section-lead">実際の事件や社会問題を題材に、捜査、司法、報道、社会制度まで視野を広げた作品を集めました。</p>
     </div>
     <article class="work" id="unbelievable">
+      <figure class="work-fig"><img class="work-img" src="../images/guides/netflix-35-runnerup-10-unbelievable.webp?v=20261013-2" alt="アンビリーバブル たった1つの真実のイメージイラスト" width="1600" height="900" loading="lazy" decoding="async"></figure>
       <div class="work-info">
         <p class="work-no">43.</p>
         <h3 class="work-title">アンビリーバブル たった1つの真実</h3>
@@ -1026,6 +1086,7 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
     </article>
 
     <article class="work" id="when-they-see-us">
+      <figure class="work-fig"><img class="work-img" src="https://img.youtube.com/vi/YyoSErErnCE/maxresdefault.jpg" alt="ボクらを見る目の予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
       <div class="work-info">
         <p class="work-no">44.</p>
         <h3 class="work-title">ボクらを見る目</h3>
@@ -1040,6 +1101,7 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
     </article>
 
     <article class="work" id="stranger">
+      <figure class="work-fig"><img class="work-img" src="../images/archive/2017-best-stranger.webp" alt="秘密の森の作品画像" width="1600" height="900" loading="lazy" decoding="async"></figure>
       <div class="work-info">
         <p class="work-no">45.</p>
         <h3 class="work-title">秘密の森</h3>
@@ -1054,6 +1116,7 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
     </article>
 
     <article class="work" id="inventing-anna">
+      <figure class="work-fig"><img class="work-img" src="../images/archive/2022-inventing-anna.webp" alt="令嬢アンナの真実の作品画像" width="1600" height="900" loading="lazy" decoding="async"></figure>
       <div class="work-info">
         <p class="work-no">46.</p>
         <h3 class="work-title">令嬢アンナの真実</h3>
@@ -1068,6 +1131,7 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
     </article>
 
     <article class="work" id="adolescence">
+      <figure class="work-fig"><img class="work-img" src="../images/guides/netflix-35-main-27-adolescence.webp?v=20261013-2" alt="アドレセンスのイメージイラスト" width="1600" height="900" loading="lazy" decoding="async"></figure>
       <div class="work-info">
         <p class="work-no">47.</p>
         <h3 class="work-title">アドレセンス</h3>
@@ -1082,6 +1146,7 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
     </article>
 
     <article class="work" id="dahmer">
+      <figure class="work-fig"><img class="work-img" src="../images/guides/netflix-35-main-12-dahmer.webp?v=20261013-2" alt="ダーマーのイメージイラスト" width="1600" height="900" loading="lazy" decoding="async"></figure>
       <div class="work-info">
         <p class="work-no">48.</p>
         <h3 class="work-title">ダーマー</h3>
@@ -1110,36 +1175,42 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
       <h3 class="more-h3">重厚クライム・裏社会</h3>
       <ul class="more-list">
         <li class="more-item" id="narcos-mexico">
+          <figure class="more-fig"><img class="more-img" src="https://img.youtube.com/vi/1nannle9DaE/maxresdefault.jpg" alt="ナルコス: メキシコ編の予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
           <h4 class="more-head"><span class="more-no">49.</span><span class="more-title">ナルコス: メキシコ編</span></h4>
           <span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span>
           <p>1980年代メキシコのグアダラハラ・カルテルの成立と、DEA捜査官との攻防を描く『ナルコス』の姉妹作。全3シーズン。</p>
           <a class="netflix-btn is-small" href="https://www.netflix.com/jp/title/80997085" target="_blank" rel="noopener noreferrer">Netflixで見る →</a>
         </li>
         <li class="more-item" id="my-name">
+          <figure class="more-fig"><img class="more-img" src="https://img.youtube.com/vi/Sx4BkFqYdu4/maxresdefault.jpg" alt="マイネーム: 偽りと復讐の予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
           <h4 class="more-head"><span class="more-no">50.</span><span class="more-title">マイネーム: 偽りと復讐</span></h4>
           <span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span>
           <p>父を殺された女性が犯罪組織の後ろ盾を得て、警察の麻薬捜査隊へ潜入する韓国ノワール。全8話。</p>
           <a class="netflix-btn is-small" href="https://www.netflix.com/jp/title/81011211" target="_blank" rel="noopener noreferrer">Netflixで見る →</a>
         </li>
         <li class="more-item" id="griselda">
+          <figure class="more-fig"><img class="more-img" src="https://img.youtube.com/vi/XH2HoiRHxyk/maxresdefault.jpg" alt="グリセルダの予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
           <h4 class="more-head"><span class="more-no">51.</span><span class="more-title">グリセルダ</span></h4>
           <span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span>
           <p>グリセルダ・ブランコがマイアミで麻薬帝国を築いていくまでを描く、史実に着想を得た全6話。</p>
           <a class="netflix-btn is-small" href="https://www.netflix.com/jp/title/81133447" target="_blank" rel="noopener noreferrer">Netflixで見る →</a>
         </li>
         <li class="more-item" id="undercover">
+          <figure class="more-fig"><img class="more-img" src="https://img.youtube.com/vi/MEySN9HEVP0/maxresdefault.jpg" alt="アンダーカバー: 秘密捜査官の予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
           <h4 class="more-head"><span class="more-no">52.</span><span class="more-title">アンダーカバー: 秘密捜査官</span></h4>
           <span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span>
           <p>麻薬組織への潜入捜査を描くベルギー・オランダ合作。全3シーズン。</p>
           <a class="netflix-btn is-small" href="https://www.netflix.com/jp/title/80225312" target="_blank" rel="noopener noreferrer">Netflixで見る →</a>
         </li>
         <li class="more-item" id="blood-coast">
+          <figure class="more-fig"><img class="more-img" src="https://img.youtube.com/vi/PTlE7oDIxNs/maxresdefault.jpg" alt="パックス・マッシリア: 抗争の街の予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
           <h4 class="more-head"><span class="more-no">53.</span><span class="more-title">パックス・マッシリア: 抗争の街</span></h4>
           <span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中3"><span class="on">★★★</span><span class="off">☆☆</span></span>
           <p>マルセイユを舞台に、犯罪組織と警察の衝突を描くフランス作品。</p>
           <a class="netflix-btn is-small" href="https://www.netflix.com/jp/title/81462496" target="_blank" rel="noopener noreferrer">Netflixで見る →</a>
         </li>
         <li class="more-item" id="nemesis">
+          <figure class="more-fig"><img class="more-img" src="https://img.youtube.com/vi/M9nc3simqAE/maxresdefault.jpg" alt="NEMESIS －宿敵－の予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
           <h4 class="more-head"><span class="more-no">54.</span><span class="more-title">NEMESIS －宿敵－</span></h4>
           <span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中3"><span class="on">★★★</span><span class="off">☆☆</span></span>
           <p>ロサンゼルス市警の刑事と、強盗団のリーダーの対決を双方の視点から描きます。</p>
@@ -1151,48 +1222,56 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
       <h3 class="more-h3">本格犯罪捜査・連続殺人</h3>
       <ul class="more-list">
         <li class="more-item" id="black-space">
+          <figure class="more-fig"><img class="more-img" src="https://img.youtube.com/vi/Sv1IpNuszgo/maxresdefault.jpg" alt="Black Spaceの予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
           <h4 class="more-head"><span class="more-no">55.</span><span class="more-title">Black Space</span></h4>
           <span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span>
           <p>イスラエルの高校で起きた銃乱射事件を、捜査官が追うミステリー。</p>
           <a class="netflix-btn is-small" href="https://www.netflix.com/jp/title/81423620" target="_blank" rel="noopener noreferrer">Netflixで見る →</a>
         </li>
         <li class="more-item" id="absentia">
+          <figure class="more-fig"><img class="more-img" src="https://img.youtube.com/vi/ebZleBP_ab4/maxresdefault.jpg" alt="アブセンシア～FBIの疑心～の予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
           <h4 class="more-head"><span class="more-no">56.</span><span class="more-title">アブセンシア～FBIの疑心～</span></h4>
           <span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span>
           <p>数年間行方不明だったFBI捜査官が救出されるものの、新たな事件の容疑を向けられます。全3シーズン。</p>
           <a class="netflix-btn is-small" href="https://www.netflix.com/jp/title/80192909" target="_blank" rel="noopener noreferrer">Netflixで見る →</a>
         </li>
         <li class="more-item" id="criminal-code">
+          <figure class="more-fig"><img class="more-img" src="https://img.youtube.com/vi/ywJbxd-m_Do/maxresdefault.jpg" alt="クリミナルコード: 犯罪のDNAの予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
           <h4 class="more-head"><span class="more-no">57.</span><span class="more-title">クリミナルコード: 犯罪のDNA</span></h4>
           <span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中3"><span class="on">★★★</span><span class="off">☆☆</span></span>
           <p>国境地帯で発生した大規模強盗を、ブラジル連邦警察がDNAの痕跡から追います。</p>
           <a class="netflix-btn is-small" href="https://www.netflix.com/jp/title/81442394" target="_blank" rel="noopener noreferrer">Netflixで見る →</a>
         </li>
         <li class="more-item" id="the-blacklist">
+          <figure class="more-fig"><img class="more-img" src="https://img.youtube.com/vi/smJjMJeTErY/hqdefault.jpg" alt="ブラックリストの予告編サムネイル" width="480" height="360" loading="lazy" decoding="async"></figure>
           <h4 class="more-head"><span class="more-no">58.</span><span class="more-title">ブラックリスト</span></h4>
           <span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中3"><span class="on">★★★</span><span class="off">☆☆</span></span>
           <p>FBIへ自首した大物犯罪者が、自ら持つ犯罪者リストを使って捜査へ協力。全10シーズン。</p>
           <a class="netflix-btn is-small" href="https://www.netflix.com/jp/title/70281312" target="_blank" rel="noopener noreferrer">Netflixで見る →</a>
         </li>
         <li class="more-item" id="the-mentalist">
+          <figure class="more-fig"><img class="more-img" src="https://img.youtube.com/vi/V7hDuOHoqa8/maxresdefault.jpg" alt="メンタリストの予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
           <h4 class="more-head"><span class="more-no">59.</span><span class="more-title">メンタリスト</span></h4>
           <span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中3"><span class="on">★★★</span><span class="off">☆☆</span></span>
           <p>元ニセ霊能者パトリック・ジェーンが、観察力と心理術を使って警察捜査に協力します。全7シーズン。</p>
           <a class="netflix-btn is-small" href="https://www.netflix.com/jp/title/70155590" target="_blank" rel="noopener noreferrer">Netflixで見る →</a>
         </li>
         <li class="more-item" id="the-closer">
+          <figure class="more-fig"><img class="more-img" src="https://img.youtube.com/vi/qrXMx62SWYc/hqdefault.jpg" alt="クローザーの予告編サムネイル" width="480" height="360" loading="lazy" decoding="async"></figure>
           <h4 class="more-head"><span class="more-no">60.</span><span class="more-title">クローザー</span></h4>
           <span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中3"><span class="on">★★★</span><span class="off">☆☆</span></span>
           <p>CIA仕込みの尋問術を持つ女性捜査官と殺人特捜班を描く全7シーズン。</p>
           <a class="netflix-btn is-small" href="https://www.netflix.com/jp/title/70155602" target="_blank" rel="noopener noreferrer">Netflixで見る →</a>
         </li>
         <li class="more-item" id="connection">
+          <figure class="more-fig"><img class="more-img" src="https://img.youtube.com/vi/GMMokG9qV2Y/maxresdefault.jpg" alt="コネクションの予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
           <h4 class="more-head"><span class="more-no">61.</span><span class="more-title">コネクション</span></h4>
           <span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中3"><span class="on">★★★</span><span class="off">☆☆</span></span>
           <p>麻薬捜査班の刑事が、旧友をめぐる事件をきっかけに麻薬と嘘が絡む事件へ巻き込まれます。</p>
           <a class="netflix-btn is-small" href="https://www.netflix.com/jp/title/82007212" target="_blank" rel="noopener noreferrer">Netflixで見る →</a>
         </li>
         <li class="more-item" id="the-blue-road">
+          <figure class="more-fig"><img class="more-img" src="https://img.youtube.com/vi/jJIR4jJ8ix8/maxresdefault.jpg" alt="プルンギル －青の道－の予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
           <h4 class="more-head"><span class="more-no">62.</span><span class="more-title">プルンギル －青の道－</span></h4>
           <span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中3"><span class="on">★★★</span><span class="off">☆☆</span></span>
           <p>国境を越えて起こる猟奇殺人事件を2人の刑事が追う韓国作品。</p>
@@ -1204,18 +1283,21 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
       <h3 class="more-h3">北欧・欧州ノワール</h3>
       <ul class="more-list">
         <li class="more-item" id="land-of-sin">
+          <figure class="more-fig"><img class="more-img" src="https://img.youtube.com/vi/0pspuoCV3Ss/maxresdefault.jpg" alt="罪過の地の予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
           <h4 class="more-head"><span class="more-no">63.</span><span class="more-title">罪過の地</span></h4>
           <span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span>
           <p>若者の失踪事件を追う刑事が、地域に残る家族同士の古い確執へたどり着くスウェーデン作品。</p>
           <a class="netflix-btn is-small" href="https://www.netflix.com/jp/title/81666695" target="_blank" rel="noopener noreferrer">Netflixで見る →</a>
         </li>
         <li class="more-item" id="entrapped">
+          <figure class="more-fig"><img class="more-img" src="../images/guides/netflix-35-runnerup-01-entrapped.webp?v=20261013-2" alt="トラップ 流血の聖地のイメージイラスト" width="1600" height="900" loading="lazy" decoding="async"></figure>
           <h4 class="more-head"><span class="more-no">64.</span><span class="more-title">トラップ 流血の聖地</span></h4>
           <span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span>
           <p>アイスランド北部で起きた殺人事件を描く『トラップ 凍える死体』の続編。</p>
           <a class="netflix-btn is-small" href="https://www.netflix.com/jp/title/81304572" target="_blank" rel="noopener noreferrer">Netflixで見る →</a>
         </li>
         <li class="more-item" id="detective-forst">
+          <figure class="more-fig"><img class="more-img" src="https://img.youtube.com/vi/_u6ab3jM3B0/maxresdefault.jpg" alt="刑事フォルストの予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
           <h4 class="more-head"><span class="more-no">65.</span><span class="more-title">刑事フォルスト</span></h4>
           <span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中3"><span class="on">★★★</span><span class="off">☆☆</span></span>
           <p>ポーランド南部のタトラ山地で起きる連続殺人を、停職中の刑事と記者が追います。</p>
@@ -1227,42 +1309,49 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
       <h3 class="more-h3">心理サスペンス・ミステリー</h3>
       <ul class="more-list">
         <li class="more-item" id="behind-her-eyes">
+          <figure class="more-fig"><img class="more-img" src="https://img.youtube.com/vi/c4LtoWQaLxk/maxresdefault.jpg" alt="瞳の奥にの予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
           <h4 class="more-head"><span class="more-no">66.</span><span class="more-title">瞳の奥に</span></h4>
           <span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span>
           <p>精神科医の上司、その妻、シングルマザーの三角関係から始まる心理サスペンス。サラ・ピンバラの小説が原作。</p>
           <a class="netflix-btn is-small" href="https://www.netflix.com/jp/title/80244630" target="_blank" rel="noopener noreferrer">Netflixで見る →</a>
         </li>
         <li class="more-item" id="run-away">
+          <figure class="more-fig"><img class="more-img" src="https://img.youtube.com/vi/dGRwdN8ZgRo/maxresdefault.jpg" alt="ランナウェイの予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
           <h4 class="more-head"><span class="more-no">67.</span><span class="more-title">ランナウェイ</span></h4>
           <span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中3"><span class="on">★★★</span><span class="off">☆☆</span></span>
           <p>失踪した娘を捜す父親が殺人事件に巻き込まれ、家族の秘密に行き当たります。</p>
           <a class="netflix-btn is-small" href="https://www.netflix.com/jp/title/81744420" target="_blank" rel="noopener noreferrer">Netflixで見る →</a>
         </li>
         <li class="more-item" id="gone-for-good">
+          <figure class="more-fig"><img class="more-img" src="https://img.youtube.com/vi/-DUc1otr9XE/maxresdefault.jpg" alt="忽然との予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
           <h4 class="more-head"><span class="more-no">68.</span><span class="more-title">忽然と</span></h4>
           <span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中3"><span class="on">★★★</span><span class="off">☆☆</span></span>
           <p>恋人の失踪をきっかけに、10年前の悲劇へ向き合う青年を描くハーラン・コーベン原作作。</p>
           <a class="netflix-btn is-small" href="https://www.netflix.com/jp/title/81150793" target="_blank" rel="noopener noreferrer">Netflixで見る →</a>
         </li>
         <li class="more-item" id="fool-me-once">
+          <figure class="more-fig"><img class="more-img" src="https://img.youtube.com/vi/58_AhkFDSb8/maxresdefault.jpg" alt="偽りの銃弾の予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
           <h4 class="more-head"><span class="more-no">69.</span><span class="more-title">偽りの銃弾</span></h4>
           <span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中3"><span class="on">★★★</span><span class="off">☆☆</span></span>
           <p>殺されたはずの夫が自宅の隠しカメラに映り、元軍人の妻が過去の事件につながる陰謀を追います。</p>
           <a class="netflix-btn is-small" href="https://www.netflix.com/jp/title/81588093" target="_blank" rel="noopener noreferrer">Netflixで見る →</a>
         </li>
         <li class="more-item" id="karma">
+          <figure class="more-fig"><img class="more-img" src="https://img.youtube.com/vi/t5xN7YTq1B8/maxresdefault.jpg" alt="悪縁の予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
           <h4 class="more-head"><span class="more-no">70.</span><span class="more-title">悪縁</span></h4>
           <span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中3"><span class="on">★★★</span><span class="off">☆☆</span></span>
           <p>一件の事故を起点に、秘密を抱えた6人の運命が絡み合っていく韓国犯罪サスペンス。</p>
           <a class="netflix-btn is-small" href="https://www.netflix.com/jp/title/81703410" target="_blank" rel="noopener noreferrer">Netflixで見る →</a>
         </li>
         <li class="more-item" id="the-price-of-confession">
+          <figure class="more-fig"><img class="more-img" src="https://img.youtube.com/vi/NsbwyZEATcE/maxresdefault.jpg" alt="告白の代価の予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
           <h4 class="more-head"><span class="more-no">71.</span><span class="more-title">告白の代価</span></h4>
           <span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中3"><span class="on">★★★</span><span class="off">☆☆</span></span>
           <p>夫殺しの容疑をかけられた女性に、「罪をかぶる代わりにある人物を殺してほしい」という取引が持ちかけられます。</p>
           <a class="netflix-btn is-small" href="https://www.netflix.com/jp/title/81757813" target="_blank" rel="noopener noreferrer">Netflixで見る →</a>
         </li>
         <li class="more-item" id="the-art-of-sarah">
+          <figure class="more-fig"><img class="more-img" src="https://img.youtube.com/vi/Klz_mJfD-Q4/maxresdefault.jpg" alt="サラ・キムという女の予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
           <h4 class="more-head"><span class="more-no">72.</span><span class="more-title">サラ・キムという女</span></h4>
           <span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中3"><span class="on">★★★</span><span class="off">☆☆</span></span>
           <p>一つの遺体と高級ブランドをめぐり、刑事がある女性の証言を検証していく韓国ミステリー。</p>
@@ -1274,24 +1363,28 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
       <h3 class="more-h3">諜報・政治スリラー</h3>
       <ul class="more-list">
         <li class="more-item" id="caliphate">
+          <figure class="more-fig"><img class="more-img" src="https://img.youtube.com/vi/d11U7VTDFn0/maxresdefault.jpg" alt="カリフェイトの予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
           <h4 class="more-head"><span class="more-no">73.</span><span class="more-title">カリフェイト</span></h4>
           <span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span>
           <p>スウェーデンを標的にしたISISのテロ計画を、複数の女性の視点から描きます。</p>
           <a class="netflix-btn is-small" href="https://www.netflix.com/jp/title/80240005" target="_blank" rel="noopener noreferrer">Netflixで見る →</a>
         </li>
         <li class="more-item" id="zero-day">
+          <figure class="more-fig"><img class="more-img" src="https://img.youtube.com/vi/kVQeL4YQlKA/maxresdefault.jpg" alt="ゼロデイの予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
           <h4 class="more-head"><span class="more-no">74.</span><span class="more-title">ゼロデイ</span></h4>
           <span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span>
           <p>大規模サイバー攻撃の調査委員会を、ロバート・デ・ニーロ演じる元米国大統領が率います。</p>
           <a class="netflix-btn is-small" href="https://www.netflix.com/jp/title/81598435" target="_blank" rel="noopener noreferrer">Netflixで見る →</a>
         </li>
         <li class="more-item" id="borgen-power-glory">
+          <figure class="more-fig"><img class="more-img" src="https://img.youtube.com/vi/wWh9XOgJMEM/maxresdefault.jpg" alt="コペンハーゲン: 権力と栄光の予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
           <h4 class="more-head"><span class="more-no">75.</span><span class="more-title">コペンハーゲン: 権力と栄光</span></h4>
           <span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中4"><span class="on">★★★★</span><span class="off">☆</span></span>
           <p>デンマーク外相が、グリーンランドの石油をめぐる国際的な対立へ直面します。犯罪ものではなく政治ドラマとしての掲載です。</p>
           <a class="netflix-btn is-small" href="https://www.netflix.com/jp/title/81282868" target="_blank" rel="noopener noreferrer">Netflixで見る →</a>
         </li>
         <li class="more-item" id="hit-run">
+          <figure class="more-fig"><img class="more-img" src="https://img.youtube.com/vi/87f1k078gjg/maxresdefault.jpg" alt="ヒット&amp;ラン －追跡－の予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
           <h4 class="more-head"><span class="more-no">76.</span><span class="more-title">ヒット&amp;ラン －追跡－</span></h4>
           <span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中3"><span class="on">★★★</span><span class="off">☆☆</span></span>
           <p>妻をひき逃げで失った男性が真相を追い、テルアビブとニューヨークにまたがる陰謀へ行き当たります。</p>
@@ -1303,24 +1396,28 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
       <h3 class="more-h3">社会派・実録犯罪・法廷</h3>
       <ul class="more-list">
         <li class="more-item" id="the-lincoln-lawyer">
+          <figure class="more-fig"><img class="more-img" src="https://img.youtube.com/vi/a_lEQ7kFaK0/maxresdefault.jpg" alt="リンカーン弁護士の予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
           <h4 class="more-head"><span class="more-no">77.</span><span class="more-title">リンカーン弁護士</span></h4>
           <span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中3"><span class="on">★★★</span><span class="off">☆☆</span></span>
           <p>ロサンゼルスの刑事弁護士ミッキー・ハラーが、さまざまな事件を担当する法廷ドラマ。マイクル・コナリー原作。</p>
           <a class="netflix-btn is-small" href="https://www.netflix.com/jp/title/81303831" target="_blank" rel="noopener noreferrer">Netflixで見る →</a>
         </li>
         <li class="more-item" id="the-breakthrough">
+          <figure class="more-fig"><img class="more-img" src="https://img.youtube.com/vi/zfR-h3Bna54/maxresdefault.jpg" alt="ブレイクスルーの予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
           <h4 class="more-head"><span class="more-no">78.</span><span class="more-title">ブレイクスルー</span></h4>
           <span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中3"><span class="on">★★★</span><span class="off">☆☆</span></span>
           <p>16年間未解決だった二重殺人事件を、捜査官と系譜学者がDNA捜査で追う実話ベースの作品。</p>
           <a class="netflix-btn is-small" href="https://www.netflix.com/jp/title/81566970" target="_blank" rel="noopener noreferrer">Netflixで見る →</a>
         </li>
         <li class="more-item" id="murder-in-galicia">
+          <figure class="more-fig"><img class="more-img" src="https://img.youtube.com/vi/V7qdKH-USL8/maxresdefault.jpg" alt="ガリシアの殺人の予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
           <h4 class="more-head"><span class="more-no">79.</span><span class="more-title">ガリシアの殺人</span></h4>
           <span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中3"><span class="on">★★★</span><span class="off">☆☆</span></span>
           <p>女性が襲われた事件を捜査する治安警察の軍曹が、被害者の夫に疑いを抱くスペイン作品。</p>
           <a class="netflix-btn is-small" href="https://www.netflix.com/jp/title/82023389" target="_blank" rel="noopener noreferrer">Netflixで見る →</a>
         </li>
         <li class="more-item" id="the-asunta-case">
+          <figure class="more-fig"><img class="more-img" src="https://img.youtube.com/vi/AKKS39qhGs0/maxresdefault.jpg" alt="アスンタ・バステラ事件の予告編サムネイル" width="1280" height="720" loading="lazy" decoding="async"></figure>
           <h4 class="more-head"><span class="more-no">80.</span><span class="more-title">アスンタ・バステラ事件</span></h4>
           <span class="stars" role="img" aria-label="DRAMA RADAR評価 5段階中3"><span class="on">★★★</span><span class="off">☆☆</span></span>
           <p>12歳の少女の失踪をきっかけに、やがて両親へ疑いが向けられていく実話ベースの全6話。</p>
