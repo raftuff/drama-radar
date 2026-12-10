@@ -310,16 +310,17 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
 }
 
 /* ===== 追従目次＋TOP（FICTION RADAR と同じ方式。共通部品 _dev/scripts/guides/float_toc.py で生成） =====
-   幅1492px以上：本文カラムの右外に固定（本文・作品画像には重ねない）。それ未満：下部の「目次」ボタン（現在のセクション名つき）とボトムシート */
+   幅1396px以上：本文カラムの右外に固定（本文・作品画像には重ねない）。それ未満：下部の「目次」ボタン（現在のセクション名つき）とボトムシート */
 .side-toc{display:none}
-@media (min-width:1492px){
-  .side-toc{display:block;position:fixed;z-index:30;top:88px;left:calc(50% + 528px + 28px);width:min(210px,calc(50% - 528px - 28px - 20px));
+@media (min-width:1396px){
+  .side-toc{display:block;position:fixed;z-index:30;top:88px;left:calc(50% + 528px + 24px);width:min(210px,calc(50% - 528px - 24px - 16px));
     max-height:calc(100vh - 88px - 84px);overflow-y:auto;overscroll-behavior:contain;padding:2px 4px 2px 0;transition:opacity .2s,visibility .2s}
   .side-toc.is-hidden{opacity:0;visibility:hidden;pointer-events:none}
 }
+@media (min-width:1516px){.side-toc a{font-size:12.5px;padding:6px 0 6px 12px}}
 .side-toc__title{font-family:var(--latin);font-size:11px;letter-spacing:.24em;font-weight:700;color:var(--ink);margin:0 0 10px}
 .side-toc ol{list-style:none;margin:0;padding:0;border-left:1px solid var(--line)}
-.side-toc a{display:block;padding:6px 0 6px 12px;margin-left:-1px;border-left:2px solid transparent;font-size:12.5px;line-height:1.5;color:var(--muted);text-decoration:none}
+.side-toc a{display:block;padding:5px 0 5px 11px;margin-left:-1px;border-left:2px solid transparent;font-size:12px;line-height:1.5;color:var(--muted);text-decoration:none}
 .side-toc a:hover{color:var(--ink)}
 .side-toc a:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
 .side-toc ol ol{border-left:0;margin:0 0 4px}
@@ -334,12 +335,12 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
 .page-top small{font-size:8.5px;letter-spacing:.08em;margin-top:2px}
 .page-top:hover{border-color:var(--accent)}
 .page-top:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
-@media (min-width:1492px){
+@media (min-width:1396px){
   .toc-dock{display:flex;position:fixed;z-index:45;right:24px;bottom:calc(16px + env(safe-area-inset-bottom,0px));pointer-events:none;transition:opacity .2s,visibility 0s}
   .toc-dock.is-hidden{opacity:0;visibility:hidden;transition:opacity .2s,visibility 0s .2s}
   .toc-dock__btn{display:none}
 }
-@media (max-width:1491px){
+@media (max-width:1395px){
   .toc-dock{display:flex;align-items:center;gap:8px;justify-content:center;position:fixed;z-index:45;left:50%;transform:translateX(-50%);
     width:min(440px,calc(100% - 24px));bottom:calc(12px + env(safe-area-inset-bottom,0px));pointer-events:none;transition:opacity .2s,visibility 0s}
   .toc-dock.is-hidden{opacity:0;visibility:hidden;transition:opacity .2s,visibility 0s .2s}
@@ -1815,7 +1816,7 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
  </div>
 </main>
 
-<!-- 追従目次：「まずこの5本」から表示。幅1492px以上は本文右側、それ未満は下部ボタンで目次を表示（共通部品 float_toc.py） -->
+<!-- 追従目次：「まずこの5本」から表示。幅1396px以上は本文右側、それ未満は下部ボタンで目次を表示（共通部品 float_toc.py） -->
 <nav class="side-toc is-hidden" id="side-toc" aria-label="目次（固定）" aria-hidden="true">
   <div class="side-toc__head"><p class="side-toc__title">CONTENTS</p><button type="button" class="side-toc__close" id="toc-dock-close" aria-label="目次を閉じる">閉じる<span aria-hidden="true"> ✕</span></button></div>
   <ol>
@@ -1844,7 +1845,7 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
   var cur = document.getElementById('toc-dock-cur'), closeBtn = document.getElementById('toc-dock-close'), topBtn = document.getElementById('page-top');
   var start = document.getElementById('first5');
   if (!side || !dock || !btn || !start) return;
-  var wideMq = window.matchMedia('(min-width: 1492px)');
+  var wideMq = window.matchMedia('(min-width: 1396px)');
   var links = Array.prototype.slice.call(side.querySelectorAll('a'));
   var targets = links.map(function (a) { return document.getElementById(a.getAttribute('href').slice(1)); });
   var open = false;
