@@ -294,16 +294,105 @@ footer a:hover { text-decoration: underline; }
   .album-top { grid-template-columns: 88px minmax(0, 1fr); }
   .genre-nav a { gap: 10px; padding: 10px 12px; }
 }
+/* ===== 第2次改修（2026-12-17）：音楽Webマガジン調。上の既存ルールをここで上書きする =====
+   本文17px・最大幅680px（PCで全角40字前後）・行間1.95。カード・作品グリッド・ジャンル画像は 1000px まで広げる */
+.guide-main { max-width: 1048px; padding: 56px 24px 96px; }
+.prose, .block-h2, .list-note,
+.genre-head, .section-eyebrow, .section-h2, #starter .starter, .trend, .label-grid { max-width: 680px; margin-left: auto; margin-right: auto; }
+#starter .starter, .label-grid { max-width: 1000px; }
+.prose p { font-size: 17px; line-height: 1.95; color: #2b2f38; margin-bottom: 1.1em; letter-spacing: .01em; }
+.block-h2 { font-size: 26px; line-height: 1.45; margin-bottom: 22px; letter-spacing: .01em; }
+.nav-block { margin-bottom: 72px; }
+.extra-section + .nav-block { margin-top: 88px; }
+.section-eyebrow { font-size: 12px; letter-spacing: 2px; margin-bottom: 8px; }
+.section-h2 { font-size: 30px; line-height: 1.4; letter-spacing: .01em; }
+.list-note { font-size: 14px; padding: 12px 16px; margin-bottom: 24px; }
+.genre-nav a { min-height: 64px; padding: 12px 16px; }
+.genre-nav .genre-ja { font-size: 15px; }
+.genre-nav .genre-en { font-size: 11.5px; }
+.genre-nav .genre-count { font-size: 12.5px; }
+/* ジャンル：見出し → 1行説明 → 横長イメージビジュアル → 先頭1作品（大型）→ 2作品目以降（2カラム） */
+.genre-section, .extra-section { margin-top: 96px; padding-top: 56px; }
+.genre-meta { font-size: 13px; letter-spacing: 1.5px; margin-bottom: 8px; }
+.genre-en-sub { font-size: 14px; margin-top: 4px; }
+.section-desc { font-size: 16px; line-height: 1.85; color: #4b5563; margin-top: 12px; }
+.genre-visual { margin: 32px auto 0; max-width: 1000px; border-radius: 10px; overflow: hidden; background: #1a1d23; }
+.genre-visual img { display: block; width: 100%; height: auto; }
+.genre-visual--ph { aspect-ratio: 1360 / 480; display: flex; align-items: center; justify-content: center; color: rgba(255,255,255,.5); font-size: 13px; letter-spacing: .1em;
+  background: linear-gradient(120deg, #141a3a 0%, #23307a 55%, #4b2f8f 100%); }
+.album-grid { max-width: 1000px; margin: 32px auto 0; gap: 24px; }
+.album { border: 0; border-radius: 10px; padding: 24px 24px 22px; box-shadow: 0 1px 2px rgba(16,20,30,.05), 0 6px 20px rgba(16,20,30,.04); }
+.album-top { grid-template-columns: 136px minmax(0, 1fr); gap: 18px; }
+.album-title { font-size: 20px; line-height: 1.4; }
+.album-title .album-artist { font-size: 14px; margin-bottom: 3px; }
+.album-info { font-size: 13px; margin-top: 6px; }
+.album-mood { gap: 6px; margin-top: 10px; }
+.album-mood li { font-size: 12px; padding: 2px 9px; }
+.album-desc { font-size: 15.5px; line-height: 1.9; color: #2b2f38; margin-top: 16px; }
+.album-links { gap: 8px; padding-top: 16px; }
+.listen-btn { font-size: 13px; padding: 7px 15px; }
+/* 各ジャンルの先頭1作品：横幅いっぱい。PC は左に大きなジャケット、右に紹介文 */
+.album--feature { grid-column: 1 / -1; padding: 28px; }
+@media (min-width: 761px) {
+  .album--feature { display: grid; grid-template-columns: minmax(0, 360px) minmax(0, 1fr); column-gap: 36px; align-content: start; }
+  .album--feature .album-top { display: contents; }
+  .album--feature .cover { grid-column: 1; grid-row: 1 / span 4; align-self: start; }
+  .album--feature .album-head, .album--feature .album-desc, .album--feature .wide-embed, .album--feature .album-links { grid-column: 2; }
+}
+.album--feature .album-title { font-size: 28px; line-height: 1.35; }
+.album--feature .album-title .album-artist { font-size: 16px; }
+.album--feature .album-info { font-size: 14px; }
+.album--feature .album-desc { font-size: 17px; line-height: 1.95; margin-top: 18px; }
+/* 潮流・レーベル・まず聴きたい5作品 */
+#trends { margin-top: 112px; padding-top: 56px; }
+.trend { margin-top: 40px; }
+.trend-h3 { font-size: 21px; line-height: 1.5; margin-bottom: 12px; }
+.trend p { font-size: 17px; line-height: 1.95; color: #2b2f38; margin-bottom: 1.1em; }
+.label-grid { gap: 14px; margin-top: 28px; }
+.label-grid li { border: 0; border-radius: 10px; padding: 16px 18px; box-shadow: 0 1px 2px rgba(16,20,30,.05); }
+.label-name { font-size: 16px; margin-bottom: 4px; }
+.label-desc { font-size: 14px; line-height: 1.8; }
+.starter { gap: 14px; margin-top: 28px; }
+.starter-card { border: 0; border-radius: 10px; padding: 14px 16px; box-shadow: 0 1px 2px rgba(16,20,30,.05), 0 6px 20px rgba(16,20,30,.04); }
+.starter-cover { flex-basis: 112px; width: 112px; }
+.starter-artist { font-size: 13px; }
+.starter-title { font-size: 17px; }
+.starter-for { font-size: 14px; margin-top: 4px; }
+.starter-jump { font-size: 13px; margin-top: 6px; }
+.closing { max-width: 680px; margin: 96px auto 0; }
+@media (max-width: 760px) {
+  .guide-main { padding: 40px 18px 72px; }
+  .prose p, .trend p { font-size: 16px; line-height: 1.9; }
+  .block-h2 { font-size: 22px; }
+  .section-h2 { font-size: 24px; }
+  .genre-section, .extra-section { margin-top: 72px; padding-top: 40px; }
+  .section-desc { font-size: 15px; }
+  .genre-visual { margin-top: 24px; border-radius: 8px; }
+  .album-grid { gap: 16px; margin-top: 24px; }
+  .album { padding: 18px 18px 16px; }
+  .album-top { grid-template-columns: 112px minmax(0, 1fr); gap: 14px; }
+  .album-title { font-size: 18px; }
+  .album-desc { font-size: 15px; }
+  /* 先頭1作品：スマホはジャケットを全幅で上に */
+  .album--feature { padding: 18px 18px 18px; }
+  .album--feature .album-top { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  .album--feature .album-title { font-size: 23px; }
+  .album--feature .album-desc { font-size: 16px; }
+  .starter-cover { flex-basis: 96px; width: 96px; }
+  .starter-title { font-size: 16px; }
+  #trends { margin-top: 80px; padding-top: 40px; }
+  .trend-h3 { font-size: 19px; }
+}
 
 /* ===== 追従目次＋TOP（FICTION RADAR と同じ方式。共通部品 _dev/scripts/guides/float_toc.py で生成） =====
-   幅1200px以上：本文カラムの右外に固定（本文・作品画像には重ねない）。それ未満：下部の「目次」ボタン（現在のセクション名つき）とボトムシート */
+   幅1340px以上：本文カラムの右外に固定（本文・作品画像には重ねない）。それ未満：下部の「目次」ボタン（現在のセクション名つき）とボトムシート */
 .side-toc{display:none}
-@media (min-width:1200px){
-  .side-toc{display:block;position:fixed;z-index:30;top:88px;left:calc(50% + 430px + 24px);width:min(210px,calc(50% - 430px - 24px - 16px));
+@media (min-width:1340px){
+  .side-toc{display:block;position:fixed;z-index:30;top:88px;left:calc(50% + 500px + 24px);width:min(210px,calc(50% - 500px - 24px - 16px));
     max-height:calc(100vh - 88px - 84px);overflow-y:auto;overscroll-behavior:contain;padding:2px 4px 2px 0;transition:opacity .2s,visibility .2s}
   .side-toc.is-hidden{opacity:0;visibility:hidden;pointer-events:none}
 }
-@media (min-width:1320px){.side-toc a{font-size:12.5px;padding:6px 0 6px 12px}}
+@media (min-width:1460px){.side-toc a{font-size:12.5px;padding:6px 0 6px 12px}}
 .side-toc__title{font-family:var(--latin);font-size:11px;letter-spacing:.24em;font-weight:700;color:var(--ink);margin:0 0 10px}
 .side-toc ol{list-style:none;margin:0;padding:0;border-left:1px solid var(--line)}
 .side-toc a{display:block;padding:5px 0 5px 11px;margin-left:-1px;border-left:2px solid transparent;font-size:12px;line-height:1.5;color:var(--muted);text-decoration:none}
@@ -321,12 +410,12 @@ footer a:hover { text-decoration: underline; }
 .page-top small{font-size:8.5px;letter-spacing:.08em;margin-top:2px}
 .page-top:hover{border-color:var(--accent)}
 .page-top:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
-@media (min-width:1200px){
+@media (min-width:1340px){
   .toc-dock{display:flex;position:fixed;z-index:45;right:24px;bottom:calc(16px + env(safe-area-inset-bottom,0px));pointer-events:none;transition:opacity .2s,visibility 0s}
   .toc-dock.is-hidden{opacity:0;visibility:hidden;transition:opacity .2s,visibility 0s .2s}
   .toc-dock__btn{display:none}
 }
-@media (max-width:1199px){
+@media (max-width:1339px){
   .toc-dock{display:flex;align-items:center;gap:8px;justify-content:center;position:fixed;z-index:45;left:50%;transform:translateX(-50%);
     width:min(440px,calc(100% - 24px));bottom:calc(12px + env(safe-area-inset-bottom,0px));pointer-events:none;transition:opacity .2s,visibility 0s}
   .toc-dock.is-hidden{opacity:0;visibility:hidden;transition:opacity .2s,visibility 0s .2s}
@@ -394,7 +483,7 @@ footer a:hover { text-decoration: underline; }
   <!-- シーン概説 -->
   <section class="nav-block prose" id="scene" aria-labelledby="scene-h">
     <h2 class="block-h2" id="scene-h">2026年、世界の実験音楽シーンで何が起きているのか</h2>
-    <p>エクスペリメンタル・ミュージックとは、特定のジャンルというより、既存の音楽の形式や聴き方を問い直す表現の総称でもあります。電子音楽、アンビエント、ドローン、ノイズ、現代音楽、前衛ロック......、2026年の注目作は、ジャンルの境界を曖昧にしながら、地域文化や個人の記憶、身体性を結びつける作品に良作が多かった印象です。おすすめ5作品+重要な43作品をご紹介します。</p>
+    <p>エクスペリメンタル・ミュージックとは、特定のジャンルというより、既存の音楽の形式や聴き方を問い直す表現の総称でもあります。電子音楽、アンビエント、ドローン、ノイズ、現代音楽、前衛ロック......、2026年の注目作は、ジャンルの境界を曖昧にしながら、地域文化や個人の記憶、身体性を結びつける作品に良作が多かった印象です。重要な43作品と、その中から選んだ「まず聴きたい5作品」をご紹介します。</p>
   </section>
 
   <!-- アンビエント・ミュージックとは -->
@@ -434,12 +523,15 @@ footer a:hover { text-decoration: underline; }
 
   <!-- 43作品（6ジャンル） -->
   <section class="genre-section" id="genre-ambient" aria-labelledby="genre-ambient-h">
+    <div class="genre-head">
     <p class="genre-meta">01 — 16作品</p>
     <h2 class="section-h2" id="genre-ambient-h">アンビエント・ミュージック</h2>
     <p class="genre-en-sub" lang="en">Ambient / Vocal / Field Recording</p>
     <p class="section-desc">声やフィールドレコーディングから生まれる親密な音響空間。</p>
+    </div>
+    <figure class="genre-visual"><img src="../images/guides/ambient-01-ambient.webp" width="1360" height="480" loading="lazy" decoding="async" alt="アンビエント・ミュージックのイメージビジュアル"></figure>
     <div class="album-grid">
-      <article class="album" id="album-43">
+      <article class="album album--feature" id="album-43">
         <div class="album-top">
         <div class="cover">
           <div class="cover-ph" data-no="43" aria-hidden="true"><span class="ph-album">Answers</span><span class="ph-artist">Bibio &amp; Dorian Concept</span></div>
@@ -698,12 +790,15 @@ footer a:hover { text-decoration: underline; }
   </section>
 
   <section class="genre-section" id="genre-drone" aria-labelledby="genre-drone-h">
+    <div class="genre-head">
     <p class="genre-meta">02 — 5作品</p>
     <h2 class="section-h2" id="genre-drone-h">ドローン・ミニマリズム・現代音楽</h2>
     <p class="genre-en-sub" lang="en">Drone / Minimalism / Contemporary Classical</p>
     <p class="section-desc">持続音や倍音の変化を通じて時間の感覚を変える作品群。</p>
+    </div>
+    <figure class="genre-visual"><img src="../images/guides/ambient-02-drone.webp" width="1360" height="480" loading="lazy" decoding="async" alt="ドローン・ミニマリズム・現代音楽のイメージビジュアル"></figure>
     <div class="album-grid">
-      <article class="album" id="album-16">
+      <article class="album album--feature" id="album-16">
         <div class="album-top">
         <div class="cover">
           <div class="cover-ph" data-no="16" aria-hidden="true"><span class="ph-album">Burning Song</span><span class="ph-artist">Kali Malone</span></div>
@@ -786,12 +881,15 @@ footer a:hover { text-decoration: underline; }
   </section>
 
   <section class="genre-section" id="genre-club" aria-labelledby="genre-club-h">
+    <div class="genre-head">
     <p class="genre-meta">03 — 7作品</p>
     <h2 class="section-h2" id="genre-club-h">エクスペリメンタル／クラブ／エレクトロニックの変容</h2>
     <p class="genre-en-sub" lang="en">Experimental / Club / Electronic</p>
     <p class="section-desc">レイヴ、テクノ、ベースミュージックを再構築する作品群。</p>
+    </div>
+    <figure class="genre-visual"><img src="../images/guides/ambient-03-club.webp" width="1360" height="480" loading="lazy" decoding="async" alt="エクスペリメンタル／クラブ／エレクトロニックの変容のイメージビジュアル"></figure>
     <div class="album-grid">
-      <article class="album" id="album-01">
+      <article class="album album--feature" id="album-01">
         <div class="album-top">
         <div class="cover">
           <div class="cover-ph" data-no="01" aria-hidden="true"><span class="ph-album">All Ages</span><span class="ph-artist">Lorenzo Senni</span></div>
@@ -906,12 +1004,15 @@ footer a:hover { text-decoration: underline; }
   </section>
 
   <section class="genre-section" id="genre-pop" aria-labelledby="genre-pop-h">
+    <div class="genre-head">
     <p class="genre-meta">04 — 9作品</p>
     <h2 class="section-h2" id="genre-pop-h">実験的ポップ・IDM・サウンドコラージュ</h2>
     <p class="genre-en-sub" lang="en">Avant-Pop / IDM / Sound Collage</p>
     <p class="section-desc">声、サンプリング、複雑なリズムとポップが結びつく。</p>
+    </div>
+    <figure class="genre-visual"><img src="../images/guides/ambient-04-idm.webp" width="1360" height="480" loading="lazy" decoding="async" alt="実験的ポップ・IDM・サウンドコラージュのイメージビジュアル"></figure>
     <div class="album-grid">
-      <article class="album" id="album-25">
+      <article class="album album--feature" id="album-25">
         <div class="album-top">
         <div class="cover">
           <div class="cover-ph" data-no="25" aria-hidden="true"><span class="ph-album">Inferno</span><span class="ph-artist">Boards of Canada</span></div>
@@ -1058,12 +1159,15 @@ footer a:hover { text-decoration: underline; }
   </section>
 
   <section class="genre-section" id="genre-noise" aria-labelledby="genre-noise-h">
+    <div class="genre-head">
     <p class="genre-meta">05 — 4作品</p>
     <h2 class="section-h2" id="genre-noise-h">ノイズ・前衛ロック</h2>
     <p class="genre-en-sub" lang="en">Noise / Experimental Rock / Industrial</p>
     <p class="section-desc">反復と音圧によってロックの身体性を拡張する。</p>
+    </div>
+    <figure class="genre-visual"><img src="../images/guides/ambient-05-noise.webp" width="1360" height="480" loading="lazy" decoding="async" alt="ノイズ・前衛ロックのイメージビジュアル"></figure>
     <div class="album-grid">
-      <article class="album" id="album-19">
+      <article class="album album--feature" id="album-19">
         <div class="album-top">
         <div class="cover">
           <div class="cover-ph" data-no="19" aria-hidden="true"><span class="ph-album">Pugnello</span><span class="ph-artist">Gilla Band</span></div>
@@ -1130,12 +1234,15 @@ footer a:hover { text-decoration: underline; }
   </section>
 
   <section class="genre-section" id="genre-regional" aria-labelledby="genre-regional-h">
+    <div class="genre-head">
     <p class="genre-meta">06 — 2作品</p>
     <h2 class="section-h2" id="genre-regional-h">非西洋圏の実験音楽と地域文化</h2>
     <p class="genre-en-sub" lang="en">Global Experimental / Avant-Folk</p>
     <p class="section-desc">地域の伝統と現代の実験的表現が対等に交わる。</p>
+    </div>
+    <figure class="genre-visual"><img src="../images/guides/ambient-06-regional.webp" width="1360" height="480" loading="lazy" decoding="async" alt="非西洋圏の実験音楽と地域文化のイメージビジュアル"></figure>
     <div class="album-grid">
-      <article class="album" id="album-23">
+      <article class="album album--feature" id="album-23">
         <div class="album-top">
         <div class="cover">
           <div class="cover-ph" data-no="23" aria-hidden="true"><span class="ph-album">Wak’a</span><span class="ph-artist">Los Thuthanaka</span></div>
@@ -1230,7 +1337,7 @@ footer a:hover { text-decoration: underline; }
   </nav>
 
 </main>
-<!-- 追従目次：「アンビエントとは」から表示。幅1200px以上は本文右側、それ未満は下部ボタンで目次を表示（共通部品 float_toc.py） -->
+<!-- 追従目次：「アンビエントとは」から表示。幅1340px以上は本文右側、それ未満は下部ボタンで目次を表示（共通部品 float_toc.py） -->
 <nav class="side-toc is-hidden" id="side-toc" aria-label="目次（固定）" aria-hidden="true">
   <div class="side-toc__head"><p class="side-toc__title">CONTENTS</p><button type="button" class="side-toc__close" id="toc-dock-close" aria-label="目次を閉じる">閉じる<span aria-hidden="true"> ✕</span></button></div>
   <ol>
@@ -1258,7 +1365,7 @@ footer a:hover { text-decoration: underline; }
   var cur = document.getElementById('toc-dock-cur'), closeBtn = document.getElementById('toc-dock-close'), topBtn = document.getElementById('page-top');
   var start = document.getElementById('about-ambient');
   if (!side || !dock || !btn || !start) return;
-  var wideMq = window.matchMedia('(min-width: 1200px)');
+  var wideMq = window.matchMedia('(min-width: 1340px)');
   var links = Array.prototype.slice.call(side.querySelectorAll('a'));
   var targets = links.map(function (a) { return document.getElementById(a.getAttribute('href').slice(1)); });
   var open = false;
