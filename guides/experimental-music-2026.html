@@ -383,6 +383,22 @@ footer a:hover { text-decoration: underline; }
   #trends { margin-top: 80px; padding-top: 40px; }
   .trend-h3 { font-size: 19px; }
 }
+/* ===== 見出し位置の修正（2026-12-17）：すべて記事コンテンツ（1000px）の左端にそろえる。長文は 680px のまま左寄せ =====
+   ジャンルは「扉画像 → 見出し → 説明 → 作品」。区切り線は画像と重なるので外し、余白で章を分ける */
+.prose, .block-h2, .list-note, .genre-head, .section-eyebrow, .section-h2, .trend, .closing { margin-left: 0; margin-right: auto; }
+#starter .starter, .label-grid, .genre-nav, .album-grid, .genre-visual { max-width: none; margin-left: 0; margin-right: 0; }
+.genre-nav { max-width: 680px; }
+.genre-section { border-top: 0; padding-top: 0; margin-top: 136px; scroll-margin-top: 24px; }
+.genre-section .genre-visual { margin-top: 0; }
+.genre-section .genre-head { margin-top: 28px; }
+.genre-section .section-h2 { font-size: 38px; line-height: 1.3; letter-spacing: .01em; }
+.genre-meta { font-size: 14px; }
+.genre-en-sub { font-size: 15px; margin-top: 6px; }
+@media (max-width: 760px) {
+  .genre-section { margin-top: 96px; scroll-margin-top: 16px; }
+  .genre-section .genre-head { margin-top: 24px; }
+  .genre-section .section-h2 { font-size: 28px; }
+}
 
 /* ===== 追従目次＋TOP（FICTION RADAR と同じ方式。共通部品 _dev/scripts/guides/float_toc.py で生成） =====
    幅1340px以上：本文カラムの右外に固定（本文・作品画像には重ねない）。それ未満：下部の「目次」ボタン（現在のセクション名つき）とボトムシート */
@@ -523,13 +539,13 @@ footer a:hover { text-decoration: underline; }
 
   <!-- 43作品（6ジャンル） -->
   <section class="genre-section" id="genre-ambient" aria-labelledby="genre-ambient-h">
+    <figure class="genre-visual"><img src="../images/guides/ambient-01-ambient.webp" width="1360" height="480" loading="lazy" decoding="async" alt="アンビエント・ミュージックのイメージビジュアル"></figure>
     <div class="genre-head">
     <p class="genre-meta">01 — 16作品</p>
     <h2 class="section-h2" id="genre-ambient-h">アンビエント・ミュージック</h2>
     <p class="genre-en-sub" lang="en">Ambient / Vocal / Field Recording</p>
     <p class="section-desc">声やフィールドレコーディングから生まれる親密な音響空間。</p>
     </div>
-    <figure class="genre-visual"><img src="../images/guides/ambient-01-ambient.webp" width="1360" height="480" loading="lazy" decoding="async" alt="アンビエント・ミュージックのイメージビジュアル"></figure>
     <div class="album-grid">
       <article class="album album--feature" id="album-43">
         <div class="album-top">
@@ -790,13 +806,13 @@ footer a:hover { text-decoration: underline; }
   </section>
 
   <section class="genre-section" id="genre-drone" aria-labelledby="genre-drone-h">
+    <figure class="genre-visual"><img src="../images/guides/ambient-02-drone.webp" width="1360" height="480" loading="lazy" decoding="async" alt="ドローン・ミニマリズム・現代音楽のイメージビジュアル"></figure>
     <div class="genre-head">
     <p class="genre-meta">02 — 5作品</p>
     <h2 class="section-h2" id="genre-drone-h">ドローン・ミニマリズム・現代音楽</h2>
     <p class="genre-en-sub" lang="en">Drone / Minimalism / Contemporary Classical</p>
     <p class="section-desc">持続音や倍音の変化を通じて時間の感覚を変える作品群。</p>
     </div>
-    <figure class="genre-visual"><img src="../images/guides/ambient-02-drone.webp" width="1360" height="480" loading="lazy" decoding="async" alt="ドローン・ミニマリズム・現代音楽のイメージビジュアル"></figure>
     <div class="album-grid">
       <article class="album album--feature" id="album-16">
         <div class="album-top">
@@ -881,13 +897,13 @@ footer a:hover { text-decoration: underline; }
   </section>
 
   <section class="genre-section" id="genre-club" aria-labelledby="genre-club-h">
+    <figure class="genre-visual"><img src="../images/guides/ambient-03-club.webp" width="1360" height="480" loading="lazy" decoding="async" alt="エクスペリメンタル／クラブ／エレクトロニックの変容のイメージビジュアル"></figure>
     <div class="genre-head">
     <p class="genre-meta">03 — 7作品</p>
     <h2 class="section-h2" id="genre-club-h">エクスペリメンタル／クラブ／エレクトロニックの変容</h2>
     <p class="genre-en-sub" lang="en">Experimental / Club / Electronic</p>
     <p class="section-desc">レイヴ、テクノ、ベースミュージックを再構築する作品群。</p>
     </div>
-    <figure class="genre-visual"><img src="../images/guides/ambient-03-club.webp" width="1360" height="480" loading="lazy" decoding="async" alt="エクスペリメンタル／クラブ／エレクトロニックの変容のイメージビジュアル"></figure>
     <div class="album-grid">
       <article class="album album--feature" id="album-01">
         <div class="album-top">
@@ -1004,13 +1020,13 @@ footer a:hover { text-decoration: underline; }
   </section>
 
   <section class="genre-section" id="genre-pop" aria-labelledby="genre-pop-h">
+    <figure class="genre-visual"><img src="../images/guides/ambient-04-idm.webp" width="1360" height="480" loading="lazy" decoding="async" alt="実験的ポップ・IDM・サウンドコラージュのイメージビジュアル"></figure>
     <div class="genre-head">
     <p class="genre-meta">04 — 9作品</p>
     <h2 class="section-h2" id="genre-pop-h">実験的ポップ・IDM・サウンドコラージュ</h2>
     <p class="genre-en-sub" lang="en">Avant-Pop / IDM / Sound Collage</p>
     <p class="section-desc">声、サンプリング、複雑なリズムとポップが結びつく。</p>
     </div>
-    <figure class="genre-visual"><img src="../images/guides/ambient-04-idm.webp" width="1360" height="480" loading="lazy" decoding="async" alt="実験的ポップ・IDM・サウンドコラージュのイメージビジュアル"></figure>
     <div class="album-grid">
       <article class="album album--feature" id="album-25">
         <div class="album-top">
@@ -1159,13 +1175,13 @@ footer a:hover { text-decoration: underline; }
   </section>
 
   <section class="genre-section" id="genre-noise" aria-labelledby="genre-noise-h">
+    <figure class="genre-visual"><img src="../images/guides/ambient-05-noise.webp" width="1360" height="480" loading="lazy" decoding="async" alt="ノイズ・前衛ロックのイメージビジュアル"></figure>
     <div class="genre-head">
     <p class="genre-meta">05 — 4作品</p>
     <h2 class="section-h2" id="genre-noise-h">ノイズ・前衛ロック</h2>
     <p class="genre-en-sub" lang="en">Noise / Experimental Rock / Industrial</p>
     <p class="section-desc">反復と音圧によってロックの身体性を拡張する。</p>
     </div>
-    <figure class="genre-visual"><img src="../images/guides/ambient-05-noise.webp" width="1360" height="480" loading="lazy" decoding="async" alt="ノイズ・前衛ロックのイメージビジュアル"></figure>
     <div class="album-grid">
       <article class="album album--feature" id="album-19">
         <div class="album-top">
@@ -1234,13 +1250,13 @@ footer a:hover { text-decoration: underline; }
   </section>
 
   <section class="genre-section" id="genre-regional" aria-labelledby="genre-regional-h">
+    <figure class="genre-visual"><img src="../images/guides/ambient-06-regional.webp" width="1360" height="480" loading="lazy" decoding="async" alt="非西洋圏の実験音楽と地域文化のイメージビジュアル"></figure>
     <div class="genre-head">
     <p class="genre-meta">06 — 2作品</p>
     <h2 class="section-h2" id="genre-regional-h">非西洋圏の実験音楽と地域文化</h2>
     <p class="genre-en-sub" lang="en">Global Experimental / Avant-Folk</p>
     <p class="section-desc">地域の伝統と現代の実験的表現が対等に交わる。</p>
     </div>
-    <figure class="genre-visual"><img src="../images/guides/ambient-06-regional.webp" width="1360" height="480" loading="lazy" decoding="async" alt="非西洋圏の実験音楽と地域文化のイメージビジュアル"></figure>
     <div class="album-grid">
       <article class="album album--feature" id="album-23">
         <div class="album-top">
