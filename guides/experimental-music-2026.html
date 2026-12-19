@@ -36,7 +36,7 @@
   "description": "2026年に聴きたいアンビエント・ミュージックと実験音楽のおすすめアルバム43選。アンビエントを入口に、ドローン、電子音楽、IDM、ノイズ、地域文化と結びついた実験音楽まで、映画的で没入感のある作品をジャンル別に紹介。試聴プレーヤー付き。",
   "url": "https://raftuff.github.io/drama-radar/guides/experimental-music-2026.html",
   "datePublished": "2026-11-12",
-  "dateModified": "2026-12-17",
+  "dateModified": "2026-12-20",
   "author": { "@type": "Organization", "name": "DRAMA RADAR", "url": "https://raftuff.github.io/drama-radar/" },
   "publisher": { "@type": "Organization", "name": "DRAMA RADAR", "url": "https://raftuff.github.io/drama-radar/" },
   "mainEntityOfPage": { "@type": "WebPage", "@id": "https://raftuff.github.io/drama-radar/guides/experimental-music-2026.html" }
@@ -343,6 +343,31 @@ footer a:hover { text-decoration: underline; }
 .album--feature .album-title .album-artist { font-size: 16px; }
 .album--feature .album-info { font-size: 14px; }
 .album--feature .album-desc { font-size: 17px; line-height: 1.95; margin-top: 18px; }
+/* 2026-12-20：カードの高さを行ごとにそろえ、試聴ボタンをカードの下端に */
+.album-grid { align-items: stretch; }
+.album:not(.album--feature) { display: flex; flex-direction: column; }
+.album:not(.album--feature) .album-links { margin-top: auto; }
+/* 2026-12-20：ジャンルの扉画像の前面に見出しを重ねる（PC・SP とも）。文字が収まるよう画像は object-fit で上下に広げる */
+.h2-seg { display: inline-block; }
+.genre-cover.has-visual { position: relative; max-width: 1000px; margin: 32px auto 0; border-radius: 10px; overflow: hidden; background: #0b0d22; }
+.genre-cover.has-visual .genre-visual { position: relative; margin: 0; border-radius: 0; max-width: none; min-height: 420px; }
+.genre-cover.has-visual .genre-visual img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.genre-cover.has-visual .genre-visual::after { content: ""; position: absolute; inset: 0;
+  background: linear-gradient(90deg, rgba(8,10,28,.8) 0%, rgba(8,10,28,.55) 45%, rgba(8,10,28,0) 80%), linear-gradient(0deg, rgba(8,10,28,.45) 0%, rgba(8,10,28,0) 50%); }
+.genre-cover.has-visual .genre-head { position: absolute; left: 0; bottom: 0; z-index: 1; max-width: 780px; margin: 0; padding: 0 48px 44px; }
+.genre-cover.has-visual .genre-meta { color: #ff8a93; }
+.genre-cover.has-visual .section-h2 { color: #fff; max-width: none; margin: 0; }
+.genre-cover.has-visual .genre-en-sub { color: rgba(255,255,255,.75); }
+.genre-cover.has-visual .section-desc { color: rgba(255,255,255,.92); }
+@media (max-width: 760px) {
+  .genre-cover.has-visual { margin-top: 20px; }
+  .genre-cover.has-visual .genre-visual { min-height: 360px; }
+  .genre-cover.has-visual .genre-visual img { object-position: 70% 50%; }
+  .genre-cover.has-visual .genre-visual::after { background: linear-gradient(0deg, rgba(8,10,28,.88) 0%, rgba(8,10,28,.6) 45%, rgba(8,10,28,.1) 80%); }
+  .genre-cover.has-visual .genre-head { max-width: none; padding: 0 20px 22px; }
+  .genre-cover.has-visual .section-h2 { font-size: 24px; line-height: 1.4; }
+  .genre-cover.has-visual .section-desc { margin-top: 8px; }
+}
 /* 潮流・レーベル・まず聴きたい5作品 */
 #trends { margin-top: 112px; padding-top: 56px; }
 .trend { margin-top: 40px; }
@@ -490,9 +515,8 @@ footer a:hover { text-decoration: underline; }
     <a class="nh-back" href="../index.html">← DRAMA RADAR TOP</a>
     <p class="nh-eyebrow">SPECIAL / AMBIENT &amp; EXPERIMENTAL</p>
     <h1 class="nh-h1"><span>アンビエント・ミュージックと</span><span>実験音楽の</span><span>おすすめアルバム43選</span><span class="nh-sub">【2026年】</span></h1>
-    <p class="nh-lead">映画や海外ドラマの世界観を形づくるのは、映像や物語だけではありません。静かに持続する低音、不穏な電子音、現実と夢の境界を曖昧にするアンビエント。音楽や音響表現は、作品の印象を決定づけます。</p>
-    <p class="nh-lead">そんな映像作品の音響世界と通じるのが、アンビエント・ミュージックやエクスペリメンタル・ミュージック（実験音楽）です。2026年はレイヴ文化の再解釈、声や記憶を軸にしたアンビエント、伝統音楽と電子音響の融合など多様な広がりをみせています。DRAMA RADARの番外編として、アンビエントを入口に、世界の実験音楽の現在地を43作品とともにたどります。</p>
-    <p class="nh-updated">2026年12月17日更新</p>
+
+    <p class="nh-updated">2026年12月20日更新</p>
 
     <nav class="nh-jump" aria-label="記事内のジャンプ"><a href="#starter">まず聴きたい5作品</a><a href="#genre-ambient">アンビエント</a><a href="#trends">音楽シーンの潮流</a></nav>
    </div>
@@ -505,7 +529,9 @@ footer a:hover { text-decoration: underline; }
   <!-- シーン概説 -->
   <section class="nav-block prose" id="scene" aria-labelledby="scene-h">
     <h2 class="block-h2" id="scene-h">2026年、世界の実験音楽シーンで何が起きているのか</h2>
-    <p>エクスペリメンタル・ミュージックとは、特定のジャンルというより、既存の音楽の形式や聴き方を問い直す表現の総称でもあります。電子音楽、アンビエント、ドローン、ノイズ、現代音楽、前衛ロック......、2026年の注目作は、ジャンルの境界を曖昧にしながら、地域文化や個人の記憶、身体性を結びつける作品に良作が多かった印象です。重要な43作品と、その中から選んだ「まず聴きたい5作品」をご紹介します。</p>
+    <p>映画や海外ドラマの世界観を形づくるのは、映像や物語だけではありません。静かに持続する低音、不穏な電子音、現実と夢の境界を曖昧にする響き。そうした映像作品の音響世界と通じるのが、アンビエント・ミュージックやエクスペリメンタル・ミュージック（実験音楽）です。</p>
+    <p>エクスペリメンタル・ミュージックとは、特定のジャンルというより、既存の音楽の形式や聴き方を問い直す表現の総称です。電子音楽、アンビエント、ドローン、ノイズ、現代音楽、前衛ロック。2026年は、レイヴ文化の再解釈、声や記憶を軸にしたアンビエント、伝統音楽と電子音響の融合など、ジャンルの境界を越えて地域文化や個人の記憶、身体性を結びつける作品に良作が多かった印象です。</p>
+    <p>DRAMA RADARの番外編として、アンビエントを入口に、2026年の重要アルバム43作品と、その中から選んだ「まず聴きたい5作品」を紹介します。</p>
   </section>
 
   <!-- アンビエント・ミュージックとは -->
@@ -545,12 +571,14 @@ footer a:hover { text-decoration: underline; }
 
   <!-- 43作品（6ジャンル） -->
   <section class="genre-section" id="genre-ambient" aria-labelledby="genre-ambient-h">
+    <div class="genre-cover has-visual">
     <figure class="genre-visual"><img src="../images/guides/ambient-01-ambient.webp" width="1360" height="480" loading="lazy" decoding="async" alt="アンビエント・ミュージックのイメージビジュアル"></figure>
     <div class="genre-head">
     <p class="genre-meta">01 — 16作品</p>
-    <h2 class="section-h2" id="genre-ambient-h">アンビエント・ミュージック</h2>
+    <h2 class="section-h2" id="genre-ambient-h"><span class="h2-seg">アンビエント・</span><span class="h2-seg">ミュージック</span></h2>
     <p class="genre-en-sub" lang="en">Ambient / Vocal / Field Recording</p>
     <p class="section-desc">声やフィールドレコーディングから生まれる親密な音響空間。</p>
+    </div>
     </div>
     <div class="album-grid">
       <article class="album album--feature" id="album-43">
@@ -817,12 +845,14 @@ footer a:hover { text-decoration: underline; }
   </section>
 
   <section class="genre-section" id="genre-drone" aria-labelledby="genre-drone-h">
+    <div class="genre-cover has-visual">
     <figure class="genre-visual"><img src="../images/guides/ambient-02-drone.webp" width="1360" height="480" loading="lazy" decoding="async" alt="ドローン・ミニマリズム・現代音楽のイメージビジュアル"></figure>
     <div class="genre-head">
     <p class="genre-meta">02 — 5作品</p>
-    <h2 class="section-h2" id="genre-drone-h">ドローン・ミニマリズム・現代音楽</h2>
+    <h2 class="section-h2" id="genre-drone-h"><span class="h2-seg">ドローン・</span><span class="h2-seg">ミニマリズム・</span><span class="h2-seg">現代音楽</span></h2>
     <p class="genre-en-sub" lang="en">Drone / Minimalism / Contemporary Classical</p>
     <p class="section-desc">持続音や倍音の変化を通じて時間の感覚を変える作品群。</p>
+    </div>
     </div>
     <div class="album-grid">
       <article class="album album--feature" id="album-16">
@@ -908,12 +938,14 @@ footer a:hover { text-decoration: underline; }
   </section>
 
   <section class="genre-section" id="genre-club" aria-labelledby="genre-club-h">
+    <div class="genre-cover has-visual">
     <figure class="genre-visual"><img src="../images/guides/ambient-03-club.webp" width="1360" height="480" loading="lazy" decoding="async" alt="エクスペリメンタル／クラブ／エレクトロニックの変容のイメージビジュアル"></figure>
     <div class="genre-head">
     <p class="genre-meta">03 — 7作品</p>
-    <h2 class="section-h2" id="genre-club-h">エクスペリメンタル／クラブ／エレクトロニックの変容</h2>
+    <h2 class="section-h2" id="genre-club-h"><span class="h2-seg">エクスペリメンタル／</span><span class="h2-seg">クラブ／</span><span class="h2-seg">エレクトロニックの変容</span></h2>
     <p class="genre-en-sub" lang="en">Experimental / Club / Electronic</p>
     <p class="section-desc">レイヴ、テクノ、ベースミュージックを再構築する作品群。</p>
+    </div>
     </div>
     <div class="album-grid">
       <article class="album album--feature" id="album-01">
@@ -1031,12 +1063,14 @@ footer a:hover { text-decoration: underline; }
   </section>
 
   <section class="genre-section" id="genre-pop" aria-labelledby="genre-pop-h">
+    <div class="genre-cover has-visual">
     <figure class="genre-visual"><img src="../images/guides/ambient-04-idm.webp" width="1360" height="480" loading="lazy" decoding="async" alt="実験的ポップ・IDM・サウンドコラージュのイメージビジュアル"></figure>
     <div class="genre-head">
     <p class="genre-meta">04 — 9作品</p>
-    <h2 class="section-h2" id="genre-pop-h">実験的ポップ・IDM・サウンドコラージュ</h2>
+    <h2 class="section-h2" id="genre-pop-h"><span class="h2-seg">実験的ポップ・</span><span class="h2-seg">IDM・</span><span class="h2-seg">サウンドコラージュ</span></h2>
     <p class="genre-en-sub" lang="en">Avant-Pop / IDM / Sound Collage</p>
     <p class="section-desc">声、サンプリング、複雑なリズムとポップが結びつく。</p>
+    </div>
     </div>
     <div class="album-grid">
       <article class="album album--feature" id="album-25">
@@ -1186,12 +1220,14 @@ footer a:hover { text-decoration: underline; }
   </section>
 
   <section class="genre-section" id="genre-noise" aria-labelledby="genre-noise-h">
+    <div class="genre-cover has-visual">
     <figure class="genre-visual"><img src="../images/guides/ambient-05-noise.webp" width="1360" height="480" loading="lazy" decoding="async" alt="ノイズ・前衛ロックのイメージビジュアル"></figure>
     <div class="genre-head">
     <p class="genre-meta">05 — 4作品</p>
-    <h2 class="section-h2" id="genre-noise-h">ノイズ・前衛ロック</h2>
+    <h2 class="section-h2" id="genre-noise-h"><span class="h2-seg">ノイズ・</span><span class="h2-seg">前衛ロック</span></h2>
     <p class="genre-en-sub" lang="en">Noise / Experimental Rock / Industrial</p>
     <p class="section-desc">反復と音圧によってロックの身体性を拡張する。</p>
+    </div>
     </div>
     <div class="album-grid">
       <article class="album album--feature" id="album-19">
@@ -1261,12 +1297,14 @@ footer a:hover { text-decoration: underline; }
   </section>
 
   <section class="genre-section" id="genre-regional" aria-labelledby="genre-regional-h">
+    <div class="genre-cover has-visual">
     <figure class="genre-visual"><img src="../images/guides/ambient-06-regional.webp" width="1360" height="480" loading="lazy" decoding="async" alt="非西洋圏の実験音楽と地域文化のイメージビジュアル"></figure>
     <div class="genre-head">
     <p class="genre-meta">06 — 2作品</p>
-    <h2 class="section-h2" id="genre-regional-h">非西洋圏の実験音楽と地域文化</h2>
+    <h2 class="section-h2" id="genre-regional-h"><span class="h2-seg">非西洋圏の実験音楽と</span><span class="h2-seg">地域文化</span></h2>
     <p class="genre-en-sub" lang="en">Global Experimental / Avant-Folk</p>
     <p class="section-desc">地域の伝統と現代の実験的表現が対等に交わる。</p>
+    </div>
     </div>
     <div class="album-grid">
       <article class="album album--feature" id="album-23">
@@ -1447,7 +1485,7 @@ footer a:hover { text-decoration: underline; }
 </script>
 
 <footer>
-  発売日・レーベルは各アーティスト・レーベルの公式ページで確認した情報です（2026年12月17日更新）。<br>
+  発売日・レーベルは各アーティスト・レーベルの公式ページで確認した情報です（2026年12月20日更新）。<br>
   <a href="../about.html">About / Contact</a>
 </footer>
 
