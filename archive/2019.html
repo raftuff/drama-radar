@@ -290,14 +290,78 @@ figure{margin:0}
  .rel{grid-template-columns:1fr;gap:16px}
 }
 </style>
+<!-- GNAV-CSS:START -->
+<style>
+/* GNAV（共通ヘッダー。site_nav.py が生成） */
+.gnav{background:#0c0c10;color:#fff;border-bottom:1px solid rgba(255,255,255,.08);position:relative;z-index:60}
+.gnav-in{box-sizing:border-box;max-width:1280px;margin:0 auto;padding:0 32px;min-height:56px;display:flex;align-items:center;justify-content:space-between;gap:8px 28px;flex-wrap:wrap}
+.gnav-brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:"Avenir Next","Helvetica Neue",Helvetica,Arial,sans-serif;font-weight:700;letter-spacing:.16em;font-size:15px;line-height:1;color:#fff}
+.gnav-brand{flex:none}
+.gnav-brand img{display:block;height:24px;width:auto}
+.gnav-nav{display:flex;flex-wrap:wrap;gap:0 24px;margin:0;padding:0}
+.gnav-nav a{font-family:-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",Meiryo,sans-serif;font-size:13px;font-weight:600;letter-spacing:.04em;line-height:1.5;color:rgba(255,255,255,.78);text-decoration:none;padding:6px 0;white-space:nowrap}
+.gnav-nav a:hover,.gnav-nav a[aria-current]{color:#fff}
+.gnav-nav a[aria-current]{box-shadow:inset 0 -2px 0 #e63946}
+.gnav a:focus-visible{outline:2px solid #fff;outline-offset:3px;border-radius:2px}
+.back-nav a.gnav-back{margin:0 10px 10px 0}
+.gnav-menu{display:none}
+/* 共通フッター（site_nav.footer_html。背景色は各ページのまま） */
+footer.site-footer{text-align:center;padding:64px 24px 30px;font-size:12px;line-height:2;color:var(--text-muted,#6b7280);border-top:1px solid var(--border,#e2e6ea);--about-w:180px}
+footer.site-footer a{margin:0;text-decoration:none}
+.site-footer .foot-logo{margin:0 0 30px;line-height:0}
+.site-footer .foot-logo a{display:inline-block}
+.site-footer .foot-logo img{display:block;width:180px;height:auto}
+.site-footer .footer-site-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:2px 22px;margin:0 0 10px;font-size:13px}
+.site-footer .footer-site-nav a{display:inline-flex;align-items:center;min-height:32px;color:var(--text,#1a1d23);font-weight:700;white-space:nowrap}
+.site-footer .foot-sub{display:flex;flex-wrap:wrap;justify-content:center;gap:0 18px;margin:0 0 12px;font-size:12px}
+.site-footer .foot-sub a{display:inline-flex;align-items:center;min-height:32px;color:var(--text-muted,#6b7280);font-weight:600;white-space:nowrap}
+.site-footer .footer-site-nav a:hover,.site-footer .foot-sub a:hover{color:var(--accent,#e63946);text-decoration:none}
+.site-footer .foot-note{margin:0}
+.site-footer .foot-note a{color:inherit;text-decoration:underline}
+.site-footer .foot-copy{margin:16px 0 0;font-size:11px;letter-spacing:.04em}
+@media (max-width:640px){footer.site-footer{padding:48px 20px 26px;--about-w:150px}.site-footer .foot-logo{margin-bottom:24px}.site-footer .foot-logo img{width:150px}.site-footer .footer-site-nav{gap:0 18px}}
+@media (max-width:760px){
+  .gnav-in{display:block;padding:10px 20px 6px;min-height:0}
+  .gnav-brand{padding:6px 0 4px}
+  .gnav-brand img{height:21px}
+  .gnav-nav{gap:0 20px}
+  .gnav-nav a{font-size:14px;padding:7px 0}
+  /* SP：左にロゴ・右に MENU の1段ヘッダー（52px）。ナビは MENU で開閉（初期は閉）。JS が動かないときは従来どおりナビを表示 */
+  .gnav.is-js .gnav-in{display:flex;flex-wrap:nowrap;align-items:center;justify-content:space-between;padding:0 12px 0 16px;min-height:52px}
+  .gnav.is-js .gnav-brand{padding:0}
+  .gnav.is-js .gnav-menu{display:inline-flex;align-items:center;gap:8px;height:40px;min-width:44px;padding:0 12px;background:transparent;color:#fff;border:1px solid rgba(255,255,255,.32);border-radius:4px;font:700 11px/1 "Avenir Next","Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:.16em;cursor:pointer}
+  .gnav-menu-icon{position:relative;display:block;width:16px;height:10px;border-top:2px solid currentColor;border-bottom:2px solid currentColor;box-sizing:border-box}
+  .gnav-menu-icon::after{content:"";position:absolute;left:0;right:0;top:2px;border-top:2px solid currentColor}
+  .gnav.is-open .gnav-menu-icon{border-color:transparent}
+  .gnav.is-open .gnav-menu-icon::after{top:2px;transform:rotate(45deg)}
+  .gnav.is-open .gnav-menu-icon::before{content:"";position:absolute;left:0;right:0;top:2px;border-top:2px solid currentColor;transform:rotate(-45deg)}
+  .gnav-menu:focus-visible{outline:2px solid #fff;outline-offset:2px}
+  .gnav.is-js .gnav-nav{display:none}
+  .gnav.is-js.is-open .gnav-nav{display:flex;flex-direction:column;position:absolute;top:100%;left:0;right:0;background:#0c0c10;padding:4px 16px 12px;border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 10px 24px rgba(0,0,0,.35)}
+  .gnav.is-js.is-open .gnav-nav a{display:flex;align-items:center;min-height:48px;padding:0 4px;font-size:15px;border-top:1px solid rgba(255,255,255,.08)}
+  .gnav.is-js.is-open .gnav-nav a:first-child{border-top:0}
+  .gnav.is-js.is-open .gnav-nav a[aria-current]{box-shadow:inset 3px 0 0 #e63946;padding-left:12px}
+}
+</style>
+<!-- GNAV-CSS:END -->
 </head>
 <body id="top">
-<header class="site-h">
-  <div class="wrap">
-    <a class="brand" href="../index.html"><i></i>DRAMA RADAR</a>
-    <nav aria-label="サイト"><a href="../index.html#feature">FEATURE</a><a href="../archive/" aria-current="page">VIEWING ARCHIVE</a><a href="../about.html">ABOUT</a></nav>
+<!-- GNAV:START（共通ヘッダー。site_nav.py が生成。手で直さない） -->
+<header class="gnav">
+  <div class="gnav-in">
+    <a class="gnav-brand" href="../index.html"><img src="../images/logo-drama-radar-white.webp" width="480" height="75" alt="DRAMA RADAR トップ"></a>
+    <button class="gnav-menu" type="button" aria-expanded="false" aria-controls="gnav-nav"><span class="gnav-menu-icon" aria-hidden="true"></span><span class="gnav-menu-text">MENU</span></button>
+    <nav class="gnav-nav" id="gnav-nav" aria-label="サイトメニュー"><a href="../features.html">特集・ガイド</a><a href="../features.html#annual">年間特集</a><a href="../titles/">作品一覧</a><a href="../archive/" aria-current="true">視聴アーカイブ</a><a href="../about.html">About</a></nav>
   </div>
+  <script>(function(){var h=document.currentScript.parentNode,b=h.querySelector('.gnav-menu'),t=b.querySelector('.gnav-menu-text');h.classList.add('is-js');
+function set(o){h.classList.toggle('is-open',o);b.setAttribute('aria-expanded',o?'true':'false');t.textContent=o?'CLOSE':'MENU';}
+b.addEventListener('click',function(){set(b.getAttribute('aria-expanded')!=='true');});
+h.querySelector('.gnav-nav').addEventListener('click',function(e){if(e.target.closest('a'))set(false);});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&h.classList.contains('is-open')){set(false);b.focus();}});
+document.addEventListener('click',function(e){if(h.classList.contains('is-open')&&!h.contains(e.target))set(false);});
+window.matchMedia('(min-width:761px)').addEventListener('change',function(m){if(m.matches)set(false);});})();</script>
 </header>
+<!-- GNAV:END -->
 <main>
 <div class="wrap">
   <nav class="crumb" aria-label="パンくず"><a href="../index.html">TOP</a><span>/</span><a href="../archive/">VIEWING ARCHIVE</a><span>/</span>2019</nav>
@@ -1200,12 +1264,21 @@ figure{margin:0}
     </div>
     <h2>VIEWING ARCHIVE</h2>
     <nav class="ynav" aria-label="視聴アーカイブ 年別ナビ（下部）" style="margin-top:0"><ol><li><a href="./2017.html">2017</a></li><li><a href="./2018.html">2018</a></li><li><span aria-current="page">2019</span></li><li><a href="./2020.html">2020</a></li><li><a href="./2021.html">2021</a></li><li><a href="./2022.html">2022</a></li></ol></nav>
-    <p class="links" style="margin-top:28px"><a href="../archive/">視聴アーカイブ一覧へ</a><a href="../review-policy.html">レビュー方針・評価について</a></p>
+    <p class="links" style="margin-top:28px"><a href="../archive/">視聴アーカイブ一覧へ</a><a href="../review-policy.html">編集・レビュー方針</a></p>
   </div>
 </div>
 </main>
 <a class="page-top is-hidden" id="page-top" href="#top" aria-label="ページ上部へ戻る" tabindex="-1"><span aria-hidden="true">↑</span><small>TOP</small></a>
-<footer class="site-f"><a href="../index.html">DRAMA RADAR</a><a href="../about.html">About</a><a href="../review-policy.html">レビュー方針</a></footer>
+<footer class="site-footer site-f">
+  <p class="foot-logo"><a href="../index.html"><img src="../images/logo-drama-radar.webp" width="480" height="75" alt="DRAMA RADAR" loading="lazy" decoding="async"></a></p>
+  <nav class="footer-site-nav" aria-label="フッターメニュー">
+    <a href="../features.html">特集・ガイド</a><a href="../features.html#annual">年間特集</a><a href="../titles/">作品一覧</a><a href="../archive/">視聴アーカイブ</a><a href="../archive/2022.html#best">年間BEST</a>
+  </nav>
+  <nav class="foot-sub" aria-label="フッター補助メニュー">
+    <a href="../about.html">About / Contact</a><a href="../review-policy.html">編集・レビュー方針</a><a href="https://x.com/dramaradar_jp" target="_blank" rel="noopener noreferrer">公式X（@dramaradar_jp）</a><a href="https://raftuff.github.io/fiction-radar/" target="_blank" rel="noopener noreferrer">FICTION RADAR（姉妹サイト）</a>
+  </nav>
+  <p class="foot-copy"><small>&copy; 2026 DRAMA RADAR</small></p>
+</footer>
 <script>
 (function(){
   var btns=document.querySelectorAll('.filt button');

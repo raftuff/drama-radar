@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>レビュー方針・評価について ｜ DRAMA RADAR</title>
-<meta name="description" content="DRAMA RADARは、2017年から続く個人の視聴記録をもとに、実際に観た海外ドラマ・映画・ドキュメンタリーを紹介するサイトです。評価の基準・BESTの意味・ネタバレ方針・視聴アーカイブの公開方針についてまとめています。">
+<title>編集・レビュー方針｜DRAMA RADAR</title>
+<meta name="description" content="DRAMA RADARの編集・掲載方針、作品の選定基準、実視聴レビュー、年間特集と年間BEST、外部評価・配信情報の取り扱いについて紹介します。">
 <link rel="canonical" href="https://raftuff.github.io/drama-radar/review-policy.html">
 <meta name="theme-color" content="#e63946">
 <!-- Favicon / App Icon -->
@@ -16,24 +16,24 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://raftuff.github.io/drama-radar/review-policy.html">
 <meta property="og:site_name" content="DRAMA RADAR">
-<meta property="og:title" content="レビュー方針・評価について ｜ DRAMA RADAR">
-<meta property="og:description" content="DRAMA RADARのレビュー方針・評価基準・BESTの意味・視聴アーカイブの公開方針についてまとめています。">
+<meta property="og:title" content="編集・レビュー方針｜DRAMA RADAR">
+<meta property="og:description" content="DRAMA RADARの編集・掲載方針、作品の選定基準、実視聴レビュー、年間特集と年間BEST、外部評価・配信情報の取り扱いについて紹介します。">
 <meta property="og:image" content="https://raftuff.github.io/drama-radar/images/hero-home-theater.jpg?v=20261004">
 <meta property="og:image:width" content="1672">
 <meta property="og:image:height" content="941">
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="レビュー方針・評価について ｜ DRAMA RADAR">
-<meta name="twitter:description" content="DRAMA RADARのレビュー方針・評価基準・BESTの意味・視聴アーカイブの公開方針についてまとめています。">
+<meta name="twitter:title" content="編集・レビュー方針｜DRAMA RADAR">
+<meta name="twitter:description" content="DRAMA RADARの編集・掲載方針、作品の選定基準、実視聴レビュー、年間特集と年間BEST、外部評価・配信情報の取り扱いについて紹介します。">
 <meta name="twitter:image" content="https://raftuff.github.io/drama-radar/images/hero-home-theater.jpg?v=20261004">
 <!-- 構造化データ: WebPage -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "WebPage",
-  "name": "レビュー方針・評価について ｜ DRAMA RADAR",
+  "name": "編集・レビュー方針｜DRAMA RADAR",
   "url": "https://raftuff.github.io/drama-radar/review-policy.html",
-  "description": "DRAMA RADARのレビュー方針・評価基準・BESTの意味・視聴アーカイブの公開方針についてまとめています。"
+  "description": "DRAMA RADARの編集・掲載方針、作品の選定基準、実視聴レビュー、年間特集と年間BEST、外部評価・配信情報の取り扱いについて紹介します。"
 }
 </script>
 <!-- 構造化データ: BreadcrumbList -->
@@ -43,7 +43,7 @@
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "DRAMA RADAR", "item": "https://raftuff.github.io/drama-radar/"},
-    {"@type": "ListItem", "position": 2, "name": "レビュー方針・評価について", "item": "https://raftuff.github.io/drama-radar/review-policy.html"}
+    {"@type": "ListItem", "position": 2, "name": "編集・レビュー方針", "item": "https://raftuff.github.io/drama-radar/review-policy.html"}
   ]
 }
 </script>
@@ -79,12 +79,14 @@ body {
   background-image: linear-gradient(160deg, #0f0d14 0%, #0c0c10 60%, #0e0a0b 100%);
   overflow: hidden;
 }
+/* ノイズテクスチャ */
 .hero::before {
   content: '';
   position: absolute; inset: 0;
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E");
   pointer-events: none;
 }
+/* 底辺アクセントライン */
 .hero::after {
   content: '';
   position: absolute; bottom: 0; left: 0; right: 0;
@@ -133,7 +135,7 @@ body {
   color: rgba(255,255,255,0.70);
 }
 
-/* ページラベル */
+/* ページタイトル */
 .hero-page-label {
   display: inline-block;
   background: rgba(255,255,255,0.08);
@@ -145,9 +147,16 @@ body {
   margin-bottom: 14px;
 }
 .hero-title {
-  font-size: clamp(22px, 3.5vw, 32px);
+  font-size: clamp(22px, 3.5vw, 34px);
   font-weight: 900; letter-spacing: -0.5px;
   color: #fff; line-height: 1.25;
+}
+/* サブタイトル（正式名称の副題部分） */
+.hero-title-sub {
+  font-size: clamp(15px, 2.2vw, 22px);
+  font-weight: 700;
+  letter-spacing: -0.2px;
+  color: rgba(255,255,255,0.65);
 }
 
 /* ===== MAIN ===== */
@@ -157,22 +166,11 @@ main {
   padding: 56px 24px 80px;
 }
 
-/* 導入文 */
-.intro {
-  font-size: 15px;
-  color: #374151;
-  line-height: 1.9;
-  margin-bottom: 52px;
-  padding-bottom: 40px;
-  border-bottom: 1px solid var(--border);
-}
-.intro p + p { margin-top: 12px; }
-
-/* ===== セクション共通 ===== */
-.policy-section {
+/* ===== セクション ===== */
+.about-section {
   margin-bottom: 52px;
 }
-.policy-section:last-of-type { margin-bottom: 0; }
+.about-section:last-child { margin-bottom: 0; }
 
 .section-label {
   display: inline-block;
@@ -196,133 +194,143 @@ main {
 .section-body p + p { margin-top: 12px; }
 
 /* 区切り線 */
-.policy-divider {
+.about-divider {
   border: none;
   border-top: 1px solid var(--border);
   margin: 52px 0;
 }
 
-/* ===== コンテンツ2種類 ===== */
-.content-type-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 14px;
-  margin-top: 20px;
-}
-.content-type-block {
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: 10px;
-  padding: 20px 22px;
-}
-.content-type-tag {
-  display: inline-block;
-  font-size: 10px; font-weight: 800;
-  letter-spacing: 0.5px;
-  padding: 3px 10px; border-radius: 4px;
-  margin-bottom: 12px;
-}
-.content-type-tag.news {
-  background: #e0f2fe; color: #0369a1;
-}
-.content-type-tag.review {
-  background: #ede9fe; color: #5b21b6;
-}
-.content-type-block p {
-  font-size: 13px;
-  color: #374151;
-  line-height: 1.8;
-}
-.content-type-note {
+/* ジャンルタグ群 */
+.genre-tags {
+  display: flex; flex-wrap: wrap; gap: 8px;
   margin-top: 16px;
-  font-size: 13px;
-  color: var(--text-muted);
-  line-height: 1.8;
+}
+.genre-tag {
+  background: #eef2ff; color: #3730a3;
+  font-size: 12px; font-weight: 700;
+  padding: 5px 12px; border-radius: 20px;
 }
 
-/* ===== 評価リスト ===== */
-.policy-list {
+/* Contactブロック */
+.contact-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 32px 36px;
+  margin-top: 20px;
+}
+.contact-card-heading {
+  font-size: 13px; font-weight: 800;
+  color: var(--text-muted);
+  letter-spacing: 0.5px;
+  margin-bottom: 6px;
+}
+.contact-card-use {
+  font-size: 14px; color: #374151; line-height: 1.8;
+  margin-bottom: 20px;
+}
+/* Contact introテキスト */
+.contact-intro {
+  font-size: 13px;
+  color: var(--text-muted);
+  line-height: 1.85;
+  margin-bottom: 16px;
+}
+/* Contact 相談リスト */
+.contact-list {
   list-style: none;
+  margin-bottom: 24px;
   display: flex;
   flex-direction: column;
-  gap: 9px;
-  margin-top: 14px;
-  margin-bottom: 14px;
+  gap: 7px;
 }
-.policy-list li {
-  font-size: 14px;
+.contact-list li {
+  font-size: 13px;
   color: #374151;
-  padding-left: 20px;
+  padding-left: 16px;
   position: relative;
-  line-height: 1.65;
+  line-height: 1.6;
 }
-.policy-list li::before {
+.contact-list li::before {
   content: '—';
   position: absolute;
   left: 0;
   color: var(--accent);
   font-weight: 700;
 }
-
-/* ===== BESTバッジ ===== */
-.best-badge {
-  display: inline-flex;
-  align-items: center;
-  background: #d4af37;
-  color: #fff;
-  font-size: 10px; font-weight: 900;
-  letter-spacing: 2px; text-transform: uppercase;
-  padding: 3px 10px; border-radius: 3px;
-  vertical-align: middle;
-  margin: 0 2px;
-  line-height: 1.4;
+.contact-email-row {
+  display: flex; align-items: center;
+  gap: 10px; flex-wrap: wrap;
+}
+.contact-email-label {
+  font-size: 11px; font-weight: 700;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+.contact-email {
+  font-size: 14px; font-weight: 700;
+  color: var(--accent);
+  letter-spacing: 0.2px;
+  word-break: break-all;
+}
+.contact-x-row { margin-top: 8px; }
+.contact-x {
+  font-size: 14px; font-weight: 700;
+  color: var(--accent); text-decoration: none;
+  letter-spacing: 0.2px;
+}
+.contact-x:hover { text-decoration: underline; }
+.contact-note {
+  margin-top: 14px;
+  font-size: 12px; color: #9ca3af;
+  line-height: 1.7;
 }
 
-/* ===== 締め文 ===== */
-.policy-closing {
-  background: var(--surface);
+/* 免責ブロック */
+.disclaimer-box {
+  background: #f8f9fb;
   border: 1px solid var(--border);
-  border-left: 3px solid var(--accent);
+  border-left: 3px solid #d1d5db;
   border-radius: 8px;
-  padding: 22px 26px;
-  margin-top: 52px;
-  font-size: 14px;
-  color: #374151;
-  line-height: 1.9;
+  padding: 20px 24px;
+  margin-top: 20px;
+  font-size: 13px; color: var(--text-muted);
+  line-height: 1.85;
 }
 
-/* ===== ページ下部リンク ===== */
-.policy-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px;
-  margin-top: 48px;
-  justify-content: center;
+/* トップへ戻るリンク */
+.back-link-wrap {
+  margin-top: 56px;
+  text-align: center;
 }
-.policy-link {
+.back-link {
   display: inline-flex; align-items: center;
   gap: 8px;
+  background: var(--accent); color: #fff;
   font-size: 13px; font-weight: 800;
   letter-spacing: 0.3px;
   padding: 12px 28px; border-radius: 8px;
   text-decoration: none;
-  transition: background 0.15s, color 0.15s, transform 0.15s;
+  transition: background 0.15s, transform 0.15s;
 }
-.policy-link:hover { transform: translateY(-1px); }
-.policy-link.primary {
-  background: var(--accent); color: #fff;
-}
-.policy-link.primary:hover { background: var(--accent-dark); }
-.policy-link.secondary {
-  background: var(--surface); color: var(--accent);
-  border: 2px solid var(--accent);
-}
-.policy-link.secondary:hover {
-  background: var(--accent); color: #fff;
-}
-.policy-link svg { flex-shrink: 0; }
+.back-link:hover { background: var(--accent-dark); transform: translateY(-1px); }
+.back-link svg { flex-shrink: 0; }
 
 /* ===== FOOTER ===== */
+/* 公式X：ヒーロー右上の小さな丸ボタン（TOPと同じ） */
+.hero-x {
+  position: absolute; z-index: 2;
+  top: 16px; right: 16px;
+  width: 36px; height: 36px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  color: #fff; background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.22);
+  transition: background 0.15s, border-color 0.15s;
+}
+.hero-x:hover { background: var(--accent); border-color: var(--accent); }
+.hero-x:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+@media (max-width: 640px) { .hero-x { top: 12px; right: 12px; width: 32px; height: 32px; } }
 footer {
   text-align: center; padding: 28px 24px;
   color: var(--text-muted); font-size: 12px;
@@ -332,16 +340,56 @@ footer {
 footer a { color: var(--accent); text-decoration: none; }
 footer a:hover { text-decoration: underline; }
 
+/* ===== 視聴実績グリッド ===== */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1px;
+  background: var(--border);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  margin-top: 20px;
+}
+.stat-item {
+  background: var(--surface);
+  padding: 28px 20px;
+  text-align: center;
+}
+.stat-number {
+  font-size: clamp(18px, 2.6vw, 26px);
+  font-weight: 900;
+  letter-spacing: -0.3px;
+  color: var(--text);
+  line-height: 1.2;
+  margin-bottom: 8px;
+}
+.stat-desc {
+  font-size: 11px;
+  color: var(--text-muted);
+  line-height: 1.6;
+}
+.policy-text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--accent);
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  margin-top: 16px;
+}
+.policy-text-link:hover { text-decoration: underline; }
+.policy-text-link svg { flex-shrink: 0; }
+
 /* ===== RESPONSIVE ===== */
 @media (max-width: 640px) {
   .hero-inner { padding: 40px 20px 36px; }
   main { padding: 40px 20px 60px; }
-  .policy-divider { margin: 40px 0; }
-  .policy-section { margin-bottom: 40px; }
-  .intro { margin-bottom: 40px; padding-bottom: 32px; }
-  .content-type-grid { grid-template-columns: 1fr; }
-  .policy-links { flex-direction: column; align-items: center; }
-  .policy-link { width: 100%; justify-content: center; }
+  .contact-card { padding: 24px 20px; }
+  .about-divider { margin: 40px 0; }
+  .about-section { margin-bottom: 40px; }
+  .stats-grid { grid-template-columns: 1fr; }
 }
 </style>
 <!-- Google tag (gtag.js) -->
@@ -352,166 +400,367 @@ footer a:hover { text-decoration: underline; }
   gtag('js', new Date());
   gtag('config', 'G-4GY84BFJ0J');
 </script>
+<style>
+/* ===== 2026-12-21 About 改修（ヒーロー・数値パネル・コンテンツ4ハブ・姉妹サイト・共通フッター） ===== */
+:root { --sec-feature: #E2E8ED; --sec-annual: #F0EADA; --sec-pickup: #E7E3EE; --sec-archive: #E4E1DC; }
+/* ヒーロー：左に ABOUT・ロゴ・キャッチ、右に TOP の映画館イラスト（観客とスクリーン）を黒のグラデーションでつなぐ */
+.about-hero { position: relative; background: #0c0c10; overflow: hidden; }
+.about-hero-img { position: absolute; top: 0; right: 0; width: 62%; height: 100%; object-fit: cover; object-position: center 40%; }
+.about-hero-shade { position: absolute; top: 0; right: 0; width: 62%; height: 100%; background: linear-gradient(90deg, #0c0c10 0%, rgba(12,12,16,.82) 18%, rgba(12,12,16,.25) 55%, rgba(12,12,16,0) 100%); }
+.about-hero-in { position: relative; z-index: 1; box-sizing: border-box; max-width: 1100px; margin: 0 auto; padding: 30px 24px 56px; min-height: 300px; display: flex; flex-direction: column; }
+.about-hero-in > * { max-width: 44%; }
+.about-hero .hero-nav { margin-bottom: 0; }
+.about-hero-body { margin-top: auto; padding-top: 34px; }
+.about-hero-label { display: inline-block; background: var(--accent); color: #fff; font-size: 10px; font-weight: 800; letter-spacing: 2.5px; padding: 4px 11px; border-radius: 3px; margin-bottom: 18px; }
+.about-hero-logo { display: block; margin: 0; }
+.about-hero-logo img { display: block; width: min(340px, 100%); height: auto; }
+.about-hero-catch { margin-top: 14px; color: #fff; font-size: clamp(17px, 1.9vw, 22px); font-weight: 600; letter-spacing: .06em; }
+@media (max-width: 760px) {
+  .about-hero-img { position: relative; display: block; width: 100%; height: auto; aspect-ratio: 16 / 7; }
+  .about-hero-shade { top: auto; bottom: 0; width: 100%; height: 0; }
+  .about-hero-in { min-height: 0; padding: 18px 20px 30px; }
+  .about-hero-in > * { max-width: none; }
+  .about-hero .hero-nav { margin-bottom: 14px; }
+  .about-hero-body { padding-top: 0; }
+  .about-hero-label { margin-bottom: 12px; }
+  .about-hero-logo img { width: min(280px, 100%); }
+}
+/* 見出し：特集・ガイド一覧など下層一覧のセクション見出しとそろえる */
+.section-label { font-size: 10px; }
+.section-heading { font-size: clamp(27px, 3.4vw, 35px); line-height: 1.3; margin-bottom: 18px; }
+h1.section-heading { margin-bottom: 18px; }
+.about-more { display: inline-flex; align-items: center; gap: 5px; color: var(--accent); font-size: 13px; font-weight: 700; text-decoration: none; margin-top: 16px; }
+.about-more:hover { text-decoration: underline; }
+/* 視聴記録の数値パネル */
+.stat-number { font-size: clamp(26px, 3.4vw, 34px); }
+.stat-desc { font-size: 12px; color: #4b5563; }
+.stat-sub { display: block; font-size: 11px; color: var(--text-muted); margin-top: 2px; }
+@media (max-width: 640px) {
+  .stats-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .stat-item { padding: 18px 6px; }
+  .stat-number { font-size: 20px; }
+  .stat-desc { font-size: 11px; }
+}
+.stats-note { margin-top: 12px; font-size: 12px; color: #4b5563; line-height: 1.8; }
+/* コンテンツ4ハブ（TOP のセクションカラー） */
+.hub-cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-top: 20px; }
+.hub-card { display: flex; flex-direction: column; border-radius: 6px; padding: 22px 22px 20px; text-decoration: none; color: var(--text); border: 1px solid rgba(0,0,0,.05); transition: transform .15s, box-shadow .15s; }
+.hub-card:hover { transform: translateY(-2px); box-shadow: var(--shadow); }
+.hub-card--feature { background: var(--sec-feature); }
+.hub-card--annual { background: var(--sec-annual); }
+.hub-card--titles { background: var(--sec-pickup); }
+.hub-card--archive { background: var(--sec-archive); }
+.hub-card-label { font-size: 10px; font-weight: 800; letter-spacing: 2px; color: #4b5563; }
+.hub-card-title { font-size: 18px; font-weight: 900; margin-top: 4px; }
+.hub-card-desc { font-size: 13px; color: #374151; line-height: 1.8; margin-top: 8px; }
+.hub-card-more { margin-top: auto; padding-top: 12px; font-size: 13px; font-weight: 700; color: var(--accent); }
+@media (max-width: 640px) { .hub-cards { grid-template-columns: 1fr; } }
+/* 姉妹サイト FICTION RADAR */
+.sister-card { display: grid; grid-template-columns: 300px minmax(0, 1fr); background: #f6efe3; border-radius: 6px; overflow: hidden; margin-top: 20px; border: 1px solid rgba(0,0,0,.05); }
+.sister-card img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.sister-card-body { padding: 26px 28px; }
+.sister-card-name { font-size: 22px; font-weight: 900; letter-spacing: .04em; }
+.sister-card-catch { font-size: 14px; font-weight: 700; color: #4b5563; margin-top: 4px; }
+.sister-card-body p.sister-text { font-size: 14px; color: #374151; line-height: 1.9; margin-top: 12px; }
+.sister-card-cta { display: inline-block; margin-top: 16px; font-size: 13px; font-weight: 700; color: var(--accent); background: var(--surface); border: 1.5px solid var(--accent); padding: 9px 24px; border-radius: 22px; text-decoration: none; box-shadow: 0 2px 8px rgba(230,57,70,0.14); }
+.sister-card-cta:hover { background: var(--accent); color: #fff; }
+@media (max-width: 640px) { .sister-card { grid-template-columns: 1fr; } .sister-card img { aspect-ratio: 4 / 3; height: auto; } .sister-card-body { padding: 22px 20px; } }
+.disclaimer-box p + p { margin-top: 10px; }
+.disclaimer-box { color: #4b5563; }
+/* 共通フッター（TOP と同じ） */
+footer { text-align: center; padding: 28px 24px; color: var(--text-muted); font-size: 12px; border-top: 1px solid var(--border); line-height: 2; }
+.footer-nav { margin-bottom: 14px; }
+.footer-about-link { display: inline-block; font-size: 13px; font-weight: 700; color: var(--accent) !important; background: var(--surface); border: 1.5px solid var(--accent); padding: 9px 28px; border-radius: 22px; box-shadow: 0 2px 8px rgba(230,57,70,0.14); text-decoration: none !important; letter-spacing: 0.3px; }
+.footer-about-link:hover { background: var(--accent) !important; color: #fff !important; }
+.footer-site-nav { font-size: 13px; margin-bottom: 6px; }
+.footer-site-nav a { color: var(--text) !important; font-weight: 700; white-space: nowrap; }
+.footer-site-nav a:hover { color: var(--accent) !important; }
+.footer-archive-nav { font-size: 12px; margin-bottom: 14px; }
+.footer-archive-nav a { color: var(--text-muted) !important; font-weight: 600; }
+.footer-archive-nav a:hover { color: var(--accent) !important; }
+</style>
+<style>
+/* ===== 2026-12-21 編集・レビュー方針ページ ===== */
+.policy-hero .about-hero-in { min-height: 200px; padding-top: 24px; padding-bottom: 32px; }
+.policy-hero .about-hero-body { padding-top: 22px; }
+.policy-hero .about-hero-img { width: 52%; object-position: center 55%; }
+.policy-hero .about-hero-shade { width: 52%; }
+.policy-hero .about-hero-in > * { max-width: 48%; }
+.policy-hero-h1 { color: #fff; font-size: clamp(30px, 3.6vw, 40px); font-weight: 900; line-height: 1.25; letter-spacing: .02em; margin: 0; }
+.policy-hero-lead { color: rgba(255,255,255,.82); font-size: 14px; line-height: 1.8; margin-top: 12px; }
+@media (max-width: 760px) {
+  .policy-hero .about-hero-img { width: 100%; aspect-ratio: 16 / 6; }
+  .policy-hero .about-hero-in > * { max-width: none; }
+  .policy-hero .about-hero-in { min-height: 0; padding-bottom: 28px; }
+}
+.policy-intro { font-size: 15px; line-height: 2; color: var(--text); }
+/* コンテンツ3種類 */
+.type-cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-top: 20px; }
+.type-card { display: flex; flex-direction: column; border-radius: 6px; padding: 22px 20px 20px; border: 1px solid rgba(0,0,0,.05); }
+.type-card--feature { background: var(--sec-feature); }
+.type-card--news { background: #E3ECF5; }
+.type-card--review { background: var(--sec-pickup); }
+.type-card-title { font-size: 16px; font-weight: 900; line-height: 1.5; }
+.type-card-desc { font-size: 13px; color: #374151; line-height: 1.85; margin-top: 10px; }
+.type-card .about-more { margin-top: auto; padding-top: 14px; }
+@media (max-width: 760px) { .type-cards { grid-template-columns: 1fr; } }
+/* 評価の4基準 */
+.criteria { list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin: 18px 0; padding: 0; counter-reset: cr; }
+.criteria li { counter-increment: cr; background: var(--surface); border: 1px solid var(--border); border-radius: 6px; padding: 14px 16px 14px 48px; position: relative; font-size: 14px; font-weight: 700; line-height: 1.6; }
+.criteria li::before { content: counter(cr); position: absolute; left: 16px; top: 50%; transform: translateY(-50%); width: 22px; height: 22px; border-radius: 50%; background: var(--accent); color: #fff; font-size: 12px; font-weight: 800; display: flex; align-items: center; justify-content: center; }
+@media (max-width: 560px) { .criteria { grid-template-columns: 1fr; } }
+/* 年間特集と年間BEST */
+.vs-cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-top: 20px; }
+.vs-card { display: flex; flex-direction: column; border-radius: 6px; padding: 22px 22px 20px; border: 1px solid rgba(0,0,0,.05); }
+.vs-card--annual { background: var(--sec-annual); }
+.vs-card--best { background: var(--sec-archive); }
+.vs-card-label { font-size: 10px; font-weight: 800; letter-spacing: 2px; color: #4b5563; }
+.vs-card-title { font-size: 17px; font-weight: 900; margin-top: 4px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.vs-card p { font-size: 13px; color: #374151; line-height: 1.85; margin-top: 10px; }
+.vs-card .about-more { margin-top: auto; padding-top: 14px; }
+@media (max-width: 760px) { .vs-cards { grid-template-columns: 1fr; } }
+.best-badge { display: inline-flex; align-items: center; background: #d4af37; color: #fff; font-size: 10px; font-weight: 900; letter-spacing: 2px; text-transform: uppercase; padding: 3px 10px; border-radius: 3px; vertical-align: middle; margin: 0 2px; line-height: 1.4; }
+/* 最下部の導線 */
+.policy-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 48px; }
+.policy-btn { display: inline-flex; align-items: center; gap: 6px; font-size: 14px; font-weight: 700; padding: 12px 26px; border-radius: 26px; text-decoration: none; color: var(--accent); background: var(--surface); border: 1.5px solid var(--accent); box-shadow: 0 2px 8px rgba(230,57,70,0.14); }
+.policy-btn:hover { background: var(--accent); color: #fff; }
+.policy-btn--primary { background: var(--accent); color: #fff; }
+.policy-btn--primary:hover { background: var(--accent-dark); border-color: var(--accent-dark); }
+.policy-updated { text-align: center; font-size: 12px; color: var(--text-muted); margin-top: 28px; }
+@media (max-width: 560px) { .policy-links { flex-direction: column; align-items: stretch; } .policy-btn { justify-content: center; } }
+</style>
+<!-- GNAV-CSS:START -->
+<style>
+/* GNAV（共通ヘッダー。site_nav.py が生成） */
+.gnav{background:#0c0c10;color:#fff;border-bottom:1px solid rgba(255,255,255,.08);position:relative;z-index:60}
+.gnav-in{box-sizing:border-box;max-width:1280px;margin:0 auto;padding:0 32px;min-height:56px;display:flex;align-items:center;justify-content:space-between;gap:8px 28px;flex-wrap:wrap}
+.gnav-brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:"Avenir Next","Helvetica Neue",Helvetica,Arial,sans-serif;font-weight:700;letter-spacing:.16em;font-size:15px;line-height:1;color:#fff}
+.gnav-brand{flex:none}
+.gnav-brand img{display:block;height:24px;width:auto}
+.gnav-nav{display:flex;flex-wrap:wrap;gap:0 24px;margin:0;padding:0}
+.gnav-nav a{font-family:-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",Meiryo,sans-serif;font-size:13px;font-weight:600;letter-spacing:.04em;line-height:1.5;color:rgba(255,255,255,.78);text-decoration:none;padding:6px 0;white-space:nowrap}
+.gnav-nav a:hover,.gnav-nav a[aria-current]{color:#fff}
+.gnav-nav a[aria-current]{box-shadow:inset 0 -2px 0 #e63946}
+.gnav a:focus-visible{outline:2px solid #fff;outline-offset:3px;border-radius:2px}
+.back-nav a.gnav-back{margin:0 10px 10px 0}
+.gnav-menu{display:none}
+/* 共通フッター（site_nav.footer_html。背景色は各ページのまま） */
+footer.site-footer{text-align:center;padding:64px 24px 30px;font-size:12px;line-height:2;color:var(--text-muted,#6b7280);border-top:1px solid var(--border,#e2e6ea);--about-w:180px}
+footer.site-footer a{margin:0;text-decoration:none}
+.site-footer .foot-logo{margin:0 0 30px;line-height:0}
+.site-footer .foot-logo a{display:inline-block}
+.site-footer .foot-logo img{display:block;width:180px;height:auto}
+.site-footer .footer-site-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:2px 22px;margin:0 0 10px;font-size:13px}
+.site-footer .footer-site-nav a{display:inline-flex;align-items:center;min-height:32px;color:var(--text,#1a1d23);font-weight:700;white-space:nowrap}
+.site-footer .foot-sub{display:flex;flex-wrap:wrap;justify-content:center;gap:0 18px;margin:0 0 12px;font-size:12px}
+.site-footer .foot-sub a{display:inline-flex;align-items:center;min-height:32px;color:var(--text-muted,#6b7280);font-weight:600;white-space:nowrap}
+.site-footer .footer-site-nav a:hover,.site-footer .foot-sub a:hover{color:var(--accent,#e63946);text-decoration:none}
+.site-footer .foot-note{margin:0}
+.site-footer .foot-note a{color:inherit;text-decoration:underline}
+.site-footer .foot-copy{margin:16px 0 0;font-size:11px;letter-spacing:.04em}
+@media (max-width:640px){footer.site-footer{padding:48px 20px 26px;--about-w:150px}.site-footer .foot-logo{margin-bottom:24px}.site-footer .foot-logo img{width:150px}.site-footer .footer-site-nav{gap:0 18px}}
+@media (max-width:760px){
+  .gnav-in{display:block;padding:10px 20px 6px;min-height:0}
+  .gnav-brand{padding:6px 0 4px}
+  .gnav-brand img{height:21px}
+  .gnav-nav{gap:0 20px}
+  .gnav-nav a{font-size:14px;padding:7px 0}
+  /* SP：左にロゴ・右に MENU の1段ヘッダー（52px）。ナビは MENU で開閉（初期は閉）。JS が動かないときは従来どおりナビを表示 */
+  .gnav.is-js .gnav-in{display:flex;flex-wrap:nowrap;align-items:center;justify-content:space-between;padding:0 12px 0 16px;min-height:52px}
+  .gnav.is-js .gnav-brand{padding:0}
+  .gnav.is-js .gnav-menu{display:inline-flex;align-items:center;gap:8px;height:40px;min-width:44px;padding:0 12px;background:transparent;color:#fff;border:1px solid rgba(255,255,255,.32);border-radius:4px;font:700 11px/1 "Avenir Next","Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:.16em;cursor:pointer}
+  .gnav-menu-icon{position:relative;display:block;width:16px;height:10px;border-top:2px solid currentColor;border-bottom:2px solid currentColor;box-sizing:border-box}
+  .gnav-menu-icon::after{content:"";position:absolute;left:0;right:0;top:2px;border-top:2px solid currentColor}
+  .gnav.is-open .gnav-menu-icon{border-color:transparent}
+  .gnav.is-open .gnav-menu-icon::after{top:2px;transform:rotate(45deg)}
+  .gnav.is-open .gnav-menu-icon::before{content:"";position:absolute;left:0;right:0;top:2px;border-top:2px solid currentColor;transform:rotate(-45deg)}
+  .gnav-menu:focus-visible{outline:2px solid #fff;outline-offset:2px}
+  .gnav.is-js .gnav-nav{display:none}
+  .gnav.is-js.is-open .gnav-nav{display:flex;flex-direction:column;position:absolute;top:100%;left:0;right:0;background:#0c0c10;padding:4px 16px 12px;border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 10px 24px rgba(0,0,0,.35)}
+  .gnav.is-js.is-open .gnav-nav a{display:flex;align-items:center;min-height:48px;padding:0 4px;font-size:15px;border-top:1px solid rgba(255,255,255,.08)}
+  .gnav.is-js.is-open .gnav-nav a:first-child{border-top:0}
+  .gnav.is-js.is-open .gnav-nav a[aria-current]{box-shadow:inset 3px 0 0 #e63946;padding-left:12px}
+}
+</style>
+<!-- GNAV-CSS:END -->
 </head>
 <body>
 
-<!-- ===== HERO ===== -->
-<header class="hero">
-  <div class="hero-inner">
+<!-- GNAV:START（共通ヘッダー。site_nav.py が生成。手で直さない） -->
+<header class="gnav">
+  <div class="gnav-in">
+    <a class="gnav-brand" href="index.html"><img src="images/logo-drama-radar-white.webp" width="480" height="75" alt="DRAMA RADAR トップ"></a>
+    <button class="gnav-menu" type="button" aria-expanded="false" aria-controls="gnav-nav"><span class="gnav-menu-icon" aria-hidden="true"></span><span class="gnav-menu-text">MENU</span></button>
+    <nav class="gnav-nav" id="gnav-nav" aria-label="サイトメニュー"><a href="features.html">特集・ガイド</a><a href="features.html#annual">年間特集</a><a href="titles/">作品一覧</a><a href="archive/">視聴アーカイブ</a><a href="about.html">About</a></nav>
+  </div>
+  <script>(function(){var h=document.currentScript.parentNode,b=h.querySelector('.gnav-menu'),t=b.querySelector('.gnav-menu-text');h.classList.add('is-js');
+function set(o){h.classList.toggle('is-open',o);b.setAttribute('aria-expanded',o?'true':'false');t.textContent=o?'CLOSE':'MENU';}
+b.addEventListener('click',function(){set(b.getAttribute('aria-expanded')!=='true');});
+h.querySelector('.gnav-nav').addEventListener('click',function(e){if(e.target.closest('a'))set(false);});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&h.classList.contains('is-open')){set(false);b.focus();}});
+document.addEventListener('click',function(e){if(h.classList.contains('is-open')&&!h.contains(e.target))set(false);});
+window.matchMedia('(min-width:761px)').addEventListener('change',function(m){if(m.matches)set(false);});})();</script>
+</header>
+<!-- GNAV:END -->
 
-    <!-- パンくず -->
+<!-- ===== HERO ===== -->
+<header class="about-hero policy-hero">
+  <img class="about-hero-img" src="images/hero-policy-band.webp" width="1000" height="514" alt="" fetchpriority="high" decoding="async">
+  <div class="about-hero-shade" aria-hidden="true"></div>
+  <div class="about-hero-in">
     <nav class="hero-nav" aria-label="パンくず">
       <a href="index.html">
-        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <polyline points="15 18 9 12 15 6"/>
-        </svg>
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
         DRAMA RADAR トップ
       </a>
     </nav>
-
-    <!-- ブランドロゴ -->
-    <div class="hero-brand">
-      <span class="hero-brand-bar"></span>
-      <span class="hero-brand-name">DRAMA RADAR</span>
+    <div class="about-hero-body">
+      <span class="about-hero-label">EDITORIAL POLICY</span>
+      <h1 class="policy-hero-h1">編集・レビュー方針</h1>
+      <p class="policy-hero-lead">DRAMA RADARの作品選定、レビュー、評価情報の取り扱いについて。</p>
     </div>
-
-    <!-- ページラベル・タイトル -->
-    <div class="hero-page-label">REVIEW POLICY</div>
-    <h1 class="hero-title">レビュー方針・評価について</h1>
-
   </div>
 </header>
 
 <!-- ===== MAIN ===== -->
 <main>
 
-  <!-- 導入文 -->
-  <div class="intro">
-    <p>このサイトは、2017年から続く個人の視聴記録をもとに、海外ドラマ・映画・ドキュメンタリーのレビューや、気になる話題作・新作情報を紹介しています。</p>
-    <p>話題作を追いながら、「最後まで観て良かった作品」「印象に残った作品」「人にすすめたいと思った作品」を記録していくことを大切にしています。</p>
-    <p>このページでは、DRAMA RADARのレビューや評価の考え方を簡単にまとめています。</p>
-  </div>
-
-  <!-- 1. 掲載コンテンツ -->
-  <section class="policy-section" aria-labelledby="policy-contents">
-    <span class="section-label">Contents</span>
-    <h2 class="section-heading" id="policy-contents">掲載しているコンテンツについて</h2>
-    <div class="section-body">
-      <p>DRAMA RADARでは、性格の異なる2種類のコンテンツを掲載しています。</p>
-    </div>
-    <div class="content-type-grid">
-      <div class="content-type-block">
-        <span class="content-type-tag news">話題作・新作情報</span>
-        <p>配信開始・新作情報・予告編公開など、ニュース性・速報性のある記事です。「今週の注目作品」もこちらに含まれます。視聴前の作品を取り上げることがあります。</p>
-      </div>
-      <div class="content-type-block">
-        <span class="content-type-tag review">レビュー・アーカイブ</span>
-        <p>個別レビュー・年間ベスト・視聴アーカイブ・BEST作品は、管理人が実際に最後まで視聴した作品のみを掲載しています。視聴途中の作品や、情報のみをまとめたものはレビューとして掲載しません。</p>
-      </div>
-    </div>
-    <p class="content-type-note">この2つは性格が異なるため、混同しないよう区別して掲載しています。</p>
+  <section class="about-section" aria-label="はじめに">
+    <p class="policy-intro">DRAMA RADARでは、海外ドラマの新作・話題作から名作までを、さまざまな視点から紹介しています。読者が次に観たい作品を選ぶための情報を届けることを大切にし、調査に基づく特集と、視聴体験に基づくレビューを区別しています。</p>
   </section>
 
-  <hr class="policy-divider">
+  <hr class="about-divider">
 
-  <!-- 2. 評価 -->
-  <section class="policy-section" aria-labelledby="policy-evaluation">
-    <span class="section-label">Evaluation</span>
-    <h2 class="section-heading" id="policy-evaluation">評価は個人の感想です</h2>
-    <div class="section-body">
-      <p>評価はすべて管理人個人の視聴体験をもとにしています。</p>
-      <p>Rotten TomatoesやIMDbなどを参考にすることはありますが、最終的な評価は自分が観て感じたことが基準です。特に重視しているのは、以下の4点です。</p>
+  <section class="about-section" aria-labelledby="pol-contents">
+    <span class="section-label">CONTENTS</span>
+    <h2 class="section-heading" id="pol-contents">掲載するコンテンツ</h2>
+    <div class="type-cards">
+      <div class="type-card type-card--feature">
+        <h3 class="type-card-title">特集・ガイド／年間特集</h3>
+        <p class="type-card-desc">ジャンル別・配信サービス別のガイドや年間特集では、国内配信情報、作品の特色、海外メディアの評価、批評家・視聴者の支持率、受賞歴、話題性などを参考に編集し、作品を紹介します。視聴前の作品も含まれます。</p>
+        <a href="features.html" class="about-more">特集・ガイドを見る <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg></a>
+      </div>
+      <div class="type-card type-card--news">
+        <h3 class="type-card-title">新作・注目作品紹介</h3>
+        <p class="type-card-desc">国内配信の新作や新シーズン、今改めて注目したい作品を紹介します。配信前・視聴前の作品を取り上げる場合もあります。</p>
+        <a href="titles/" class="about-more">作品一覧を見る <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg></a>
+      </div>
+      <div class="type-card type-card--review">
+        <h3 class="type-card-title">レビュー／視聴アーカイブ</h3>
+        <p class="type-card-desc">レビューおよび視聴体験に基づく年間BESTは、実際に最後まで視聴した作品を対象とします。視聴途中の作品や調査のみで紹介した作品を、視聴済みレビューとして扱うことはありません。</p>
+        <a href="archive/" class="about-more">視聴アーカイブを見る <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg></a>
+      </div>
     </div>
-    <ul class="policy-list" role="list">
+  </section>
+
+  <hr class="about-divider">
+
+  <section class="about-section" aria-labelledby="pol-selection">
+    <span class="section-label">SELECTION</span>
+    <h2 class="section-heading" id="pol-selection">作品の選定方針</h2>
+    <div class="section-body">
+      <p>作品の選定では、国内での視聴可能性、批評家・視聴者の評価、受賞歴、話題性などを参考にしています。</p>
+      <p>ただし、評価の数字や話題性だけで選ぶのではなく、物語の魅力、作品のテーマ、独自の世界観、ジャンルの特色などにも目を向けます。幅広い視点から作品の魅力を伝え、読者が自分の好みに合った作品を見つけられることを重視しています。</p>
+    </div>
+  </section>
+
+  <hr class="about-divider">
+
+  <section class="about-section" aria-labelledby="pol-review">
+    <span class="section-label">REVIEW</span>
+    <h2 class="section-heading" id="pol-review">レビューの評価基準</h2>
+    <div class="section-body">
+      <p>実際に視聴した作品のレビューでは、次の4点を重視しています。</p>
+    </div>
+    <ul class="criteria">
       <li>最後まで引き込まれたか</li>
       <li>観終わった後に印象が残ったか</li>
       <li>人にすすめたいと思ったか</li>
       <li>もう一度観たいと思ったか</li>
     </ul>
     <div class="section-body">
-      <p>どれだけ評価が高い作品でも、自分が最後まで引き込まれなければ高評価にはしません。逆に、話題にならなかった作品でも、観て良かったと思えれば積極的に紹介します。</p>
+      <p>これらはDRAMA RADARのレビューにおける評価の軸です。外部のスコアと独自のレビュー評価は区別して扱い、数字の高低だけで作品の価値を決めることはしません。</p>
     </div>
   </section>
 
-  <hr class="policy-divider">
+  <hr class="about-divider">
 
-  <!-- 3. BEST -->
-  <section class="policy-section" aria-labelledby="policy-best">
-    <span class="section-label">Best</span>
-    <h2 class="section-heading" id="policy-best">BESTについて</h2>
+  <section class="about-section" aria-labelledby="pol-best">
+    <span class="section-label">ANNUAL &amp; BEST</span>
+    <h2 class="section-heading" id="pol-best">年間特集と年間BEST</h2>
+    <div class="vs-cards">
+      <div class="vs-card vs-card--annual">
+        <span class="vs-card-label">ANNUAL</span>
+        <h3 class="vs-card-title">年間特集</h3>
+        <p>海外メディアや批評家・視聴者の評価、受賞歴、話題性、国内配信情報などを参考に、その年に注目された海外ドラマを編集・紹介するガイドです。実視聴作品に限定したランキングではありません。</p>
+        <a href="features.html#annual" class="about-more">年間特集を見る <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg></a>
+      </div>
+      <div class="vs-card vs-card--best">
+        <span class="vs-card-label">ARCHIVE</span>
+        <h3 class="vs-card-title">視聴アーカイブの年間BEST <span class="best-badge">BEST</span></h3>
+        <p>視聴記録のうち、その年に観て特に印象に残った作品に付けているマークです。BESTは点数や順位ではなく、視聴体験をもとにおすすめしたい作品を示しています。</p>
+        <p>アーカイブには視聴記録としての作品も掲載しています。BESTマークがないことは、作品の評価が低いことを意味するものではありません。</p>
+        <a href="archive/" class="about-more">視聴アーカイブ・年間BESTを見る <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <hr class="about-divider">
+
+  <section class="about-section" aria-labelledby="pol-info">
+    <span class="section-label">INFORMATION</span>
+    <h2 class="section-heading" id="pol-info">評価・作品情報の取り扱い</h2>
     <div class="section-body">
-      <p>その年に観た作品の中でも、特に印象に残ったものに <span class="best-badge">BEST</span> をつけています。</p>
-      <p>BESTは点数でも順位でもありません。「その年を代表する作品」「もう一度観たいと思えた作品」という意味合いで、年にごく少数だけつけています。BESTがついた作品は、年間ベスト記事でまとめて紹介しています。</p>
+      <p>作品の評価情報を紹介する際は、Rotten TomatoesやIMDbなどの外部評価、文学・映像等の各賞の受賞・ノミネート情報、配信サービスや作品の公式発表などを参照します。</p>
+      <p>批評家支持率と視聴者支持率、外部評価とDRAMA RADARの独自レビュー評価は、それぞれ性格の異なる情報として区別します。情報源によって評価や集計方法は異なり、数値は更新される場合があります。</p>
+      <p>作品情報、配信状況、評価情報は掲載・確認時点のものです。最新の配信状況や視聴条件については、各配信サービスや公式サイトをご確認ください。</p>
     </div>
   </section>
 
-  <hr class="policy-divider">
+  <hr class="about-divider">
 
-  <!-- 4. ネタバレ -->
-  <section class="policy-section" aria-labelledby="policy-spoiler">
-    <span class="section-label">Spoiler</span>
-    <h2 class="section-heading" id="policy-spoiler">ネタバレについて</h2>
+  <section class="about-section" aria-labelledby="pol-spoiler">
+    <span class="section-label">SPOILER</span>
+    <h2 class="section-heading" id="pol-spoiler">ネタバレへの配慮</h2>
     <div class="section-body">
-      <p>基本的には、未視聴の方でも読める範囲でレビューを書いています。結末や重要な展開に触れる場合は、記事の冒頭でネタバレがあることをお伝えします。</p>
+      <p>作品紹介やレビューでは、未視聴の方も作品選びの参考にできるよう、重要な展開や結末を不用意に明かさないことを基本としています。</p>
+      <p>内容に踏み込んだ解説などでネタバレが含まれる場合は、読者が判断できるよう明示します。</p>
     </div>
   </section>
 
-  <hr class="policy-divider">
+  <hr class="about-divider">
 
-  <!-- 5. 配信情報 -->
-  <section class="policy-section" aria-labelledby="policy-streaming">
-    <span class="section-label">Streaming</span>
-    <h2 class="section-heading" id="policy-streaming">配信情報について</h2>
+  <section class="about-section" aria-labelledby="pol-archive">
+    <span class="section-label">ARCHIVE</span>
+    <h2 class="section-heading" id="pol-archive">視聴アーカイブについて</h2>
     <div class="section-body">
-      <p>配信サービスや配信状況は変更されることがあります。記事公開時点の情報を掲載しており、気づいた時点で更新するようにしていますが、最新の状況は各サービスのページでご確認ください。</p>
+      <p>2017年からの視聴記録のうち、現在は2017〜2022年の計1,136件を年別アーカイブとして公開しています。</p>
+      <p>海外ドラマを中心に、映画・ドキュメンタリーなどを含む視聴体験の蓄積を、作品選びの参考となる情報として紹介しています。年別記録は作品の公開年ではなく、実際に視聴した年で分類しています。</p>
     </div>
+    <a href="archive/" class="about-more">視聴アーカイブを見る <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg></a>
   </section>
 
-  <hr class="policy-divider">
-
-  <!-- 6. 視聴記録 -->
-  <section class="policy-section" aria-labelledby="policy-archive">
-    <span class="section-label">Archive</span>
-    <h2 class="section-heading" id="policy-archive">視聴記録の公開について</h2>
-    <div class="section-body">
-      <p>DRAMA RADARでは、2017年から続く視聴記録を年別アーカイブとして順次公開しています。</p>
-      <p>アーカイブにはその年に観た作品をすべて記載しています。<span class="best-badge">BEST</span> のついた作品はそのまま年間ベスト記事につながりますが、バッジのついていない作品は「視聴した記録」として載せているだけで、良い・悪いという評価を示すものではありません。</p>
-      <p>「どんな作品を観て、その中から何をおすすめしているのか」が分かるサイトを目指しています。</p>
-    </div>
-  </section>
-
-  <!-- 締め文 -->
-  <div class="policy-closing" role="note">
-    記事はすべて管理人個人の感想と記録です。同じ作品でも受け取り方は人それぞれなので、次に観るものを選ぶときの参考にしてもらえると嬉しいです。
-  </div>
-
-  <!-- 最終更新日 -->
-  <p style="text-align:center; font-size:12px; color:var(--text-muted); margin-top:20px;">最終更新：2026年7月</p>
-
-  <!-- ページ下部リンク -->
-  <div class="policy-links">
-    <a href="archive/2022.html" class="policy-link primary">
-      2022年の視聴記録を見る
-      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-        <polyline points="9 18 15 12 9 6"/>
-      </svg>
-    </a>
-    <a href="about.html" class="policy-link secondary">
-      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-        <circle cx="12" cy="8" r="4"/>
-        <path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/>
-      </svg>
-      管理人について
-    </a>
-  </div>
+  <nav class="policy-links" aria-label="関連ページ">
+    <a href="about.html" class="policy-btn policy-btn--primary">DRAMA RADARについて →</a>
+    <a href="features.html" class="policy-btn">特集・ガイドを見る →</a>
+    <a href="archive/" class="policy-btn">視聴アーカイブを見る →</a>
+  </nav>
+  <p class="policy-updated">最終更新：2026年12月21日</p>
 
 </main>
 
-<!-- ===== FOOTER ===== -->
-<footer>
-  <a href="index.html">DRAMA RADAR</a><br>
-  <a href="about.html">管理人について</a> · <a href="review-policy.html">レビュー方針</a>
+<!-- FOOTER:START（build_site.py が生成。手で直さない） -->
+<footer class="site-footer">
+  <p class="foot-logo"><a href="index.html"><img src="images/logo-drama-radar.webp" width="480" height="75" alt="DRAMA RADAR" loading="lazy" decoding="async"></a></p>
+  <nav class="footer-site-nav" aria-label="フッターメニュー">
+    <a href="features.html">特集・ガイド</a><a href="features.html#annual">年間特集</a><a href="titles/">作品一覧</a><a href="archive/">視聴アーカイブ</a><a href="archive/2022.html#best">年間BEST</a>
+  </nav>
+  <nav class="foot-sub" aria-label="フッター補助メニュー">
+    <a href="about.html">About / Contact</a><a href="review-policy.html">編集・レビュー方針</a><a href="https://x.com/dramaradar_jp" target="_blank" rel="noopener noreferrer">公式X（@dramaradar_jp）</a><a href="https://raftuff.github.io/fiction-radar/" target="_blank" rel="noopener noreferrer">FICTION RADAR（姉妹サイト）</a>
+  </nav>
+  <p class="foot-copy"><small>&copy; 2026 DRAMA RADAR</small></p>
 </footer>
+<!-- FOOTER:END -->
 
 </body>
 </html>

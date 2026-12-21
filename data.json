@@ -1,5 +1,5 @@
 {
-  "updated": "2026年11月17日",
+  "updated": "2026年12月21日",
   "shows": [
     {
       "slug": "12-12-12",
@@ -78,18 +78,17 @@
         "ホラー",
         "ミステリー"
       ],
-      "releaseLabel": "2026年11月20日配信開始予定",
+      "releaseLabel": "2026年11月20日配信開始",
       "description": "一度入ると抜け出せず、夜になると化け物が現れる森の中の小さな町。閉じ込められた住民たちの生き残りを描くサバイバル・ホラーのシーズン4。U-NEXT独占配信。町の謎がどこまで明かされるのか注目しています。",
       "imageUrl": "./images/guides/from-s4.webp",
       "imageAlt": "フロム -閉ざされた街- シーズン4の作品画像",
       "link": {
-        "url": "https://www.unext.co.jp/ja/press-room/2026-11-unext-lineup",
-        "type": "external",
-        "label": "U-NEXTの配信情報を見る"
+        "url": "https://video.unext.jp/title/SID0319150",
+        "type": "external"
       },
       "streaming": {
         "service": "U-NEXT",
-        "url": null,
+        "url": "https://video.unext.jp/title/SID0319150",
         "since": "2026年11月20日",
         "class": "unext"
       },

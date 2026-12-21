@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>DRAMA RADAR｜海外ドラマの話題作・レビュー・視聴記録</title>
-<meta name="description" content="DRAMA RADARは、海外ドラマを中心に話題の新作情報、実際に視聴した作品のレビュー、2017年から続く視聴記録や年間BESTを紹介する個人サイトです。">
+<title>DRAMA RADAR｜海外ドラマおすすめ・新作・名作ガイド</title>
+<meta name="description" content="海外ドラマの新作・話題作から歴代の名作まで。ジャンル別・配信サービス別・年間特集に加え、1,000件を超えるドラマ・映画などの視聴記録を掲載する海外ドラマ専門メディア。">
 <link rel="canonical" href="https://raftuff.github.io/drama-radar/">
 <meta name="theme-color" content="#e63946">
 <!-- Favicon / App Icon -->
@@ -16,15 +16,15 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://raftuff.github.io/drama-radar/">
 <meta property="og:site_name" content="DRAMA RADAR">
-<meta property="og:title" content="DRAMA RADAR｜海外ドラマの話題作・レビュー・視聴記録">
-<meta property="og:description" content="海外ドラマの話題作・新作情報、管理人の視聴記録・レビュー・年間BESTを紹介する個人サイト。2017年から続く視聴記録アーカイブも公開中。">
+<meta property="og:title" content="DRAMA RADAR｜海外ドラマおすすめ・新作・名作ガイド">
+<meta property="og:description" content="海外ドラマの新作・話題作から歴代の名作まで。ジャンル別・配信サービス別・年間特集に加え、1,000件を超えるドラマ・映画などの視聴記録を掲載する海外ドラマ専門メディア。">
 <meta property="og:image" content="https://raftuff.github.io/drama-radar/images/hero-home-theater.jpg?v=20261004">
 <meta property="og:image:width" content="1672">
 <meta property="og:image:height" content="941">
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="DRAMA RADAR｜海外ドラマの話題作・レビュー・視聴記録">
-<meta name="twitter:description" content="海外ドラマの話題作・新作情報、管理人の視聴記録・レビュー・年間BESTを紹介する個人サイト。2017年から続く視聴記録アーカイブも公開中。">
+<meta name="twitter:title" content="DRAMA RADAR｜海外ドラマおすすめ・新作・名作ガイド">
+<meta name="twitter:description" content="海外ドラマの新作・話題作から歴代の名作まで。ジャンル別・配信サービス別・年間特集に加え、1,000件を超えるドラマ・映画などの視聴記録を掲載する海外ドラマ専門メディア。">
 <meta name="twitter:image" content="https://raftuff.github.io/drama-radar/images/hero-home-theater.jpg?v=20261004">
 <!-- Cache control (補助) -->
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
@@ -35,10 +35,9 @@
 {
   "@context": "https://schema.org",
   "@type": "WebSite",
-  "name": "DRAMA RADAR｜海外ドラマの話題作・レビュー・視聴記録",
-  "alternateName": "DRAMA RADAR",
+  "name": "DRAMA RADAR",
   "url": "https://raftuff.github.io/drama-radar/",
-  "description": "海外ドラマの話題作・新作情報、管理人の視聴記録・レビュー・年間BESTを紹介する個人サイト。2017年から続く視聴記録アーカイブも公開中。"
+  "description": "海外ドラマの新作・話題作から歴代の名作まで。ジャンル別・配信サービス別・年間特集に加え、1,000件を超えるドラマ・映画などの視聴記録を掲載する海外ドラマ専門メディア。"
 }
 </script>
 <!-- 構造化データ: ItemList（ピックアップ作品。data.json の掲載内容と合わせる） -->
@@ -603,10 +602,11 @@ footer a:hover { text-decoration: underline; }
 }
 .footer-about-link {
   display: inline-block;
-  font-size: 12px; font-weight: 700;
-  color: var(--accent) !important;
-  border: 1px solid rgba(230,57,70,0.40);
-  padding: 7px 22px; border-radius: 20px;
+  font-size: 13px; font-weight: 700;
+  color: var(--accent) !important; background: var(--surface);
+  border: 1.5px solid var(--accent);
+  padding: 9px 28px; border-radius: 22px;
+  box-shadow: 0 2px 8px rgba(230,57,70,0.14);
   text-decoration: none !important;
   transition: color 0.15s, border-color 0.15s, background 0.15s;
   letter-spacing: 0.3px;
@@ -682,7 +682,6 @@ footer a:hover { text-decoration: underline; }
   object-fit: cover;
   background: #0c0c10;
 }
-.feature-grid > .feature-card:nth-child(n+10) { display: none; } /* FEATURE は最大9件（3列×3段）まで表示 */
 .feature-body { padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
 .feature-body .guide-card-cta { margin-top: auto; padding-top: 2px; }
 
@@ -755,24 +754,38 @@ footer a:hover { text-decoration: underline; }
   color: var(--accent) !important;
 }
 
-/* ===== フッター：作品ページ（titles/ への通常リンク） ===== */
-.footer-titles {
-  max-width: 860px; margin: 0 auto 14px;
+/* ===== フッター：サイト内リンク ===== */
+.footer-site-nav {
+  font-size: 13px;
+  margin-bottom: 6px;
 }
-.footer-titles-head {
-  font-size: 11px; font-weight: 700; letter-spacing: 0.08em;
-  color: var(--text-muted); margin: 0;
-}
-.footer-titles-list {
-  font-size: 12px; line-height: 2; margin: 0;
-}
-.footer-titles-list a {
-  color: var(--text-muted) !important;
+.footer-site-nav a {
+  color: var(--text) !important;
+  font-weight: 700;
   white-space: nowrap;
 }
-.footer-titles-list a:hover {
+.footer-site-nav a:hover {
   color: var(--accent) !important;
 }
+
+/* ===== セクション末尾の「すべて見る」（セカンダリー：白背景＋赤枠） ===== */
+.sec-more-wrap { margin-top: 36px; text-align: center; }
+.sec-more {
+  display: inline-block;
+  font-size: 14px; font-weight: 700;
+  color: var(--accent); background: var(--surface);
+  border: 1.5px solid var(--accent);
+  padding: 11px 30px; border-radius: 24px;
+  box-shadow: 0 2px 8px rgba(230,57,70,0.14);
+  text-decoration: none;
+  transition: background 0.15s, color 0.15s;
+}
+.sec-more:hover { background: var(--accent); color: #fff; }
+.sec-more:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.guides-section-desc { margin-top: 8px; font-size: 13px; color: var(--text-muted); line-height: 1.75; max-width: 760px; }
+.annual-section { border-top: 1px solid var(--border); }
+.pickup-more { margin-top: 40px; }
+.archive-compact .archive-hub-intro { margin-bottom: 0; padding-bottom: 0; border-bottom: none; }
 
 /* ===== ARCHIVE HUB 導線 ===== */
 .archive-hub-intro {
@@ -863,6 +876,86 @@ footer a:hover { text-decoration: underline; }
   .card-footer { flex-direction: column; align-items: flex-start; gap: 8px; }
   .streaming-badges { justify-content: flex-start; }
 }
+
+/* ===== 2026-12-21 デザイン調整：角を少し角ばらせる（80選などの新記事に合わせる）・セクションごとの背景色・見出しを大きく ===== */
+.card, .guide-card, .archive-year-card { border-radius: 6px; }
+.year-thumb { border-radius: 5px 5px 0 0; }
+.guide-card, .archive-year-card { background: var(--surface); }
+.guides-heading, .editorial-title { font-size: clamp(27px, 3.4vw, 35px); font-weight: 900; letter-spacing: -0.3px; line-height: 1.3; }
+.guides-section-head { margin-bottom: 24px; }
+/* セクションの色（TOP・features.html・titles/ で共有。archive/ の地色 #F3F1ED は #archive の淡い派生色） */
+:root { --sec-feature: #E2E8ED; --sec-annual: #F0EADA; --sec-pickup: #E7E3EE; --sec-archive: #E4E1DC; }
+#feature { background: var(--sec-feature); }      /* 特集・ガイド */
+#annual { background: var(--sec-annual); }        /* 年間特集 */
+main#weekly { background: var(--sec-pickup); box-shadow: 0 0 0 100vmax var(--sec-pickup); clip-path: inset(0 -100vmax); } /* ピックアップ（作品一覧への導線） */
+#archive { background: var(--sec-archive); }      /* 視聴アーカイブ（2026-12-21 #DEDEE3 → ウォームグレー。archive/ と同系統） */
+footer { background: var(--bg); }
+/* 色付きの地の上の補足テキストは 4.5:1 以上に */
+#feature .guides-section-desc, #annual .guides-section-desc, #archive .archive-hub-desc,
+main#weekly .editorial-desc, main#weekly .editorial-count, main#weekly .editorial-updated { color: #4b5563; }
+#feature, #annual, #archive { border-top: none; }
+main#weekly .section-editorial { border-bottom-color: rgba(0,0,0,0.08); }
+.archive-compact .archive-hub-intro { margin-bottom: 20px; }
+.heading-sub { font-size: 0.72em; font-weight: 800; }
+@media (max-width: 640px) { .heading-sub { display: block; margin-top: 4px; margin-left: -0.4em; } } /* SP は「【」の前で改行（【の左の余白を詰める） */
+.archive-wide { margin: 4px 0 0; }
+.archive-wide img { display: block; width: 100%; height: auto; aspect-ratio: 8 / 3; border-radius: 6px; }
+</style>
+<style>
+/* ===== 2026-12-21 観客キャラクター（TOP のセクションの境目に、各セクションの「すべて見る」ボタンの横に座る装飾） =====
+   画像の「手」の高さ（いちばん横に張り出した行。画像の高さに対する割合：クリーム77.2%・グリーン73.6%・ネイビー75.3%・ウサギ79.2%）＝セクションの境目。
+   ボタンは中央寄せなので 50% からボタン幅の半分＋すき間で位置を決める（ボタンの文言を変えたら --cta を合わせる）。
+   4体ともボタンの左。特集→年間特集：クリーム／年間特集→ピックアップ：グリーン
+   ピックアップ→アーカイブ：ネイビー（ピックアップは clip-path で切れるのでアーカイブ側から上へ出す）／アーカイブ→フッター：ウサギ */
+#feature, #annual, #archive { position: relative; }
+#feature { --cta: 261px; } #annual { --cta: 219px; } #archive { --cta-up: 205px; --cta: 274px; }
+/* ボタンの下の境目から次のセクションの中身まで余白を24px足す（ラベル・見出し・リード・カードをまとめて下げる） */
+#annual > .guides-section-inner, #archive > .guides-section-inner { padding-top: 60px; }
+#weekly { padding-top: 64px; }
+@media (max-width: 767px) { #weekly { padding-top: 52px; } }
+/* スマホはボタンを少し小さくして、キャラが画面内に収まるようにする（幅は実測。文言を変えたら合わせる） */
+@media (max-width: 767px) {
+  .sec-more { font-size: 13px; padding: 10px 20px; }
+  #feature { --cta: 226px; } #annual { --cta: 187px; } #archive { --cta-up: 174px; --cta: 238px; }
+}
+@media (min-width: 360px) {
+  #feature::after, #annual::after, #archive::before, #archive::after {
+    content: ""; position: absolute; z-index: 3; pointer-events: none;
+    background: no-repeat center bottom / contain;
+  }
+  #feature::after { background-image: url(images/characters/audience-cream.webp); width: 47px; height: 64px; bottom: -15px; left: calc(50% - var(--cta) / 2 - 10px - 47px); }
+  #annual::after { background-image: url(images/characters/audience-green.webp); width: 55px; height: 60px; bottom: -16px; left: calc(50% - var(--cta) / 2 - 10px - 55px); }
+  #archive::before { background-image: url(images/characters/audience-navy.webp); width: 48px; height: 64px; top: -48px; left: calc(50% - var(--cta-up) / 2 - 10px - 48px); }
+  #archive::after { background-image: url(images/characters/audience-rabbit.webp); width: 37px; height: 68px; bottom: -14px; left: calc(50% - var(--cta) / 2 - 10px - 37px); }
+}
+@media (min-width: 768px) {
+  #feature::after { width: 80px; height: 110px; bottom: -25px; left: calc(50% - var(--cta) / 2 - 28px - 80px); }
+  #annual::after { width: 92px; height: 100px; bottom: -26px; left: calc(50% - var(--cta) / 2 - 28px - 92px); }
+  #archive::before { width: 83px; height: 110px; top: -83px; left: calc(50% - var(--cta-up) / 2 - 28px - 83px); }
+  #archive::after { width: 62px; height: 115px; bottom: -24px; left: calc(50% - var(--cta) / 2 - 28px - 62px); }
+}
+
+/* ===== 2026-12-21 TOP：共通ヘッダーバーなし。ヒーロー内のロゴを TOP へのリンクに、リードの下にサイトメニュー ===== */
+.hero-logo-link { display: block; line-height: 0; border-radius: 2px; }
+.hero-logo-link:focus-visible { outline: 2px solid #fff; outline-offset: 4px; }
+.hero-menu { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 18px; }
+.hero-menu a {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-height: 32px; padding: 0 14px;
+  font-size: 12px; font-weight: 500; letter-spacing: .06em; line-height: 1.3;
+  color: rgba(255,255,255,.86); text-decoration: none; white-space: nowrap;
+  background: rgba(8,8,12,.28);
+  border: 1px solid rgba(255,255,255,.26); border-radius: 3px;
+  -webkit-backdrop-filter: blur(2px); backdrop-filter: blur(2px);
+  transition: background .15s, border-color .15s;
+}
+.hero-menu a:hover { color: #fff; background: rgba(8,8,12,.6); border-color: rgba(255,255,255,.7); }
+.hero-menu a:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+@media (max-width: 640px) {
+  /* SP：ロゴ・キャッチより目立たない小さなリンク。幅なりで2段に折り返す */
+  .hero-menu { gap: 6px; margin-top: 12px; }
+  .hero-menu a { min-height: 32px; padding: 0 10px; font-size: 11.5px; letter-spacing: .03em; }
+}
 </style>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-4GY84BFJ0J"></script>
@@ -872,6 +965,60 @@ footer a:hover { text-decoration: underline; }
   gtag('js', new Date());
   gtag('config', 'G-4GY84BFJ0J');
 </script>
+<!-- GNAV-CSS:START -->
+<style>
+/* GNAV（共通ヘッダー。site_nav.py が生成） */
+.gnav{background:#0c0c10;color:#fff;border-bottom:1px solid rgba(255,255,255,.08);position:relative;z-index:60}
+.gnav-in{box-sizing:border-box;max-width:1280px;margin:0 auto;padding:0 32px;min-height:56px;display:flex;align-items:center;justify-content:space-between;gap:8px 28px;flex-wrap:wrap}
+.gnav-brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:"Avenir Next","Helvetica Neue",Helvetica,Arial,sans-serif;font-weight:700;letter-spacing:.16em;font-size:15px;line-height:1;color:#fff}
+.gnav-brand{flex:none}
+.gnav-brand img{display:block;height:24px;width:auto}
+.gnav-nav{display:flex;flex-wrap:wrap;gap:0 24px;margin:0;padding:0}
+.gnav-nav a{font-family:-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",Meiryo,sans-serif;font-size:13px;font-weight:600;letter-spacing:.04em;line-height:1.5;color:rgba(255,255,255,.78);text-decoration:none;padding:6px 0;white-space:nowrap}
+.gnav-nav a:hover,.gnav-nav a[aria-current]{color:#fff}
+.gnav-nav a[aria-current]{box-shadow:inset 0 -2px 0 #e63946}
+.gnav a:focus-visible{outline:2px solid #fff;outline-offset:3px;border-radius:2px}
+.back-nav a.gnav-back{margin:0 10px 10px 0}
+.gnav-menu{display:none}
+/* 共通フッター（site_nav.footer_html。背景色は各ページのまま） */
+footer.site-footer{text-align:center;padding:64px 24px 30px;font-size:12px;line-height:2;color:var(--text-muted,#6b7280);border-top:1px solid var(--border,#e2e6ea);--about-w:180px}
+footer.site-footer a{margin:0;text-decoration:none}
+.site-footer .foot-logo{margin:0 0 30px;line-height:0}
+.site-footer .foot-logo a{display:inline-block}
+.site-footer .foot-logo img{display:block;width:180px;height:auto}
+.site-footer .footer-site-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:2px 22px;margin:0 0 10px;font-size:13px}
+.site-footer .footer-site-nav a{display:inline-flex;align-items:center;min-height:32px;color:var(--text,#1a1d23);font-weight:700;white-space:nowrap}
+.site-footer .foot-sub{display:flex;flex-wrap:wrap;justify-content:center;gap:0 18px;margin:0 0 12px;font-size:12px}
+.site-footer .foot-sub a{display:inline-flex;align-items:center;min-height:32px;color:var(--text-muted,#6b7280);font-weight:600;white-space:nowrap}
+.site-footer .footer-site-nav a:hover,.site-footer .foot-sub a:hover{color:var(--accent,#e63946);text-decoration:none}
+.site-footer .foot-note{margin:0}
+.site-footer .foot-note a{color:inherit;text-decoration:underline}
+.site-footer .foot-copy{margin:16px 0 0;font-size:11px;letter-spacing:.04em}
+@media (max-width:640px){footer.site-footer{padding:48px 20px 26px;--about-w:150px}.site-footer .foot-logo{margin-bottom:24px}.site-footer .foot-logo img{width:150px}.site-footer .footer-site-nav{gap:0 18px}}
+@media (max-width:760px){
+  .gnav-in{display:block;padding:10px 20px 6px;min-height:0}
+  .gnav-brand{padding:6px 0 4px}
+  .gnav-brand img{height:21px}
+  .gnav-nav{gap:0 20px}
+  .gnav-nav a{font-size:14px;padding:7px 0}
+  /* SP：左にロゴ・右に MENU の1段ヘッダー（52px）。ナビは MENU で開閉（初期は閉）。JS が動かないときは従来どおりナビを表示 */
+  .gnav.is-js .gnav-in{display:flex;flex-wrap:nowrap;align-items:center;justify-content:space-between;padding:0 12px 0 16px;min-height:52px}
+  .gnav.is-js .gnav-brand{padding:0}
+  .gnav.is-js .gnav-menu{display:inline-flex;align-items:center;gap:8px;height:40px;min-width:44px;padding:0 12px;background:transparent;color:#fff;border:1px solid rgba(255,255,255,.32);border-radius:4px;font:700 11px/1 "Avenir Next","Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:.16em;cursor:pointer}
+  .gnav-menu-icon{position:relative;display:block;width:16px;height:10px;border-top:2px solid currentColor;border-bottom:2px solid currentColor;box-sizing:border-box}
+  .gnav-menu-icon::after{content:"";position:absolute;left:0;right:0;top:2px;border-top:2px solid currentColor}
+  .gnav.is-open .gnav-menu-icon{border-color:transparent}
+  .gnav.is-open .gnav-menu-icon::after{top:2px;transform:rotate(45deg)}
+  .gnav.is-open .gnav-menu-icon::before{content:"";position:absolute;left:0;right:0;top:2px;border-top:2px solid currentColor;transform:rotate(-45deg)}
+  .gnav-menu:focus-visible{outline:2px solid #fff;outline-offset:2px}
+  .gnav.is-js .gnav-nav{display:none}
+  .gnav.is-js.is-open .gnav-nav{display:flex;flex-direction:column;position:absolute;top:100%;left:0;right:0;background:#0c0c10;padding:4px 16px 12px;border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 10px 24px rgba(0,0,0,.35)}
+  .gnav.is-js.is-open .gnav-nav a{display:flex;align-items:center;min-height:48px;padding:0 4px;font-size:15px;border-top:1px solid rgba(255,255,255,.08)}
+  .gnav.is-js.is-open .gnav-nav a:first-child{border-top:0}
+  .gnav.is-js.is-open .gnav-nav a[aria-current]{box-shadow:inset 3px 0 0 #e63946;padding-left:12px}
+}
+</style>
+<!-- GNAV-CSS:END -->
 </head>
 <body>
 
@@ -882,72 +1029,63 @@ footer a:hover { text-decoration: underline; }
   <div class="hero-shade" aria-hidden="true"></div>
   <div class="hero-inner">
     <h1 class="hero-title">
-      <img class="hero-logo" src="images/logo-drama-radar-white.png" width="1200" height="187" alt="DRAMA RADAR">
+      <a class="hero-logo-link" href="index.html"><img class="hero-logo" src="images/logo-drama-radar-white.png" width="1200" height="187" alt="DRAMA RADAR"></a>
       <span class="hero-tagline">海外ドラマ、良作推薦。</span>
     </h1>
-    <p class="hero-subtitle"><span class="hero-phrase">新作情報・レビュー・年間BESTを、</span><span class="hero-phrase">視聴記録とともに紹介します。</span></p>
+    <p class="hero-subtitle"><span class="hero-phrase">海外ドラマの新作・話題作から名作まで。</span><span class="hero-phrase">特集・レビュー・年間ガイドを通じて、</span><span class="hero-phrase">次に観たい一本を紹介します。</span></p>
+    <nav class="hero-menu" aria-label="サイトメニュー"><a href="features.html">特集・ガイド</a><a href="features.html#annual">年間特集</a><a href="titles/">作品一覧</a><a href="archive/">視聴アーカイブ</a><a href="about.html">About</a></nav>
   </div>
   <a class="hero-x" href="https://x.com/dramaradar_jp" target="_blank" rel="noopener noreferrer" aria-label="DRAMA RADAR 公式X（@dramaradar_jp）新しいタブで開きます" title="公式X（@dramaradar_jp）"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
 </header>
 
+<!-- FEATURES:START（build_site.py が features.json から生成。手で直さない） -->
 <!-- ===== 特集 SECTION ===== -->
-<section class="guides-section feature-section">
+<section class="guides-section feature-section" id="feature">
   <div class="guides-section-inner">
     <div class="guides-section-head">
       <span class="guides-editorial-label">FEATURE</span>
-      <h2 class="guides-heading">特集</h2>
+      <h2 class="guides-heading">特集・ガイド</h2>
+      <p class="guides-section-desc">ジャンル別や配信サービス別など、海外ドラマのおすすめ作品をテーマごとに紹介します。</p>
     </div>
     <div class="guides-grid feature-grid">
-      <a href="./guides/best-overseas-dramas-2024.html" class="guide-card feature-card">
-        <img class="feature-thumb" src="images/feature-best-overseas-dramas-2024.png" width="612" height="574" loading="lazy" alt="2024年のおすすめ海外ドラマ43選のサムネイル">
-        <div class="feature-body">
-        <div class="guide-card-top">
-          <span class="guide-card-svc" style="background:#0c0c10;">2024</span>
-          <span class="guide-card-type">まとめ記事 <span style="display:inline-block;background:var(--accent);color:#fff;font-size:8px;font-weight:800;letter-spacing:0.5px;padding:1px 5px;border-radius:2px;line-height:14px;vertical-align:middle;">NEW</span></span>
-        </div>
-        <p class="guide-card-title">2024年のおすすめ海外ドラマ43選｜世界で評価された傑作・話題作</p>
-        <p class="guide-card-desc">『SHOGUN 将軍』『THE PENGUIN－ザ・ペンギン－』『私のトナカイちゃん』『フォールアウト』などの受賞作・話題作から、2024年の注目作品43本をジャンル別に紹介。</p>
-        <span class="guide-card-cta">読む →</span>
-        </div>
-      </a>
-      <a href="./guides/best-overseas-dramas-2025.html" class="guide-card feature-card">
-        <img class="feature-thumb" src="images/feature-best-overseas-dramas-2025.png" width="612" height="574" loading="lazy" alt="2025年のおすすめ海外ドラマ34選のサムネイル">
-        <div class="feature-body">
-        <div class="guide-card-top">
-          <span class="guide-card-svc" style="background:#0c0c10;">2025</span>
-          <span class="guide-card-type">まとめ記事 <span style="display:inline-block;background:var(--accent);color:#fff;font-size:8px;font-weight:800;letter-spacing:0.5px;padding:1px 5px;border-radius:2px;line-height:14px;vertical-align:middle;">NEW</span></span>
-        </div>
-        <p class="guide-card-title">2025年のおすすめ海外ドラマ34選｜世界で評価された傑作・話題作</p>
-        <p class="guide-card-desc">『アドレセンス』『ザ・ピット』『プルリブス』『セヴェランス』などの受賞作・話題作から、2025年の注目作品34本をジャンル別に紹介。</p>
-        <span class="guide-card-cta">読む →</span>
-        </div>
-      </a>
-      <a href="./guides/best-overseas-dramas-2026.html" class="guide-card feature-card">
-        <img class="feature-thumb" src="images/feature-best-overseas-dramas-2026.png" width="612" height="574" loading="lazy" alt="2026年のおすすめ海外ドラマ25選のサムネイル">
-        <div class="feature-body">
-        <div class="guide-card-top">
-          <span class="guide-card-svc" style="background:#0c0c10;">2026</span>
-          <span class="guide-card-type">まとめ記事 <span style="display:inline-block;background:var(--accent);color:#fff;font-size:8px;font-weight:800;letter-spacing:0.5px;padding:1px 5px;border-radius:2px;line-height:14px;vertical-align:middle;">NEW</span></span>
-        </div>
-        <p class="guide-card-title">2026年のおすすめ海外ドラマ25選｜世界で評価された傑作・話題作</p>
-        <p class="guide-card-desc">エミー賞受賞作、ゴールデングローブ賞候補、海外メディアの年間ベスト、話題の新シーズンから、2026年の注目作品25本をジャンル別に紹介。</p>
-        <span class="guide-card-cta">読む →</span>
-        </div>
-      </a>
       <a href="./guides/netflix-crime-suspense.html" class="guide-card feature-card">
-        <img class="feature-thumb" src="images/feature-netflix-crime-80.png" width="612" height="574" loading="lazy" alt="Netflixのサスペンスドラマおすすめ80選のサムネイル">
+        <img class="feature-thumb" src="./images/feature-netflix-crime-80.png" width="612" height="574" loading="lazy" alt="Netflixのサスペンスドラマおすすめ80選のサムネイル">
         <div class="feature-body">
         <div class="guide-card-top">
           <span class="guide-card-svc">Netflix</span>
-          <span class="guide-card-type">まとめ記事 <span style="display:inline-block;background:var(--accent);color:#fff;font-size:8px;font-weight:800;letter-spacing:0.5px;padding:1px 5px;border-radius:2px;line-height:14px;vertical-align:middle;">NEW</span></span>
+          <span class="guide-card-type">まとめ記事 <span class="new-badge" data-new-from="2026-12-10" data-new-until="2027-01-09" hidden style="display:inline-block;background:var(--accent);color:#fff;font-size:8px;font-weight:800;letter-spacing:0.5px;padding:1px 5px;border-radius:2px;line-height:14px;vertical-align:middle;">NEW</span></span>
         </div>
         <p class="guide-card-title">Netflixのサスペンスドラマおすすめ80選｜犯罪・ミステリー・心理サスペンス【2026年最新】</p>
         <p class="guide-card-desc">重厚なクライムドラマ、本格犯罪捜査、北欧ノワール、心理サスペンスなど、犯罪・サスペンス好きにおすすめの80作品をジャンル別に紹介。</p>
         <span class="guide-card-cta">読む →</span>
         </div>
       </a>
+      <a href="./guides/netflix-best-20.html" class="guide-card feature-card">
+        <img class="feature-thumb" src="./images/feature-netflix-35.png?v=20261013-2" width="612" height="574" loading="lazy" alt="Netflix 海外ドラマ35選のサムネイル">
+        <div class="feature-body">
+        <div class="guide-card-top">
+          <span class="guide-card-svc">Netflix</span>
+          <span class="guide-card-type">まとめ記事</span>
+        </div>
+        <p class="guide-card-title">Netflixで観るべき海外ドラマおすすめ35選【2026年最新版】</p>
+        <p class="guide-card-desc">SF、サスペンス、クライム、ホラー、社会派から、DRAMA RADARが厳選した35本。次点10作品と日本ドラマ5作品も掲載。</p>
+        <span class="guide-card-cta">読む →</span>
+        </div>
+      </a>
+      <a href="./guides/apple-tv-best-15.html" class="guide-card feature-card">
+        <img class="feature-thumb" src="./images/feature-apple-tv-15.png" width="612" height="574" loading="lazy" alt="Apple TV 海外ドラマ15選のサムネイル">
+        <div class="feature-body">
+        <div class="guide-card-top">
+          <span class="guide-card-svc" style="background:#1d1d1f;">Apple TV</span>
+          <span class="guide-card-type">まとめ記事</span>
+        </div>
+        <p class="guide-card-title">Apple TVで観るべき海外ドラマおすすめ15選【2026年最新版】</p>
+        <p class="guide-card-desc">SF・サスペンス・ヒューマンドラマからDRAMA RADARが厳選した15本。良作率の高いApple TVの看板作品を一挙紹介。</p>
+        <span class="guide-card-cta">読む →</span>
+        </div>
+      </a>
       <a href="./guides/experimental-music-2026.html" class="guide-card feature-card">
-        <img class="feature-thumb" src="images/feature-experimental-music-2026.png?v=20261217" width="612" height="574" loading="lazy" alt="アンビエント・ミュージックと実験音楽の特集のサムネイル">
+        <img class="feature-thumb" src="./images/feature-experimental-music-2026.png?v=20261217" width="612" height="574" loading="lazy" alt="アンビエント・ミュージックと実験音楽の特集のサムネイル">
         <div class="feature-body">
         <div class="guide-card-top">
           <span class="guide-card-svc" style="background:#0c0c10;">SPECIAL</span>
@@ -959,11 +1097,11 @@ footer a:hover { text-decoration: underline; }
         </div>
       </a>
       <a href="./guides/pickup-2026-autumn.html" class="guide-card feature-card">
-        <img class="feature-thumb" src="images/feature-pickup-2026-autumn.png" width="612" height="574" loading="lazy" alt="2026年秋に観たい海外ドラマ21選のサムネイル">
+        <img class="feature-thumb" src="./images/feature-pickup-2026-autumn.png" width="612" height="574" loading="lazy" alt="2026年秋に観たい海外ドラマ21選のサムネイル">
         <div class="feature-body">
         <div class="guide-card-top">
           <span class="guide-card-svc" style="background:#374151;">Netflix / Apple TV+ ほか</span>
-          <span class="guide-card-type">新着 <span style="display:inline-block;background:var(--accent);color:#fff;font-size:8px;font-weight:800;letter-spacing:0.5px;padding:1px 5px;border-radius:2px;line-height:14px;vertical-align:middle;">NEW</span></span>
+          <span class="guide-card-type">新着</span>
         </div>
         <p class="guide-card-title">2026年秋に観たい海外ドラマ21選</p>
         <p class="guide-card-desc">2026年9月後半〜11月に日本で配信される海外ドラマ・ドキュメンタリーから、DRAMA RADARが注目する21作品をピックアップ。</p>
@@ -971,7 +1109,7 @@ footer a:hover { text-decoration: underline; }
         </div>
       </a>
       <a href="./guides/pickup-2026-aug-sep.html" class="guide-card feature-card">
-        <img class="feature-thumb" src="images/feature-pickup-2026-aug-sep.png" width="612" height="574" loading="lazy" alt="2026年8〜9月配信 気になる海外ドラマ7選のサムネイル">
+        <img class="feature-thumb" src="./images/feature-pickup-2026-aug-sep.png" width="612" height="574" loading="lazy" alt="2026年8〜9月配信 気になる海外ドラマ7選のサムネイル">
         <div class="feature-body">
         <div class="guide-card-top">
           <span class="guide-card-svc" style="background:#374151;">Netflix / Apple TV+ / Prime</span>
@@ -982,53 +1120,67 @@ footer a:hover { text-decoration: underline; }
         <span class="guide-card-cta">読む →</span>
         </div>
       </a>
-      <a href="./guides/netflix-best-20.html" class="guide-card feature-card">
-        <img class="feature-thumb" src="images/feature-netflix-35.png?v=20261013-2" width="612" height="574" loading="lazy" alt="Netflix 海外ドラマ35選のサムネイル">
+    </div>
+    <p class="sec-more-wrap"><a class="sec-more" href="./features.html">すべての特集・ガイドを見る →</a></p>
+  </div>
+</section>
+
+<!-- ===== 年間特集 SECTION ===== -->
+<section class="guides-section feature-section annual-section" id="annual">
+  <div class="guides-section-inner">
+    <div class="guides-section-head">
+      <span class="guides-editorial-label">ANNUAL</span>
+      <h2 class="guides-heading">年間特集</h2>
+      <p class="guides-section-desc">海外の評価・受賞・話題性を参考に、その年の注目作品を紹介する編集記事です。</p>
+    </div>
+    <div class="guides-grid feature-grid">
+      <a href="./guides/best-overseas-dramas-2026.html" class="guide-card feature-card">
+        <img class="feature-thumb" src="./images/feature-best-overseas-dramas-2026.png" width="612" height="574" loading="lazy" alt="2026年のおすすめ海外ドラマ25選のサムネイル">
         <div class="feature-body">
         <div class="guide-card-top">
-          <span class="guide-card-svc">Netflix</span>
-          <span class="guide-card-type">まとめ記事</span>
+          <span class="guide-card-svc" style="background:#0c0c10;">2026</span>
+          <span class="guide-card-type">まとめ記事 <span class="new-badge" data-new-from="2026-12-20" data-new-until="2027-01-19" hidden style="display:inline-block;background:var(--accent);color:#fff;font-size:8px;font-weight:800;letter-spacing:0.5px;padding:1px 5px;border-radius:2px;line-height:14px;vertical-align:middle;">NEW</span></span>
         </div>
-        <p class="guide-card-title">Netflixで観るべき海外ドラマおすすめ35選【2026年最新版】</p>
-        <p class="guide-card-desc">SF、サスペンス、クライム、ホラー、社会派から、管理人が厳選した35本。次点10作品と日本ドラマ5作品も掲載。</p>
+        <p class="guide-card-title">2026年のおすすめ海外ドラマ25選｜世界で評価された傑作・話題作</p>
+        <p class="guide-card-desc">エミー賞受賞作、ゴールデングローブ賞候補、海外メディアの年間ベスト、話題の新シーズンから、2026年の注目作品25本をジャンル別に紹介。</p>
         <span class="guide-card-cta">読む →</span>
         </div>
       </a>
-      <a href="./guides/apple-tv-best-15.html" class="guide-card feature-card">
-        <img class="feature-thumb" src="images/feature-apple-tv-15.png" width="612" height="574" loading="lazy" alt="Apple TV 海外ドラマ15選のサムネイル">
+      <a href="./guides/best-overseas-dramas-2025.html" class="guide-card feature-card">
+        <img class="feature-thumb" src="./images/feature-best-overseas-dramas-2025.png" width="612" height="574" loading="lazy" alt="2025年のおすすめ海外ドラマ34選のサムネイル">
         <div class="feature-body">
         <div class="guide-card-top">
-          <span class="guide-card-svc" style="background:#1d1d1f;">Apple TV</span>
-          <span class="guide-card-type">まとめ記事</span>
+          <span class="guide-card-svc" style="background:#0c0c10;">2025</span>
+          <span class="guide-card-type">まとめ記事 <span class="new-badge" data-new-from="2026-12-20" data-new-until="2027-01-19" hidden style="display:inline-block;background:var(--accent);color:#fff;font-size:8px;font-weight:800;letter-spacing:0.5px;padding:1px 5px;border-radius:2px;line-height:14px;vertical-align:middle;">NEW</span></span>
         </div>
-        <p class="guide-card-title">Apple TVで観るべき海外ドラマおすすめ15選【2026年最新版】</p>
-        <p class="guide-card-desc">SF・サスペンス・ヒューマンドラマから管理人が厳選した15本。良作率の高いApple TVの看板作品を一挙紹介。</p>
+        <p class="guide-card-title">2025年のおすすめ海外ドラマ34選｜世界で評価された傑作・話題作</p>
+        <p class="guide-card-desc">『アドレセンス』『ザ・ピット』『プルリブス』『セヴェランス』などの受賞作・話題作から、2025年の注目作品34本をジャンル別に紹介。</p>
+        <span class="guide-card-cta">読む →</span>
+        </div>
+      </a>
+      <a href="./guides/best-overseas-dramas-2024.html" class="guide-card feature-card">
+        <img class="feature-thumb" src="./images/feature-best-overseas-dramas-2024.png" width="612" height="574" loading="lazy" alt="2024年のおすすめ海外ドラマ43選のサムネイル">
+        <div class="feature-body">
+        <div class="guide-card-top">
+          <span class="guide-card-svc" style="background:#0c0c10;">2024</span>
+          <span class="guide-card-type">まとめ記事 <span class="new-badge" data-new-from="2026-12-20" data-new-until="2027-01-19" hidden style="display:inline-block;background:var(--accent);color:#fff;font-size:8px;font-weight:800;letter-spacing:0.5px;padding:1px 5px;border-radius:2px;line-height:14px;vertical-align:middle;">NEW</span></span>
+        </div>
+        <p class="guide-card-title">2024年のおすすめ海外ドラマ43選｜世界で評価された傑作・話題作</p>
+        <p class="guide-card-desc">『SHOGUN 将軍』『THE PENGUIN－ザ・ペンギン－』『私のトナカイちゃん』『フォールアウト』などの受賞作・話題作から、2024年の注目作品43本をジャンル別に紹介。</p>
         <span class="guide-card-cta">読む →</span>
         </div>
       </a>
     </div>
+    <p class="sec-more-wrap"><a class="sec-more" href="./features.html#annual">年間特集をすべて見る →</a></p>
   </div>
 </section>
-
-<!-- ===== TAB NAV ===== -->
-<nav class="genre-nav" aria-label="タブナビゲーション">
-  <div class="genre-nav-inner" role="tablist">
-    <button class="tab-btn tab-weekly active" data-tab="weekly" role="tab" aria-selected="true">
-      ピックアップ作品<span class="tab-new-badge">NEW</span>
-    </button>
-    <button class="tab-btn" data-tab="suspense" role="tab" aria-selected="false">サスペンス・ミステリー</button>
-    <button class="tab-btn" data-tab="crime" role="tab" aria-selected="false">犯罪ドラマ</button>
-    <button class="tab-btn" data-tab="sf" role="tab" aria-selected="false">SF</button>
-    <button class="tab-btn" data-tab="action" role="tab" aria-selected="false">アクション</button>
-    <button class="tab-btn" data-tab="documentary" role="tab" aria-selected="false">ドキュメンタリー</button>
-    <button class="tab-btn" data-tab="horror" role="tab" aria-selected="false">ホラー</button>
-  </div>
-</nav>
+<script>/* NEW：公開から30日未満（日本時間）だけ表示 */(function(){var t=new Date(Date.now()+9*36e5).toISOString().slice(0,10);document.querySelectorAll("[data-new-until]").forEach(function(e){if(e.dataset.newFrom<=t&&t<e.dataset.newUntil)e.removeAttribute("hidden");else e.remove();});})();</script>
+<!-- FEATURES:END -->
 
 <!-- ===== MAIN ===== -->
-<main>
+<main id="weekly">
 
-  <!-- 週間ピックアップ セクションヘッダー（weeklyタブ時のみ表示） -->
+  <!-- ピックアップ セクションヘッダー -->
   <div class="section-editorial" id="section-weekly-header">
     <span class="editorial-label">PICK UP</span>
     <div class="editorial-heading-row">
@@ -1037,148 +1189,50 @@ footer a:hover { text-decoration: underline; }
       </h2>
       <span class="editorial-count"><span id="count">—作品</span><span class="editorial-updated" id="pickup-updated"></span></span>
     </div>
-    <p class="editorial-desc">新作・話題作から管理人おすすめの傑作まで、DRAMA RADARが今注目する6作品を紹介します。</p>
+    <p class="editorial-desc">新作・話題作・名作など、DRAMA RADARがいま気になっている海外ドラマ作品を紹介します。</p>
   </div>
 
-  <!-- ジャンル別 セクションヘッダー（ジャンルタブ時のみ表示） -->
-  <div class="section-editorial" id="section-genre-header" style="display:none">
-    <span class="editorial-label archive-label">ARCHIVE</span>
-    <div class="editorial-heading-row">
-      <h2 class="editorial-title" id="genre-title-text"></h2>
-      <span class="editorial-count" id="genre-count-text">—作品</span>
-    </div>
-    <p class="editorial-desc" id="genre-desc-text"></p>
-  </div>
-
-  <!-- カードグリッド（タブ共通） -->
-  <div class="cards-grid" id="grid">
+  <!-- カードグリッド（data.json のピックアップ作品） -->
+  <div class="cards-grid pickup-grid" id="grid">
     <p class="state-msg">データを読み込んでいます...</p>
   </div>
+  <p class="sec-more-wrap pickup-more"><a class="sec-more" href="./titles/">すべての作品を見る →</a></p>
 
 </main>
 
 <!-- ===== 視聴記録 SECTION ===== -->
-<section class="guides-section">
+<section class="guides-section archive-compact" id="archive">
   <div class="guides-section-inner">
     <div class="guides-section-head">
       <span class="guides-editorial-label">ARCHIVE</span>
-      <h2 class="guides-heading">2017年からの視聴記録</h2>
+      <h2 class="guides-heading">海外ドラマ・映画の名作紹介と視聴記録</h2>
     </div>
     <!-- Archive Hub 導線 -->
     <div class="archive-hub-intro">
-      <p class="archive-hub-desc">海外ドラマ・映画・ドキュメンタリーを中心に、2017年から視聴した作品を年ごとに記録しています。6年間の視聴記録は計1,136件。各年の視聴一覧と年間BESTをまとめています。</p>
-      <div class="archive-hub-stats">
-        <div class="archive-stat">
-          <span class="archive-stat-label">SINCE</span>
-          <span class="archive-stat-value">2017</span>
-        </div>
-        <span class="archive-stat-sep">—</span>
-        <div class="archive-stat">
-          <span class="archive-stat-value">1,136</span>
-          <span class="archive-stat-label">VIEWING RECORDS</span>
-        </div>
-      </div>
-      <a href="./archive/" class="archive-hub-cta">視聴アーカイブを見る →</a>
+      <p class="archive-hub-desc">海外ドラマ・映画・ドキュメンタリーを中心に、2017から2022年までに視聴した作品の視聴アーカイブ。<br>6年間の視聴記録は計1,136件。各年の視聴一覧と年間BESTを掲載。</p>
     </div>
-    <div class="guides-grid">
-      <!-- 2022年 -->
-      <div class="archive-year-card">
-        <div class="year-thumb"><a href="./archive/2022.html" tabindex="-1" aria-hidden="true"><img src="./images/archive/2022-hero.webp?v=20261207" alt="" width="1932" height="818" loading="lazy" decoding="async"></a></div>
-        <div class="guide-card-top">
-          <span class="archive-index-year">2022</span>
-          <span class="archive-index-type">VIEWING ARCHIVE</span>
-        </div>
-        <p class="guide-card-title"><a href="./archive/2022.html">2022年の視聴記録</a></p>
-        <p class="guide-card-desc">ドラマ41・映画43・ドキュメンタリー25・アニメ3・バラエティ2｜計114本</p>
-        <div class="archive-year-links">
-          <a href="./archive/2022.html#best" class="archive-year-link best">★ 年間BESTを見る →</a>
-        </div>
-      </div>
-      <!-- 2021年 -->
-      <div class="archive-year-card">
-        <div class="year-thumb"><a href="./archive/2021.html" tabindex="-1" aria-hidden="true"><img src="./images/archive/2021-hero.webp?v=20261207" alt="" width="1932" height="818" loading="lazy" decoding="async"></a></div>
-        <div class="guide-card-top">
-          <span class="archive-index-year">2021</span>
-          <span class="archive-index-type">VIEWING ARCHIVE</span>
-        </div>
-        <p class="guide-card-title"><a href="./archive/2021.html">2021年の視聴記録</a></p>
-        <p class="guide-card-desc">ドラマ74・映画113・ドキュメンタリー50・アニメ2・バラエティ2｜計241本</p>
-        <div class="archive-year-links">
-          <a href="./archive/2021.html#best" class="archive-year-link best">★ 年間BESTを見る →</a>
-        </div>
-      </div>
-      <!-- 2020年 -->
-      <div class="archive-year-card">
-        <div class="year-thumb"><a href="./archive/2020.html" tabindex="-1" aria-hidden="true"><img src="./images/archive/2020-hero.webp?v=20261207" alt="" width="1932" height="818" loading="lazy" decoding="async"></a></div>
-        <div class="guide-card-top">
-          <span class="archive-index-year">2020</span>
-          <span class="archive-index-type">VIEWING ARCHIVE</span>
-        </div>
-        <p class="guide-card-title"><a href="./archive/2020.html">2020年の視聴記録</a></p>
-        <p class="guide-card-desc">ドラマ76・映画116・ドキュメンタリー42・アニメ2・バラエティ2｜計238本</p>
-        <div class="archive-year-links">
-          <a href="./archive/2020.html#best" class="archive-year-link best">★ 年間BESTを見る →</a>
-        </div>
-      </div>
-      <!-- 2019年 -->
-      <div class="archive-year-card">
-        <div class="year-thumb"><a href="./archive/2019.html" tabindex="-1" aria-hidden="true"><img src="./images/archive/2019-hero.webp?v=20261207" alt="" width="1932" height="818" loading="lazy" decoding="async"></a></div>
-        <div class="guide-card-top">
-          <span class="archive-index-year">2019</span>
-          <span class="archive-index-type">VIEWING ARCHIVE</span>
-        </div>
-        <p class="guide-card-title"><a href="./archive/2019.html">2019年の視聴記録</a></p>
-        <p class="guide-card-desc">ドラマ102・映画103・ドキュメンタリー35・バラエティ2・アニメ1｜計243本</p>
-        <div class="archive-year-links">
-          <a href="./archive/2019.html#best" class="archive-year-link best">★ 年間BESTを見る →</a>
-        </div>
-      </div>
-      <!-- 2018年 -->
-      <div class="archive-year-card">
-        <div class="year-thumb"><a href="./archive/2018.html" tabindex="-1" aria-hidden="true"><img src="./images/archive/2018-hero.webp?v=20261207" alt="" width="1932" height="818" loading="lazy" decoding="async"></a></div>
-        <div class="guide-card-top">
-          <span class="archive-index-year">2018</span>
-          <span class="archive-index-type">VIEWING ARCHIVE</span>
-        </div>
-        <p class="guide-card-title"><a href="./archive/2018.html">2018年の視聴記録</a></p>
-        <p class="guide-card-desc">ドラマ96・映画57・ドキュメンタリー23・バラエティ7・アニメ1｜計184本</p>
-        <div class="archive-year-links">
-          <a href="./archive/2018.html#best" class="archive-year-link best">★ 年間BESTを見る →</a>
-        </div>
-      </div>
-      <!-- 2017年 -->
-      <div class="archive-year-card">
-        <div class="year-thumb"><a href="./archive/2017.html" tabindex="-1" aria-hidden="true"><img src="./images/archive/2017-hero.webp?v=20261207" alt="" width="1932" height="818" loading="lazy" decoding="async"></a></div>
-        <div class="guide-card-top">
-          <span class="archive-index-year">2017</span>
-          <span class="archive-index-type">VIEWING ARCHIVE</span>
-        </div>
-        <p class="guide-card-title"><a href="./archive/2017.html">2017年の視聴記録</a></p>
-        <p class="guide-card-desc">ドラマ56・映画48・ドキュメンタリー12｜計116本</p>
-        <div class="archive-year-links">
-          <a href="./archive/2017.html#best" class="archive-year-link best">★ 年間BESTを見る →</a>
-        </div>
-      </div>
-    </div>
+    <!-- ARCHIVE-IMG:START（build_site.py が生成） -->
+    <figure class="archive-wide"><img src="./images/archive/archive-best-2017-2022.webp" width="1800" height="675" alt="2017〜2022年の年間BESTから各年1作品（ベター・コール・ソウル、THE KILLING／キリング、チェルノブイリ、アンブレラ・アカデミー、ザ・ホーンティング・オブ・ヒルハウス、ストレンジャー・シングス）の画像" loading="lazy" decoding="async"></figure>
+    <!-- ARCHIVE-IMG:END -->
+    <p class="sec-more-wrap"><a class="sec-more" href="./archive/">すべての視聴アーカイブを見る →</a></p>
   </div>
 </section>
 
 
 <!-- ===== FOOTER ===== -->
-<footer>
-  <div class="footer-nav">
-    <a href="about.html" class="footer-about-link">About / Contact</a>
-  </div>
-  <nav class="footer-titles" aria-label="作品ページ">
-    <p class="footer-titles-head">作品ページ</p>
-    <p class="footer-titles-list"><a href="titles/a-good-girls-guide-to-murder-s2.html">自由研究には向かない殺人 シーズン2</a> · <a href="titles/beef-s2.html">BEEF/ビーフ シーズン2</a> · <a href="titles/crystal-cuckoo.html">クリスタル・カッコー</a> · <a href="titles/deadloch-s2.html">デッドロック～女刑事の事件簿～ シーズン2</a> · <a href="titles/el-eternauta.html">エテルナウタ</a> · <a href="titles/gas-ningen.html">ガス人間</a> · <a href="titles/hijack-s2.html">ハイジャック シーズン2</a> · <a href="titles/his-hers.html">彼の真実、彼女の嘘</a> · <a href="titles/house-of-the-dragon-s3.html">ハウス・オブ・ザ・ドラゴン シーズン3</a> · <a href="titles/invincible-s4.html">インヴィンシブル シーズン4</a> · <a href="titles/killers-shop-s2.html">殺し屋たちの店2</a> · <a href="titles/lucky-s1.html">LUCKY</a> · <a href="titles/margos-got-money-troubles-s1.html">マーゴのマネートラブル シーズン1</a> · <a href="titles/maximum-pleasure-guaranteed-s1.html">マキシマム・プレジャー 最高の快楽、保証します</a> · <a href="titles/one-piece-s2.html">ONE PIECE シーズン2</a> · <a href="titles/secrets-we-keep.html">私たちが隠していること</a> · <a href="titles/star-city-s1.html">スター・シティ シーズン1</a> · <a href="titles/steal-s1.html">スティール</a> · <a href="titles/sugar-s2.html">シュガー シーズン2</a> · <a href="titles/the-bear-s5.html">一流シェフのファミリーレストラン S5</a> · <a href="titles/the-boroughs-s1.html">ザ・ボローズ シーズン1</a> · <a href="titles/the-diplomat-s3.html">ザ・ディプロマッツ シーズン3</a> · <a href="titles/the-legend-of-vox-machina-s4.html">ヴォックス・マキナの伝説 シーズン4</a> · <a href="titles/tongun-s1.html">トングン -呪いの宮-</a> · <a href="titles/widows-bay-s1.html">ウィドウズ・ベイ シーズン1</a></p>
+<!-- FOOTER:START（build_site.py が生成。手で直さない） -->
+<footer class="site-footer">
+  <p class="foot-logo"><a href="index.html"><img src="images/logo-drama-radar.webp" width="480" height="75" alt="DRAMA RADAR" loading="lazy" decoding="async"></a></p>
+  <nav class="footer-site-nav" aria-label="フッターメニュー">
+    <a href="features.html">特集・ガイド</a><a href="features.html#annual">年間特集</a><a href="titles/">作品一覧</a><a href="archive/">視聴アーカイブ</a><a href="archive/2022.html#best">年間BEST</a>
   </nav>
-  <p class="footer-archive-nav">
-    <a href="archive/">視聴アーカイブ</a> · <a href="archive/2022.html#best">年間BEST</a> · <a href="https://x.com/dramaradar_jp" target="_blank" rel="noopener noreferrer">公式X（@dramaradar_jp）</a>
-  </p>
-  配信情報は掲載時点のものです。<br>
-  リンク先はできるだけ日本語の配信・公式情報へ遷移するようにしていますが、作品によっては検索結果や関連ページへ移動する場合があります。
+  <nav class="foot-sub" aria-label="フッター補助メニュー">
+    <a href="about.html">About / Contact</a><a href="review-policy.html">編集・レビュー方針</a><a href="https://x.com/dramaradar_jp" target="_blank" rel="noopener noreferrer">公式X（@dramaradar_jp）</a><a href="https://raftuff.github.io/fiction-radar/" target="_blank" rel="noopener noreferrer">FICTION RADAR（姉妹サイト）</a>
+  </nav>
+  <p class="foot-note">配信情報は掲載時点のものです。</p>
+  <p class="foot-copy"><small>&copy; 2026 DRAMA RADAR</small></p>
 </footer>
+<!-- FOOTER:END -->
 
 <script>
 /* =================================================================
@@ -1187,131 +1241,10 @@ footer a:hover { text-decoration: underline; }
 const BASE_URL = 'https://raftuff.github.io/drama-radar/';
 
 /* =================================================================
-   ジャンルタブ定義
-================================================================= */
-const GENRE_TABS = {
-  suspense:    { name: 'サスペンス・ミステリー', category: 'サスペンス・ミステリー', desc: '心理戦、陰謀、謎解き、緊張感のある海外ドラマをアーカイブ。' },
-  crime:       { name: '犯罪ドラマ',             category: '犯罪ドラマ',             desc: '事件、組織犯罪、捜査、社会の裏側を描く海外ドラマをアーカイブ。' },
-  sf:          { name: 'SF',                     category: 'SF',                     desc: '未来、宇宙、テクノロジー、ディストピアを描く海外ドラマをアーカイブ。' },
-  action:      { name: 'アクション',             category: 'アクション',             desc: 'スパイ、逃亡劇、戦闘、サバイバル要素のある海外ドラマをアーカイブ。' },
-  documentary: { name: 'ドキュメンタリー',       category: 'ドキュメンタリー',       desc: '実話、事件、カルチャー、社会問題を扱うドキュメンタリー作品をアーカイブ。' },
-  horror:      { name: 'ホラー',                 category: 'ホラー',                 desc: '怪奇、スリラー、オカルト、不穏な空気を持つ海外ドラマをアーカイブ。' }
-};
-
-/* =================================================================
    グローバルデータストア — inline onclick から参照する
 ================================================================= */
 let showsData   = []; /* 全作品（週間 + アーカイブ合算、dedup済み）*/
 let weeklyShows = []; /* 今週分（data.json）*/
-
-/* =================================================================
-   SVGアイコン定義
-================================================================= */
-const ICON_X = `<svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" style="pointer-events:none">
-  <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.742l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
-</svg>`;
-
-const ICON_COPY = `<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="pointer-events:none">
-  <rect x="9" y="9" width="13" height="13" rx="2"/>
-  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
-</svg>`;
-
-const ICON_SHARE = `<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="pointer-events:none">
-  <circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/>
-  <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/>
-  <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/>
-</svg>`;
-
-/* =================================================================
-   シェア用ヘルパー（グローバルスコープ — inline onclick から呼び出す）
-================================================================= */
-
-function _findShow(slug) {
-  return showsData.find(function(s) { return s.slug === slug; });
-}
-
-function _shareText(show) {
-  var url = BASE_URL + '#' + show.slug;
-  return '『' + show.titleJa + '』｜DRAMA RADAR\n'
-       + 'スコア：' + show.rtScore + '%\n'
-       + '配信：' + show.streaming.service + '\n'
-       + url;
-}
-
-function _showCopied(btn) {
-  var orig = btn.innerHTML;
-  var origTitle = btn.title;
-  btn.innerHTML = '<span style="font-size:10px;font-weight:700;color:#22c55e;pointer-events:none">Copied!</span>';
-  btn.title = 'コピーしました';
-  setTimeout(function() {
-    btn.innerHTML = orig;
-    btn.title = origTitle;
-  }, 2000);
-}
-
-function _execCopy(text) {
-  try {
-    var ta = document.createElement('textarea');
-    ta.value = text;
-    ta.style.cssText = 'position:fixed;top:-9999px;left:-9999px;opacity:0;';
-    document.body.appendChild(ta);
-    ta.focus();
-    ta.select();
-    document.execCommand('copy');
-    document.body.removeChild(ta);
-    return true;
-  } catch (e) {
-    return false;
-  }
-}
-
-function drama_x(slug) {
-  var show = _findShow(slug);
-  if (!show) return;
-  window.open(
-    'https://twitter.com/intent/tweet?text=' + encodeURIComponent(_shareText(show)),
-    '_blank',
-    'noopener,noreferrer,width=600,height=500'
-  );
-}
-
-function drama_line(slug) {
-  var show = _findShow(slug);
-  if (!show) return;
-  window.open(
-    'https://line.me/R/msg/text/?' + encodeURIComponent(_shareText(show)),
-    '_blank',
-    'noopener,noreferrer'
-  );
-}
-
-function drama_copy(slug, btn) {
-  var show = _findShow(slug);
-  if (!show) return;
-  var text = _shareText(show);
-  if (navigator.clipboard && window.isSecureContext) {
-    navigator.clipboard.writeText(text)
-      .then(function() { _showCopied(btn); })
-      .catch(function() { _execCopy(text); _showCopied(btn); });
-  } else {
-    _execCopy(text);
-    _showCopied(btn);
-  }
-}
-
-function drama_share(slug, btn) {
-  var show = _findShow(slug);
-  if (!show) return;
-  if (navigator.share) {
-    navigator.share({
-      title: '『' + show.titleJa + '』｜DRAMA RADAR',
-      text:  'スコア：' + show.rtScore + '%　配信：' + show.streaming.service,
-      url:   BASE_URL + '#' + show.slug
-    }).catch(function() {});
-  } else {
-    drama_copy(slug, btn);
-  }
-}
 
 /* =================================================================
    日付文字列変換  "2026年6月5日" → "2026-06-05"
@@ -1375,11 +1308,8 @@ function render(data, archive) {
     document.getElementById('pickup-updated').textContent = ud.replace(/-/g, '.') + ' 更新';
   }
 
-  /* デフォルトタブを表示 */
-  showTab('weekly');
-
-  /* タブクリック登録 */
-  setupTabs();
+  /* ピックアップ作品を表示（ジャンル別の作品一覧は 2026-12-21 に titles/ へ移した） */
+  showPickup();
 
   /* アンカー自動スクロール */
   if (location.hash) {
@@ -1391,70 +1321,16 @@ function render(data, archive) {
 }
 
 /* =================================================================
-   タブ切り替え
+   ピックアップ作品の表示
 ================================================================= */
-function showTab(tabKey) {
-  /* アクティブ状態の更新（class + aria-selected） */
-  document.querySelectorAll('.tab-btn').forEach(function(b) {
-    var isActive = b.dataset.tab === tabKey;
-    b.classList.toggle('active', isActive);
-    b.setAttribute('aria-selected', isActive ? 'true' : 'false');
-  });
-
-  var weeklyHeader = document.getElementById('section-weekly-header');
-  var genreHeader  = document.getElementById('section-genre-header');
-  var grid         = document.getElementById('grid');
-
-  if (tabKey === 'weekly') {
-    /* === 今週タブ === */
-    weeklyHeader.style.display = '';
-    genreHeader.style.display  = 'none';
-
-    document.getElementById('count').textContent = weeklyShows.length + '作品';
-
-    grid.classList.add('pickup-grid');
-    grid.innerHTML = weeklyShows.map(function(s, i) { return buildPickupCard(s, i + 1); }).join('');
-
-  } else {
-    /* === ジャンルタブ === */
-    var tabInfo = GENRE_TABS[tabKey];
-    weeklyHeader.style.display = 'none';
-    genreHeader.style.display  = '';
-
-    document.getElementById('genre-title-text').textContent = tabInfo.name;
-    document.getElementById('genre-desc-text').textContent  = tabInfo.desc;
-
-    /* primaryCategory でフィルタして pickedAt 降順ソート */
-    var filtered = showsData
-      .filter(function(s) { return s.primaryCategory === tabInfo.category; })
-      .sort(function(a, b) {
-        return (b.pickedAt || '').localeCompare(a.pickedAt || '');
-      });
-
-    document.getElementById('genre-count-text').textContent = filtered.length + '作品';
-
-    grid.classList.remove('pickup-grid');
-    grid.innerHTML = filtered.length > 0
-      ? filtered.map(function(s) { return buildCard(s, s.pickedLabel); }).join('')
-      : '<div class="state-empty"><div class="state-empty-icon">📡</div><p class="state-empty-msg">このジャンルのアーカイブはまだありません。</p><p class="state-empty-sub">今後の週刊ピックアップで追加予定です。</p></div>';
-  }
+function showPickup() {
+  var grid = document.getElementById('grid');
+  document.getElementById('count').textContent = weeklyShows.length + '作品';
+  grid.innerHTML = weeklyShows.map(function(s, i) { return buildPickupCard(s, i + 1); }).join('');
 }
 
 /* =================================================================
-   タブクリックイベント登録
-================================================================= */
-function setupTabs() {
-  document.querySelectorAll('.tab-btn').forEach(function(btn) {
-    btn.addEventListener('click', function() {
-      showTab(btn.dataset.tab);
-    });
-  });
-}
-
-/* =================================================================
-   カード生成
-   - pickedLabel が null のとき：ピックアップ日表示なし（週間タブ）
-   - pickedLabel が文字列のとき：ピックアップ日バッジを表示（ジャンルタブ）
+   HTML エスケープ
 ================================================================= */
 function esc(str) {
   if (str == null) return '';
@@ -1464,72 +1340,6 @@ function esc(str) {
     .replace(/>/g,  '&gt;')
     .replace(/"/g,  '&quot;')
     .replace(/'/g,  '&#39;');
-}
-
-function buildCard(show, pickedLabel) {
-  var tags      = show.tags.map(function(t) { return '<span class="tag">' + esc(t) + '</span>'; }).join('');
-  var yearTag   = show.yearTag   ? '<span class="tag year">'   + esc(show.yearTag)   + '</span>' : '';
-  var seasonTag = show.seasonTag ? '<span class="tag season">' + esc(show.seasonTag) + '</span>' : '';
-  var slug      = esc(show.slug);
-
-  var pickedHtml = pickedLabel
-    ? '<div class="card-picked-label"><span class="picked-dot"></span>' + esc(pickedLabel) + '</div>'
-    : '';
-
-  var hasDetail = show.hasDetailPage || show.detailUrl;
-  var detailHref = esc(show.detailUrl || ('./titles/' + slug + '.html'));
-  var imgSrc = show.youtubeId
-    ? `https://img.youtube.com/vi/${esc(show.youtubeId)}/mqdefault.jpg`
-    : (show.imageUrl || '');
-  var thumbInner = hasDetail
-    ? `<a class="card-image-link" href="${detailHref}" aria-label="${esc(show.title)} の詳細を見る"><img src="${imgSrc}" alt="${esc(show.title)}" loading="lazy"><span class="card-image-overlay"><span class="card-image-overlay-text">詳しく見る →</span></span></a>`
-    : `<img src="${imgSrc}" alt="${esc(show.title)}" loading="lazy">`;
-  var rtBadgeHtml = show.rtScore != null
-    ? `<div class="rt-badge"><span class="tomato">🍅</span><span class="score">${show.rtScore}%</span></div>`
-    : '';
-
-  return `
-<article class="card" id="${slug}" data-genre="${esc(show.genre)}">
-  <div class="card-thumb">
-    ${thumbInner}
-    ${rtBadgeHtml}
-  </div>
-  <div class="card-body">
-    <div>
-      <div class="card-title">${esc(show.titleJa)}</div>
-      <div class="card-title-ja">${esc(show.title)}</div>
-    </div>
-    <div class="card-tags">${tags}${yearTag}${seasonTag}</div>
-    ${pickedHtml}
-    <p class="card-desc">${esc(show.description)}</p>
-    ${show.highlight ? `<p class="card-highlight">▶ ${esc(show.highlight)}</p>` : ''}
-  </div>
-  ${(show.hasDetailPage || show.detailUrl) ? `<div class="card-detail-wrap"><a class="card-detail-link" href="${esc(show.detailUrl || './titles/' + slug + '.html')}">詳しく見る →</a></div>` : ''}
-  <div class="card-footer">
-    <div class="streaming-meta">
-      <span class="streaming-label">🇯🇵 日本配信</span>
-      <span class="streaming-since">${esc(show.streaming.since)}〜</span>
-    </div>
-    <div class="streaming-badges">
-      ${show.streaming.url ? `<a class="streaming-badge ${esc(show.streaming.class)}"
-         href="${esc(show.streaming.url)}"
-         target="_blank" rel="noopener noreferrer">${esc(show.streaming.service)}</a>` : `<span class="streaming-badge ${esc(show.streaming.class)}">${esc(show.streaming.service)}</span>`}
-    </div>
-  </div>
-  <div class="card-share">
-    <span class="share-label">SHARE</span>
-    <div class="share-btns">
-      <button class="share-btn" title="Xでシェア"
-              onclick="drama_x('${slug}')">${ICON_X}</button>
-      <button class="share-btn share-line" title="LINEでシェア"
-              onclick="drama_line('${slug}')">LINE</button>
-      <button class="share-btn" title="テキストをコピー"
-              onclick="drama_copy('${slug}',this)">${ICON_COPY}</button>
-      <button class="share-btn" title="その他の方法でシェア"
-              onclick="drama_share('${slug}',this)">${ICON_SHARE}</button>
-    </div>
-  </div>
-</article>`;
 }
 
 /* =================================================================

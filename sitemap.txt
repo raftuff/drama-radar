@@ -42,3 +42,5 @@ https://raftuff.github.io/drama-radar/titles/tongun-s1.html
 https://raftuff.github.io/drama-radar/titles/house-of-the-dragon-s3.html
 https://raftuff.github.io/drama-radar/titles/lucky-s1.html
 https://raftuff.github.io/drama-radar/titles/killers-shop-s2.html
+https://raftuff.github.io/drama-radar/features.html
+https://raftuff.github.io/drama-radar/titles/
