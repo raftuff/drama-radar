@@ -1446,7 +1446,7 @@
     "streaming": {
       "service": "Amazon Prime Video",
       "class": "prime",
-      "url": "https://www.amazon.co.jp/gp/video/detail/",
+      "url": "https://www.primevideo.com/-/ja/detail/0RMVHSYI9RD7IRWOBNS3I1MT3O",
       "since": "2026年7月"
     },
     "hasDetailPage": true,
@@ -1491,7 +1491,7 @@
     "streaming": {
       "service": "Netflix",
       "class": "netflix",
-      "url": "https://www.netflix.com/jp/",
+      "url": "https://www.netflix.com/jp/title/81778702",
       "since": "2026年7月17日〜"
     },
     "hasDetailPage": true,
@@ -1537,7 +1537,7 @@
     "streaming": {
       "service": "Apple TV+",
       "class": "apple",
-      "url": "https://tv.apple.com/jp/",
+      "url": "https://tv.apple.com/jp/show/%E3%83%A9%E3%83%83%E3%82%AD%E3%83%BC/umc.cmc.5qo7t3nngb2vj0m9dxkwebw1o",
       "since": "2026年7月15日〜"
     },
     "hasDetailPage": true,
@@ -1582,7 +1582,7 @@
     "streaming": {
       "service": "Disney+",
       "class": "disney",
-      "url": "https://www.disneyplus.com/ja-jp/",
+      "url": "https://www.disneyplus.com/ja-jp/browse/entity-7d607023-2f51-40f8-9316-b554b7a05c41",
       "since": "2026年7月〜毎週水曜"
     },
     "hasDetailPage": true,
