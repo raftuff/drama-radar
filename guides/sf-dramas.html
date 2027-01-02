@@ -401,6 +401,16 @@ footer a{color:var(--accent-d);text-decoration:none}footer a:hover{text-decorati
 
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.pick-fig img{transition:none}}
 /* SF特集だけの追加 */
+/* 分類の背景：ざらつき（SVGノイズ）＋グラデーション（1500px 周期で継ぎ目なし）。--sec-bg は下地の予備。小さい文字はコントラスト 4.5 以上 */
+.gsec{--g1:#b2bdd4;--g2:#e6e6ec;--glow:rgba(244,238,250,.6);
+ background-color:var(--g2);
+ background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .08 0 0 0 0 .09 0 0 0 0 .14 1.5 0 0 0 -.56'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)' opacity='.34'/%3E%3C/svg%3E"),radial-gradient(75% 480px at 88% 560px,var(--glow),transparent),linear-gradient(180deg,var(--g1),var(--g2) 50%,var(--g1));
+ background-size:240px 240px,100% 1500px,100% 1500px;background-repeat:repeat,repeat-y,repeat-y}
+#apocalypse{--g1:#d0b9a1;--g2:#f1e8d8;--glow:rgba(255,240,214,.6)}#nearfuture{--g1:#abc2cb;--g2:#e6ece4;--glow:rgba(240,248,232,.6)}#mystery{--g1:#b9b9c4;--g2:#ebe5e2;--glow:rgba(250,240,232,.6)}#space{--g1:#bdb4cd;--g2:#efe2e6;--glow:rgba(255,234,232,.6)}
+.gsec .section-eyebrow,.gsec .section-count,.gsec .work-meta,.gsec .work-orig,.gsec .work-label,.gsec .work-facts dt,.genre-nav .genre-count{color:#2f353f}
+.gsec .work-point .work-label{color:#74121e}
+.gsec .work-text p,.gsec .work-for p,.gsec .work-facts dd,.gsec .gsec-lead{color:#1f2329}
+.gsec .work-for,.gsec .work-facts{border-top-color:#8b92a0}
 .genre-nav{grid-template-columns:repeat(5,minmax(0,1fr))}
 .genre-name{font-size:14px;letter-spacing:0}
 .gsec-lead{margin-top:14px;font-size:15px;line-height:1.9;color:#2b2f36}
@@ -597,11 +607,11 @@ window.matchMedia('(min-width:761px)').addEventListener('change',function(m){if(
     <p class="blk-en">WORLD</p>
     <h2 class="blk-h" id="genres-h">世界観から探す</h2>
     <ul class="genre-nav">
-        <li><a href="#control" style="--gbg:#e0e4ef"><span class="genre-name">管理・監視社会のディストピア</span><span class="genre-count">6作品</span></a></li>
-        <li><a href="#apocalypse" style="--gbg:#eae3dc"><span class="genre-name">終末世界・文明崩壊後</span><span class="genre-count">4作品</span></a></li>
-        <li><a href="#nearfuture" style="--gbg:#e2e8ed"><span class="genre-name">近未来・AI・テクノロジー</span><span class="genre-count">5作品</span></a></li>
-        <li><a href="#mystery" style="--gbg:#dedee3"><span class="genre-name">時間・並行世界・SFミステリー</span><span class="genre-count">5作品</span></a></li>
-        <li><a href="#space" style="--gbg:#e7e3ee"><span class="genre-name">宇宙をめぐる物語</span><span class="genre-count">5作品</span></a></li>
+        <li><a href="#control" style="--gbg:#bac3d6"><span class="genre-name">管理・監視社会のディストピア</span><span class="genre-count">6作品</span></a></li>
+        <li><a href="#apocalypse" style="--gbg:#d3c6b7"><span class="genre-name">終末世界・文明崩壊後</span><span class="genre-count">4作品</span></a></li>
+        <li><a href="#nearfuture" style="--gbg:#b8c9d1"><span class="genre-name">近未来・AI・テクノロジー</span><span class="genre-count">5作品</span></a></li>
+        <li><a href="#mystery" style="--gbg:#c0c0c8"><span class="genre-name">時間・並行世界・SFミステリー</span><span class="genre-count">5作品</span></a></li>
+        <li><a href="#space" style="--gbg:#c5bdd2"><span class="genre-name">宇宙をめぐる物語</span><span class="genre-count">5作品</span></a></li>
     </ul>
   </section>
 
@@ -621,7 +631,7 @@ window.matchMedia('(min-width:761px)').addEventListener('change',function(m){if(
  </div>
 
   <!-- 25作品（世界観別） -->
-  <section class="gsec" id="control" aria-labelledby="control-h" style="--sec-bg:#e0e4ef">
+  <section class="gsec" id="control" aria-labelledby="control-h" style="--sec-bg:#bac3d6">
    <div class="wrap">
     <div class="gsec-head">
       <p class="section-eyebrow">25作品｜世界観別</p>
@@ -780,7 +790,7 @@ window.matchMedia('(min-width:761px)').addEventListener('change',function(m){if(
    </div>
   </section>
 
-  <section class="gsec" id="apocalypse" aria-labelledby="apocalypse-h" style="--sec-bg:#eae3dc">
+  <section class="gsec" id="apocalypse" aria-labelledby="apocalypse-h" style="--sec-bg:#d3c6b7">
    <div class="wrap">
     <div class="gsec-head">
       <p class="section-eyebrow">25作品｜世界観別</p>
@@ -889,7 +899,7 @@ window.matchMedia('(min-width:761px)').addEventListener('change',function(m){if(
    </div>
   </section>
 
-  <section class="gsec" id="nearfuture" aria-labelledby="nearfuture-h" style="--sec-bg:#e2e8ed">
+  <section class="gsec" id="nearfuture" aria-labelledby="nearfuture-h" style="--sec-bg:#b8c9d1">
    <div class="wrap">
     <div class="gsec-head">
       <p class="section-eyebrow">25作品｜世界観別</p>
@@ -1023,7 +1033,7 @@ window.matchMedia('(min-width:761px)').addEventListener('change',function(m){if(
    </div>
   </section>
 
-  <section class="gsec" id="mystery" aria-labelledby="mystery-h" style="--sec-bg:#dedee3">
+  <section class="gsec" id="mystery" aria-labelledby="mystery-h" style="--sec-bg:#c0c0c8">
    <div class="wrap">
     <div class="gsec-head">
       <p class="section-eyebrow">25作品｜世界観別</p>
@@ -1157,7 +1167,7 @@ window.matchMedia('(min-width:761px)').addEventListener('change',function(m){if(
    </div>
   </section>
 
-  <section class="gsec" id="space" aria-labelledby="space-h" style="--sec-bg:#e7e3ee">
+  <section class="gsec" id="space" aria-labelledby="space-h" style="--sec-bg:#c5bdd2">
    <div class="wrap">
     <div class="gsec-head">
       <p class="section-eyebrow">25作品｜世界観別</p>
